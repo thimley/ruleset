@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-20T10:52:27.833Z
-# Size: 3578
+# Last Updated: 2026-12-23T12:21:58.820Z
+# Size: 3580
 # License: AGPL 3.0
 # Homepage: https://codingmesh.github.io/ruleset/
 # GitHub: https://github.com/codingmesh/rulemesh
@@ -9,7 +9,7 @@
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:Wd2YwChtFs0G3nmaqWqhrEjQGPGFf7bmO37Ffmw7CGY$
+# $content-hash-v1$:k8M6Gi9QAcfhNiapxV21ekqlNVlZgGkgN0CWj9qaI38$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.fast.com
@@ -570,6 +570,7 @@ speedtest.theisp.in
 speedtest.trined.nl
 speedtest.tulix.com
 +.speedtest.vianet.ca
+speedtest.vulut.com
 speedtest.wccta.com
 +.speedtest.wobcom.de
 speedtest.wolnet.it
@@ -1348,6 +1349,7 @@ speedtestmi2.tilab.com
 speedtestrm2.tilab.com
 speedtestto2.tilab.com
 +.speedtestunonet.com.br
+spt.ipnetbroadband.com
 spx.max3telecom.com.br
 srv1297868.hstgr.cloud
 srv1297894.hstgr.cloud
