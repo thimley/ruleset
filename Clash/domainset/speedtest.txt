@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-24T12:31:07.846Z
-# Size: 3619
+# Last Updated: 2026-12-25T12:17:01.309Z
+# Size: 3620
 # License: AGPL 3.0
 # Homepage: https://codingmesh.github.io/ruleset/
 # GitHub: https://github.com/codingmesh/rulemesh
@@ -9,7 +9,7 @@
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:0_Ub-EFFfntu7jzW-nhGXMgGv7sFm1Vv27L2_T3m6o8$
+# $content-hash-v1$:C-ChWsLRYn-BQtFvLXqFieana3iwuDPEsA8PUxZkTPI$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.fast.com
@@ -1305,6 +1305,7 @@ speedtest.oit.duke.edu
 speedtest.okencore.com
 +.speedtest.ozarksgo.net
 speedtest.p1.mhn.cloud
+speedtest.paulannes.fr
 speedtest.pemtelco.com
 speedtest.pineland.net
 speedtest.pingless.com
