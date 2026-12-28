@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-25T12:17:01.309Z
-# Size: 3620
+# Last Updated: 2026-12-28T14:22:37.186Z
+# Size: 3622
 # License: AGPL 3.0
 # Homepage: https://codingmesh.github.io/ruleset/
 # GitHub: https://github.com/codingmesh/rulemesh
@@ -9,7 +9,7 @@
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:C-ChWsLRYn-BQtFvLXqFieana3iwuDPEsA8PUxZkTPI$
+# $content-hash-v1$:FAtRF5jXR-EZ9UmxbYorRPAl8ptw8WJ0f-e_ohEjqWg$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.fast.com
@@ -1616,6 +1616,7 @@ speedtest2.digimobil.es
 speedtest2.il.mycci.net
 speedtest2.openfiber.it
 speedtest2.pa.mycci.net
+speedtest2.poohslab.xyz
 speedtest3nl.quickqc.nl
 speedtest4.digimobil.es
 speedtest5.fybercom.net
@@ -3196,6 +3197,7 @@ speedtest.isplinkdigital.com.br
 speedtest.japanettelecom.com.br
 speedtest.joshicommunication.in
 speedtest.kc2.everfastfiber.com
+speedtest.makscommunications.in
 speedtest.peariverbroadband.com
 speedtest.pinguimtelecom.net.br
 speedtest.saidnettelecom.com.br
