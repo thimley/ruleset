@@ -1,16 +1,16 @@
 #########################################
 # RuleMesh Ruleset - ai-other
-# Last Updated: 2026-10-12T19:17:20.419Z
+# Last Updated: 2026-12-29T14:15:10.640Z
 # Size: 190
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # Synced from MetaCubeX/meta-rules-dat@83c8208bdfae92b1caaa29745f51f233b6f1847e.
-# Provenance and license details: https://github.com/codingmesh/rulemesh/blob/main/THIRD_PARTY_NOTICES.md
+# Provenance and license details: https://github.com/thimley/rulemesh/blob/main/THIRD_PARTY_NOTICES.md
 #
-# $content-hash-v1$:oMWZkKJ4pLWNl0cinkK87YYljLWgi9UqyntGwsoo1Ok$
+# $content-hash-v1$:i9OC18DR3BLbuiuk4jmHICGtJerJAcRtQduNkVjeqNA$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.x.ai

@@ -1,16 +1,16 @@
 #########################################
 # RuleMesh Ruleset - openai
-# Last Updated: 2026-12-02T17:27:51.868Z
+# Last Updated: 2026-12-29T14:15:10.852Z
 # Size: 26
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # Synced from MetaCubeX/meta-rules-dat@83c8208bdfae92b1caaa29745f51f233b6f1847e.
-# Provenance and license details: https://github.com/codingmesh/rulemesh/blob/main/THIRD_PARTY_NOTICES.md
+# Provenance and license details: https://github.com/thimley/rulemesh/blob/main/THIRD_PARTY_NOTICES.md
 #
-# $content-hash-v1$:kJU200QCiY7tw9xPoOBIlBIfKFA2HVJelzpzV55calU$
+# $content-hash-v1$:4DSrlDPqVOt6P6k8rmJtmRYIcPYviYZ6DUATytSjs_s$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.chat.com

@@ -1,15 +1,15 @@
 #########################################
 # Sukka's Ruleset - LAN
-# Last Updated: 2026-10-12T19:17:20.615Z
+# Last Updated: 2026-12-29T14:15:10.895Z
 # Size: 12
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # Includes rules for LAN IP addresses and .local suffix.
 #
-# $content-hash-v1$:bt4vMPNYbla_ORiuJrY_Vn6sVqAXXEbiZfcSHUfEd10$
+# $content-hash-v1$:rC1XJ8w5k7TmzZ9eKdC-iaHvRBpYey1tbVqbczG7QW0$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 IP-CIDR,0.0.0.0/8

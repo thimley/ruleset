@@ -1,10 +1,10 @@
 #########################################
 # Sukka's Ruleset - Reject Non-IP
-# Last Updated: 2026-10-12T19:17:20.184Z
+# Last Updated: 2026-12-29T14:15:10.344Z
 # Size: 355
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # The ruleset supports AD blocking, tracking protection, privacy protection, anti-phishing, anti-mining
@@ -35,7 +35,7 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 #
-# $content-hash-v1$:edTFPsQ1RkaJoF0OYYcHeEm6kMNx_j2klR8FMnDkxBA$
+# $content-hash-v1$:yVrLRSyaDCyt7bvPfvjELC_LR-Zp9rw8x2OYjqadZh8$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN-SUFFIX,data

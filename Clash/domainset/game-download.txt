@@ -1,16 +1,16 @@
 #########################################
 # Sukka's Ruleset - Game Download
-# Last Updated: 2026-10-12T19:17:20.514Z
+# Last Updated: 2026-12-29T14:15:10.789Z
 # Size: 53
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # This file contains domains for Gam download CDN domains for Steam, Epic, Blizzard, Gog, Ubisoft, EA, Xbox, PlayStation, Riot, Bethesda and more.
 # No China CDN domains are included. Those domains are included in non_ip/domestic
 #
-# $content-hash-v1$:Z3vsaNVzaiu8T-I5cYfcpde8Q4hcZisXyQH56A-xVjc$
+# $content-hash-v1$:Slf2dCOAV43v4ERTBcFIve3k4j0saayPtyuoBuQIjaQ$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.cdn.ea.com

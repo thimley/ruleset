@@ -1,16 +1,16 @@
 #########################################
 # Sukka's Ruleset - Stream Services: Europe
-# Last Updated: 2026-10-12T19:17:20.209Z
+# Last Updated: 2026-12-29T14:15:10.366Z
 # Size: 9
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # - ITV
 # - BBC
 #
-# $content-hash-v1$:TRmvd4bZzAwGHcjUi11_SZ8uPzhYzaXqSTUh-GH790o$
+# $content-hash-v1$:pURy8nOSxOBJ3k7yRl3kWEtSg_71YjFuUoJ10R4oHV0$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN-SUFFIX,itv.com

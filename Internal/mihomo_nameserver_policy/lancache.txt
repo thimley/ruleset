@@ -1,17 +1,17 @@
 #########################################
 # Sukka's Ruleset - Local DNS Mapping for Mihomo NameServer Policy (lancache)
-# Last Updated: 2026-10-31T10:57:10.254Z
+# Last Updated: 2026-12-29T14:15:11.866Z
 # Size: 133
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # This ruleset is only used for mihomo's nameserver-policy feature, which
 # is similar to the RULE-SET referenced by sukka_local_dns_mapping.sgmodule.
 # Do not use this file in your Rule section.
 #
-# $content-hash-v1$:NQSZzoo7x4xZyA3a8dn6INmLyUvNJoAfVYETjnvsae4$
+# $content-hash-v1$:fb9aNhOXV6_5ye_pthdr9v7I6Z3-RMEmfgU0jX-zGEg$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN,wg.gcdn.co

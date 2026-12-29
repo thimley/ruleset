@@ -1,17 +1,17 @@
 #########################################
 # Sukka's Ruleset - Local DNS Mapping for Mihomo NameServer Policy (XIAOMI)
-# Last Updated: 2026-10-12T19:17:20.836Z
+# Last Updated: 2026-12-29T14:15:11.623Z
 # Size: 19
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # This ruleset is only used for mihomo's nameserver-policy feature, which
 # is similar to the RULE-SET referenced by sukka_local_dns_mapping.sgmodule.
 # Do not use this file in your Rule section, all entries are included in non_ip/domestic.conf already.
 #
-# $content-hash-v1$:iNoV7RpEDgvr6PTRiKoBfUtHTnt8-yeWcClNhwTGLgk$
+# $content-hash-v1$:Um9h7fOlRV9mDzRXsftK3VNCpjDMCy-ncod4akUhvfk$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN-SUFFIX,mi.com

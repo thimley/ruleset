@@ -1,15 +1,15 @@
 #########################################
 # Sukka's Ruleset - Mainland China Supplement CIDR
-# Last Updated: 2026-10-12T19:17:20.611Z
+# Last Updated: 2026-12-29T14:15:10.889Z
 # Size: 3
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # This file contains IPs broadcast inside Mainland China.
 #
-# $content-hash-v1$:O5tU26ffPJvQeLJBISGWWGJp6iLytbnQHKIalPO4Dno$
+# $content-hash-v1$:kCnN95n-bsEmoZwu3AX3dIMS_WogNy8dxT0AgeJLB00$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 IP-CIDR,140.205.1.0/24,no-resolve

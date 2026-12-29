@@ -1,15 +1,15 @@
 #########################################
 # Sukka's Ruleset - Netease Music
-# Last Updated: 2026-10-12T19:17:20.645Z
+# Last Updated: 2026-12-29T14:15:10.927Z
 # Size: 3
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # This file contains rules for Netease Music.
 #
-# $content-hash-v1$:AcUA9vRqwmcjIm2xDaRZqHgFPsF5oNWGA9rfdnh_k4k$
+# $content-hash-v1$:AuEfr6vP5YX8B093y2mM-_ezMYpZ9GNu6JT37AX6Wic$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN-SUFFIX,music.126.net

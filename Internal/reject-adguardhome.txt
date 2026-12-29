@@ -1,10 +1,10 @@
 ! Title: Sukka's Ruleset - AdGuardHome Blocklist
-! Last modified: Tue, 29 Dec 2026 13:35:10 GMT
+! Last modified: Tue, 29 Dec 2026 14:15:15 GMT
 ! Expires: 6 hours
 ! License: https://github.com/SukkaW/Surge/blob/master/LICENSE
 ! Homepage: https://github.com/SukkaW/Surge
 ! Description: The AdGuardHome ruleset supports AD blocking, tracking protection, privacy protection, anti-mining
-! $content-hash-v1$:fZ9bpKgbhrUuePW6EZYlAJRJZy4GS-P_s_piYOyPmDM$
+! $content-hash-v1$:nxRscXQy36dyDRaRTrWA65viAu06O6J5XNggt8JvkQ4$
 !
 ||data^
 ||null^
@@ -5188,6 +5188,7 @@
 ||hiteast.net^
 ||hiveos.farm^
 ||hlserve.com^
+||hlzmour.com^
 ||hm.ho-me.ro^
 |hm.l.qq.com^
 ||hmg.wiwo.de^
@@ -5236,6 +5237,7 @@
 ||iggdf88.com^
 ||ignis.nn.de^
 ||iionads.com^
+||ikldjra.com^
 |im-x.jd.com^
 ||img.buch.ch^
 ||img.bwin.be^
@@ -9265,6 +9267,7 @@
 ||q.nasdaq.com^
 ||q.rottne.com^
 ||qakojzobd.de^
+||qaqriwovs.in^
 ||qbzgfxak.com^
 ||qc.vogue.com^
 ||qc.wired.com^
@@ -12127,6 +12130,7 @@
 ||ccpd.jet2.com^
 ||ccpvq7fgy.com^
 ||ccvwtdtwyu.tr^
+||ccyorwckak.in^
 ||cd.7xo.com.au^
 ||cd.rottne.com^
 ||cdid.trip.com^
@@ -57486,6 +57490,7 @@
 ||ehftql.soshape.com^
 ||ehicdgehflpdct.com^
 ||ehpjcjbqoplgmm.com^
+||ehrhqzbwdphsf.site^
 ||ehucad.profmax.pro^
 ||eictgvbcfiyps.site^
 ||eightslaired.click^
@@ -79907,6 +79912,7 @@
 ||bxbtbf.msccruises.no^
 ||bxgrzmmmbuktt.online^
 ||bxiaev.linvosges.com^
+||bxlcbrukfjeyv.online^
 ||bxlvvljskchxu.online^
 ||bxumze.chieftain.com^
 ||bxumze.news-star.com^
@@ -82237,6 +82243,7 @@
 ||gwt.loveitbookit.com^
 ||gwtkjjzopcvyt.online^
 ||gxbzhhvumlzrx.online^
+||gxchlpsgdtcbd.online^
 ||gxezhaet.asiashop.hu^
 ||gxleat.attenir.co.jp^
 ||gxpeefltgzgcj.online^
@@ -82853,6 +82860,7 @@
 ||jjcbg.forcast.com.au^
 ||jjdciu.justspices.de^
 ||jjhtlikzclmvj.online^
+||jjjlcruliknfp.online^
 ||jkkftxsojglyw.online^
 ||jklan.fishstrong.com^
 ||jlngwymkzarxj.online^
@@ -92086,6 +92094,7 @@
 ||dzebzmvo.plutheon.com^
 ||dzforp.buscape.com.br^
 ||dzjhok.teufelaudio.at^
+||dztxcvhncvong.website^
 ||dzuthv.fahrrad-xxl.de^
 ||dzzhm.nelliesclean.ca^
 |e-ad-monitor.huya.com^
@@ -95999,6 +96008,7 @@
 ||optumcoding.optum.com^
 ||opxvkr.urbancherry.jp^
 ||oqdrng.pharmacy2go.gr^
+||oqlqkyzyznwzq.website^
 ||oqyygqfldbqpi.website^
 ||oqzkvcqcfsegc.website^
 ||oracle.magicmovers.nl^
@@ -100260,6 +100270,7 @@
 ||wcizvpsuxqznv.website^
 ||wckuvrof.myzeller.com^
 ||wcloqwryivfah.website^
+||wcrclwamukzou.website^
 ||wctr.khk-karlsruhe.de^
 ||wctr.moenninghoff.net^
 ||wcttrpelqqcsy.website^
@@ -100404,6 +100415,7 @@
 ||wtwqoyfdsdekg.website^
 ||wtxxgxiqhkqsx.website^
 ||wurzfs.motherhood.com^
+||wuuxmoujbatqo.website^
 ||wvvw.infomigrants.net^
 ||wwrzyd.ifrutus.com.br^
 ||www-tb7c.pr0gramm.com^
@@ -117126,6 +117138,7 @@
 ||tatu.silverjoias.com.br^
 ||tatu.tocatapetes.com.br^
 ||tatu.torkstoretools.com^
+||tawsebassialofting.cyou^
 ||taznt.diffwholesale.com^
 ||tb.muralikathelabel.com^
 ||tbyvvwvv.tantec-gmbh.de^
@@ -158188,6 +158201,7 @@
 ||dwga.kampfkunstzentrum-obermain.de^
 ||dwga.kinder-kampfsport-muenchen.de^
 ||dynmws.deboerlederwarenenbijoux.nl^
+||e2ef7cxqm9jorqx2331bobevhh631z.cfd^
 ||eatmycookies.mockingbirdcinema.com^
 ||eats-ads-event-capture.coupang.com^
 ||ebis.sekokan-next.worldcorp-jp.com^
@@ -158946,6 +158960,7 @@
 ||whitepapers.rockwellautomation.com^
 ||workshop.workshop.adobesandbox.com^
 ||ws.filosofiaculturapolitica.com.br^
+||xpl8bmfknm366tbnn2gvtbfqkpq9o.rest^
 ||xxhydm.directheatingsupplies.co.uk^
 ||yhtfe7ugubzjg.bpz7xw22rnxli65.cyou^
 ||yoi05.youthorganizing.net.jumia.ci^

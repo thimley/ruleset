@@ -4,7 +4,7 @@
     {
       "source": "Telegram MTProto help.getConfig (normalized public configuration)",
       "role": "dynamic",
-      "sha256": "c94811aeaacdbde42cd75e6060496a79890762329bc4592a2615534d5383b90f"
+      "sha256": "4f8a7d4b3821663f6e7f7d566053a154024d3778546e773129d1f6adf530309d"
     },
     {
       "source": "Telegram signed backup endpoints (production and test)",
@@ -20,19 +20,19 @@
       "source": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/exceptions.txt",
       "role": "dynamic",
       "sha256": "f6953e2333f0f6def760c87f3d594f2ca82d40c9487673876e337433b0f3ac9f",
-      "lastModified": "Tue, 29 Dec 2026 12:12:39 GMT"
+      "lastModified": "Tue, 29 Dec 2026 14:09:32 GMT"
     },
     {
       "source": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/exclusions.txt",
       "role": "dynamic",
       "sha256": "a23326cf633dc37ac3e33fbb318c2d55178015114ed1419b4bd2ee2942067bfa",
-      "lastModified": "Tue, 29 Dec 2026 12:12:37 GMT"
+      "lastModified": "Tue, 29 Dec 2026 14:09:32 GMT"
     },
     {
       "source": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "role": "dynamic",
-      "sha256": "8924ec5b235d4fa9fbb3aa41ee013f6be4539ef8bd9e10afb8187e41d5f2cb3d",
-      "lastModified": "Tue, 29 Dec 2026 12:12:37 GMT"
+      "sha256": "8bbb75ab0f6108af00949caea7b4d2cd59b0bae638bfed8a49effdefbc4b1eca",
+      "lastModified": "Tue, 29 Dec 2026 14:09:32 GMT"
     },
     {
       "source": "https://cdn.jsdelivr.net/gh/AdguardTeam/cname-trackers@master/data/combined_disguised_ads_justdomains.txt",
@@ -258,50 +258,50 @@
     {
       "source": "https://easylist-downloads.adblockplus.org/antiadblockfilters.txt",
       "role": "dynamic",
-      "sha256": "9c82c0402397d7089e661ad8141cc97f43fca61d8b5dbc9ef6f53eb8536deab1",
-      "lastModified": "Tue, 29 Dec 2026 13:24:39 GMT"
+      "sha256": "42feadae8a22536fc10af715117cd901ee50ed30a0f27526a9c5ffee18c4fa78",
+      "lastModified": "Tue, 29 Dec 2026 14:06:13 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/11_optimized.txt",
       "role": "dynamic",
-      "sha256": "41315c2b8aeed02963656008842be0001f48831a18238c80c6744f95ff84d45f",
-      "lastModified": "Tue, 29 Dec 2026 12:51:13 GMT"
+      "sha256": "04397ebf577878a6258862887a1a3ed70580ee4e9616f05123426c67865805f1",
+      "lastModified": "Tue, 29 Dec 2026 13:50:01 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/14_optimized.txt",
       "role": "dynamic",
-      "sha256": "fc6965d0c864a996fcd56c667616b9393d5d99e7c601d6478183f5e2be3ccb16",
-      "lastModified": "Tue, 29 Dec 2026 12:51:15 GMT"
+      "sha256": "ad2365b5a802dce2b4dd317e827cd30ad570fad9bb7e5042cd0df86d8edddcef",
+      "lastModified": "Tue, 29 Dec 2026 13:50:05 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/224_optimized.txt",
       "role": "dynamic",
-      "sha256": "041cda1a8c1180460972c9c7d2fd1a85b503280ae80778d9fac17dccac7e5b92",
-      "lastModified": "Tue, 29 Dec 2026 12:51:13 GMT"
+      "sha256": "bdc2ac0835fb86032bfb272a2b3841914992e75b9dbcdc586fdfc4e1c150cfa1",
+      "lastModified": "Tue, 29 Dec 2026 13:50:02 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/250_optimized.txt",
       "role": "dynamic",
       "sha256": "ac23314b9e4470a9af3dbabbfaf6bf7b71fa33c9b0713185786d3442e381ed63",
-      "lastModified": "Tue, 29 Dec 2026 12:51:14 GMT"
+      "lastModified": "Tue, 29 Dec 2026 13:50:03 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/2_optimized.txt",
       "role": "dynamic",
-      "sha256": "3d64eaa593d9f28660a9999ced6b62f96efbc653eb6d027be5dc060517c3acf6",
-      "lastModified": "Tue, 29 Dec 2026 12:51:15 GMT"
+      "sha256": "1b89f74ff28a694b6f454500df8458987749f1883694d819b93c839ca9500c04",
+      "lastModified": "Tue, 29 Dec 2026 13:50:06 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt",
       "role": "dynamic",
-      "sha256": "73692d00602d2f8cb92a3aa0583882175dacabf22a7f204e8013f832f819b40b",
-      "lastModified": "Tue, 29 Dec 2026 12:51:17 GMT"
+      "sha256": "fd29bdcac202863297f85b79813ac554f9f0cc02bc6b3bc7681813ed1e12bdbf",
+      "lastModified": "Tue, 29 Dec 2026 13:50:09 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/7_optimized.txt",
       "role": "dynamic",
-      "sha256": "182587d9fee9c86547706045690acf7054cebd88031aa1923a145058384a235a",
-      "lastModified": "Tue, 29 Dec 2026 12:51:12 GMT"
+      "sha256": "ffc7994f31d42a8239ee825d921185db41e84ebf152f94677ca1dc9d7b96c718",
+      "lastModified": "Tue, 29 Dec 2026 13:50:01 GMT"
     },
     {
       "source": "https://firestore.googleapis.com/v1/projects/reserve-5a846/databases/(default)/documents/ipconfig/v3",
@@ -322,8 +322,8 @@
     {
       "source": "https://phishing.army/download/phishing_army_blocklist.txt",
       "role": "dynamic",
-      "sha256": "12fa2c2bde68de1be5312d012978a56d0426b3e0d4898b97f914f5c387625cf2",
-      "lastModified": "Tue, 29 Dec 2026 11:00:45 GMT"
+      "sha256": "090fac14bac9647eefed1828a66a712ed43a0094dc22d61f3a9080a642715f19",
+      "lastModified": "Tue, 29 Dec 2026 14:01:28 GMT"
     },
     {
       "source": "https://proxy.cdn.skk.moe/https/someonewhocares.org/hosts/zero/hosts",
@@ -355,7 +355,7 @@
     {
       "source": "https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt",
       "role": "dynamic",
-      "sha256": "7d83c6aab67ebc6b59eadf4a48bdce41400a2c5f23f437759bb2f8b7deb42940"
+      "sha256": "b45f7a781d832289bd7e8786980b2c5194358bcdc34cd1a63b52e304c11a9456"
     },
     {
       "source": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf",
@@ -440,77 +440,77 @@
     {
       "source": "List/domainset/speedtest.conf",
       "role": "history",
-      "sha256": "96851b6dcac2abce0cc7f4835f46ae2a94baa708f91350d4f97ec6d54ba8ddf6"
+      "sha256": "d02bda23baeb8e6214e238f9666a984a55ae6493468c73f58bc886ef5aeb9e65"
     },
     {
-      "source": "RuleMesh code tree (9dbe18183883de6da6cea879aec33abeb76070e4)",
+      "source": "RuleMesh code tree (e1118f0858a8088c9628e44923e677f64cb2e624)",
       "role": "source",
-      "sha256": "e7bc4de62938df723e1aea5b6aba32aa90d645c2dd8efc048228d6ac4f263073"
+      "sha256": "b4b4e47518360958960d9d33c9c336ffa50b8f67de45007f2a75184591ec6eb5"
     },
     {
       "source": "Source/domainset/advertising.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "824103ead9eafef1c431b701d85dfca775e0b9d6c01acae486196f16bdc109df"
+      "sha256": "3075aad5fc4eb3cacf6384a76ce8bbadd6ecd256d25ded4ec76c31ee03c32fb8"
     },
     {
       "source": "Source/domainset/ai-other.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "84d6e9164098264f93693754501a7046cf7f8115386b710df03da2ed9b675191"
+      "sha256": "dece144b7d2d40821c8af063a5c8d5aa6953987414ae79c75f75d153d0689d2a"
     },
     {
       "source": "Source/domainset/anthropic.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "87e9fdfb1784374c038d7b575010d1f153a57889f9fea51d3ba6254949e21de0"
+      "sha256": "cc14cb27be49eac6ce2b275b916319c2225b135305ce323863fbfa116408ec19"
     },
     {
       "source": "Source/domainset/apple-cn.conf (manual pinned snapshot)",
       "role": "source",
-      "sha256": "cbe64eb270da4c65ce422cd93cf9a4207f575ec6032b821783b3c47618a7d0b2"
+      "sha256": "09f06cce2bdacefbca0de3d298f4f3813080da9e4c9ca38f30e53437b066c8c3"
     },
     {
       "source": "Source/domainset/apple-intelligence.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "173756ae37d01732c61a5e3d0164a9f01f84a77ec0f6398209fbf6cd4aec0282"
+      "sha256": "e47f0526cd2a25a03190970d7b1b95ec13e54928547667ec0c71e0571563488a"
     },
     {
       "source": "Source/domainset/apple-music.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "33f0673b5e36e9879465e18c6e3b1f30ee373a9ab81b79329ac954c8bd3eb357"
+      "sha256": "4829d71a6d66740cd9e7347d72c4d5a195df4d406eb9f9ffd47e0e1839c9dd20"
     },
     {
       "source": "Source/domainset/apple-tv.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "b65cd695ef1847a6f5d386410a118010507e010785f17f1ea1e2ef8d8457acf5"
+      "sha256": "9caba9cf11a169e96c38894013f02fccef693d9b6602e32f6d4ceba94b5bf972"
     },
     {
       "source": "Source/domainset/apple.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "77fc6fca2a5e7e5ec3b29f205717f29f3f7b94de59c50374d844404eb599e3ec"
+      "sha256": "1fcf96b891cfe5e5a074675759d58ad49424165f9ffc47888f722fd9f3ef08ba"
     },
     {
       "source": "Source/domainset/aws.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "461aae950917a92a24594fe88a4de19dbabe0792ffff4cc0b7f1c9ebf4593598"
+      "sha256": "fa5764b6169b98b6579f047693b8ecb4aa87837058979ae8777b5fad02e1e84e"
     },
     {
       "source": "Source/domainset/bilibili-intl.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "acaf6b295d00676db2b1f81d1ff4f3c8507d9d3881f6eaefb30b75a4c6a58086"
+      "sha256": "b71977743df34c175e81352b701f61d1bae0628b0d6acc6ff4e326ef7b3e0407"
     },
     {
       "source": "Source/domainset/bilibili.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "931a9fe245f8c5c5d3220f4cdd90c101566a806f5c0e6ad0ad186919ee58d0b1"
+      "sha256": "e0ca3aaeec4b730e38def08d81055bcf3f8017d88c4fab74f9eada9015cb16d9"
     },
     {
       "source": "Source/domainset/cdn-cn.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "bfb7ac5dd04849cc3340d5b2e0a2eb492da80222d79489ecf4e6afc75df3c57e"
+      "sha256": "bf2d3ecd7804963f010dbe8dd99dd65f307d257bd0b7245a23d078a667d72e48"
     },
     {
       "source": "Source/domainset/cdn-global.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "514fc77236dec1a083a9a0850a76306a375c6253c1743b50e9d0eae3ce6c4f62"
+      "sha256": "185e83407282f91dfa908dcf3d4811f0223f7307520f67458ea019d934e7e471"
     },
     {
       "source": "Source/domainset/cdn.conf (manual inherited source)",
@@ -520,47 +520,47 @@
     {
       "source": "Source/domainset/china.conf (manual pinned snapshot)",
       "role": "source",
-      "sha256": "186f0602cdfc0b06f883d639fd7123eef82480d8cef125b34b8057a740597820"
+      "sha256": "b9aab0dec1f15de4acc40a23989b6bb1083a1dad017f0d5d8084cae5a31eedd9"
     },
     {
       "source": "Source/domainset/cloudflare.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "ca28ce6baf1951857fc3395672cab2b06c7101c4e47bbd2e000e0736d2af57f6"
+      "sha256": "8d151049b4835ae3022107305b7f8a422b281506643f28f55bc31c5eb00bb25d"
     },
     {
       "source": "Source/domainset/copilot.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "dceede7dd3e15ee9ca090cd79b2d4fd7ccade353c8c069db14fb8842e28f0342"
+      "sha256": "54054002bca377ab3a8ddcfc48446a65ae4311ab1a61d820be2061486b389229"
     },
     {
       "source": "Source/domainset/cursor.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "f4761eda8d7e25e24fe90aec950221007e7496dbee55bf2c9962278b9395cc66"
+      "sha256": "248dad4eeb4b94ffcbb925b392e4ba17d519fb49784631cbdac142a8fd00d4c5"
     },
     {
       "source": "Source/domainset/developer.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "eb1ebf2365034a5de7debd7659e7a56825de741116acc15e0bd0b7f83c0dd5f5"
+      "sha256": "bae04eca75699b8e97531a4582f64a9e76074c25761501ac473f6c81ad888ce8"
     },
     {
       "source": "Source/domainset/digitalocean.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "221bf89a86602ca88296a6de54cbe4d8c1ed6ff278f4fc2169a5ae4e931a2d51"
+      "sha256": "267792dfb6981edd4e85ba0be74d37036152c8b2415c3161ef774688e35a1bad"
     },
     {
       "source": "Source/domainset/discord.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "8c39220869749f169dccf74685e2f454c19a025d7a1e415a7e9d947af7316d74"
+      "sha256": "6af701781f787baf77c9d319e3dc041cd56f965db69daabe683b034b84fa8ddc"
     },
     {
       "source": "Source/domainset/disney.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "840bc015315c86c7219b0c8d62afd230e1470b808802d3eb9686f8d0461c9043"
+      "sha256": "f5ae9c26eba258723eebd3db63682aa26bf4c820c9e6f19ad1ddd4cac9b0b8ff"
     },
     {
       "source": "Source/domainset/docker.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "a2ee51fe0cc89c0333c7d1e06f0b39563324304b13112643ba95f0684e3c4770"
+      "sha256": "a20274952f67eedb1c38d61a837fb370a3314b384d5f9385545b02fcd1ca0521"
     },
     {
       "source": "Source/domainset/download.conf (manual inherited source)",
@@ -570,17 +570,17 @@
     {
       "source": "Source/domainset/downloads.conf (manual pinned snapshot)",
       "role": "source",
-      "sha256": "20c18a03e7e03ec5a4c99bc4b808ef2d9828b6e5fd3f076e260b8829b2094e94"
+      "sha256": "7c97a250822210e824d594dd1d87d286caad454b84898782c9b335b0ce3975f7"
     },
     {
       "source": "Source/domainset/epic-games.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "c9263150bcb10fe9564b725e2c748cb2fc06eb2fa5029b1e0687c1e5371cd67d"
+      "sha256": "a35e572bcbf92c55ff4b28dff589a7223a99f6c010349344b95180db0c3f551b"
     },
     {
       "source": "Source/domainset/facebook.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "4533adb8e152ad087889f35d214091718a233361755d05f39202abb2b26411f2"
+      "sha256": "09e7ef8ea2d36a752243f1094a6b87d81bc71c5e535d14b5fa9e2497b68fa50f"
     },
     {
       "source": "Source/domainset/game-download.conf (manual inherited source)",
@@ -590,52 +590,52 @@
     {
       "source": "Source/domainset/game-downloads.conf (manual pinned snapshot)",
       "role": "source",
-      "sha256": "55a31c016b764716c5db3c7f0fd5af5f95eaaf8b5ab3f11f575ddb8fca6c91e8"
+      "sha256": "73fb55a352149c2368140a87228109a60ea8c5a469ef488ac6f0ee6a585c234c"
     },
     {
       "source": "Source/domainset/games.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "93241a2dbb9fe92075edd4cb2028ea12e9d7ef20265b347356b568ae4ced7d06"
+      "sha256": "4eb33a1e96f241a800a6cce3b2e3d40db41a32451ddc7a34324cc15b0c5b1135"
     },
     {
       "source": "Source/domainset/gemini.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "ca3cdd29d4c7605a0fdad0369bc0800f503f2877945e665609fd521e9be42fcc"
+      "sha256": "6b8cbff8e82fd886ee0c5c51fefc19a857bd5a22c8c83b8a41694d0c3f126e8e"
     },
     {
       "source": "Source/domainset/github.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "bdab399ae80e3005fd950a795b70e5cf8354107b510b51815c78e8b2f7f75115"
+      "sha256": "3e65151cceb60317768097ac5b4aa3eaef5c2e2457dbffbfa5f4534157612719"
     },
     {
       "source": "Source/domainset/gitlab.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "a822ba54aa95fe3190fec7efcdcc9764644d080ccbb191931b8c5c5cdfb7f958"
+      "sha256": "785217c10b8450074299d0afdc02a909bafb10d409e21c99d7d9e86a026fa3c7"
     },
     {
       "source": "Source/domainset/global.conf (manual pinned snapshot)",
       "role": "source",
-      "sha256": "64e9e0f3c8028b0c829dbb4b6c00cb2032ae9c51afcaaee5444189295adfa35d"
+      "sha256": "18e3ef1e1c75ecc5c4b67b2c557eef6a013486abe99c48e0184379d4c8106d56"
     },
     {
       "source": "Source/domainset/google-fcm.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "0e960a2b01312acbcd2f62561ea7b01419a62e298432ee38902a09aba4d215aa"
+      "sha256": "b2cc820494ac74ffffdf8ef663946528853464a08099d2aaff75f11838848b02"
     },
     {
       "source": "Source/domainset/google.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "3813bf302e6b08a3e684fdd2847ca7057ceb3e12555f7d3bec6ad94849e2ce9e"
+      "sha256": "b135ee240d30e3873f34e4a647a0c26e92ae5238bb9cd92cbc442fa2665834eb"
     },
     {
       "source": "Source/domainset/hbo.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "31300a6e0b2d7a11badd2ceeace5739440e8fed09e0d83a2949843a77b6eb0ce"
+      "sha256": "491239e5129885a39c60a8ba91c41eaa00c33f4ad6fa3330f11bd90fc7301f5a"
     },
     {
       "source": "Source/domainset/icloud.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "b12f123076bf2c4751daa810a79b37dee3bf9c19c346b58ec7c2550a0f992826"
+      "sha256": "9e4a49b7d9b34c89e155964b94626791c1c05344f7da62f2249b2ae6ef80d765"
     },
     {
       "source": "Source/domainset/icloud_private_relay.conf (manual inherited source)",
@@ -645,47 +645,47 @@
     {
       "source": "Source/domainset/instagram.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "68bd5fc9bf1748b8bc52bc087da103de7ded897b6d9892885851ab8c69721866"
+      "sha256": "6a7aafb52a44e0a8ca1b9f944a8485556196c7c32c5258be73e94eb7c433520d"
     },
     {
       "source": "Source/domainset/jetbrains.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "0ddd4ffc0401078f6d656eaaf28222279e3f6f7ee73ce226d7cbf6742fa8f04d"
+      "sha256": "72615f34df309c475fddda1e99de8604e127f42aaa517ec89c9f62ed456311cc"
     },
     {
       "source": "Source/domainset/meta.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "4c3b37e924d7319db1a159165b94bedec873118a83fbde90aceaff4937541201"
+      "sha256": "18a8aade8fc49f156805de6b43f4884c1220a03ac1e556825ee04d729e29c03f"
     },
     {
       "source": "Source/domainset/microsoft.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "663451e2e876aefea1200a5d84f8ab4f7f29a9b04bdbf51682f7c7c0b928d360"
+      "sha256": "2456f1bcd7e53753caec99fe8e7b4bf5beb6c1650c21542ad7dc98fca26d8fdc"
     },
     {
       "source": "Source/domainset/netflix.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "5a851c1170306a00517bb0e1c1ab7c7f3f48a17772e66ed0650208c46fbac608"
+      "sha256": "d43f37fa73a0f85ceea3802f57511725437dabdd474ee2a9a75489c3b8ac3c28"
     },
     {
       "source": "Source/domainset/nintendo.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "710ae01404571ffef808cab3ff83c692ae9a3d0e44b37a337352bc8549f11c67"
+      "sha256": "f73e15ed07b7cff825831142ec6c7447aed63eeeec24d4e1c6458b4189966857"
     },
     {
       "source": "Source/domainset/npm.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "9619a1a95c733915fd3f5f207a322bd109a71bc144499bf0811133d16eaf97fa"
+      "sha256": "4f6ea4ba3bb1b28c1a88ebbbd2f3596c349a27205a7e956e5b83a0155c9a401b"
     },
     {
       "source": "Source/domainset/onedrive.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "c9e923b1dcaabd2ea78cdee22a7700fc9e3b1389a057f4b8fd0cae5dfc90e7f7"
+      "sha256": "ec2cc45aa70174426dc3c4aa348cf705bcbed74cc87e00460956a0c83517a4d2"
     },
     {
       "source": "Source/domainset/openai.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "46282346547f4fc4a73f5ef92c73407319688b7bc40edbdf3c238ec2b46f92a6"
+      "sha256": "dd1da65ddf97065ed735d851985300fe59247cdbb6d08d4a38705935fad62218"
     },
     {
       "source": "Source/domainset/openrouter.conf (self-maintained source)",
@@ -695,32 +695,32 @@
     {
       "source": "Source/domainset/perplexity.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "c139840ea459009b43fa7f57ef8af7938d3726c9b3e48942ba74456229cb2c3d"
+      "sha256": "1e5ef4d61b9cfa9bc051a6b59806e3ef22a90e62f3d8dbb34f7848a9bb9646cf"
     },
     {
       "source": "Source/domainset/playstation.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "ecb73e3c12f6c9efe9ab4954f4d0d72419ce79d7a162749fcc929fcb736ce572"
+      "sha256": "31b4dd6cd8ce7df01a70153db36876d33be4df7e3aa134d534169d4775211927"
     },
     {
       "source": "Source/domainset/primevideo.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "38eefb77e66c258164dd1c66c4dd24075f92589990111d0a327424a65ef94b56"
+      "sha256": "ae5b4ca5ced7f35fdc06d116c1a17de1e48e71ae180bd3337fc5d3aab67d9436"
     },
     {
       "source": "Source/domainset/private.conf (manual pinned snapshot)",
       "role": "source",
-      "sha256": "67e76152f5888678b3d8339afebef5f2975ad4f39c0b5ef2b39d002da5adca96"
+      "sha256": "50e92bac31f6579366a1dd16cd2d50e171611ce947fd43de74b81de19d2ee216"
     },
     {
       "source": "Source/domainset/python.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "62c4f5e1d681352e4a82005ba00bc9c9c837c921b71eaa1380a27fe4902402a6"
+      "sha256": "0421164d6798b76a17d4397df4f1452e4f260a22a074177ac6eef89c7a8cfdab"
     },
     {
       "source": "Source/domainset/reddit.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "676a551d89be7f9aeb830b8295cd5658d9d3b870763b9ce04e0d92815166bbaa"
+      "sha256": "4a1c92beec02df596da74be34a1fa5eb8cf5195b31a0c8cedb5993ccffedeedb"
     },
     {
       "source": "Source/domainset/reject.conf (manual inherited source)",
@@ -740,57 +740,57 @@
     {
       "source": "Source/domainset/spotify.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "876b0c1b11f3fcd31eaff79925707bdd8418bc65857505eb67d75baaf11ed949"
+      "sha256": "7ef8acfa14de9095a670b971dcb3a0d6610f96b02acc0374c9909e282beee252"
     },
     {
       "source": "Source/domainset/steam-cn.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "3340e40293f5879037a3d6917b19c46edce66cf6eba3bd3d4b0e48b0731b5e57"
+      "sha256": "d2a70d25665fd0d86efb0a7ffcb44bd096ec9aa67effa33e8ffb45f5aa9668ea"
     },
     {
       "source": "Source/domainset/steam.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "17b7a361f3a178bf7df70c5320e33b02806972c6d8160f08d88bf68889ea6156"
+      "sha256": "e004137860fc4866a69fd344e8852c6e7242168354b1b0d23c66f927068980b5"
     },
     {
       "source": "Source/domainset/telegram.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "25b840c09daf45be668b0d626fa089c41232ca5edb9107e4310f643a4fdaad90"
+      "sha256": "67b27b44564c2e1f7d983f1d825d0626112e047cd8743e0933fdb769d89bd7ef"
     },
     {
       "source": "Source/domainset/tiktok.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "8e8b5da661df2538da075a5408583b1e0a63fd345ba2cc72b8aea49bf0c72d98"
+      "sha256": "2734e9333a166332f17098ba890ad23d3edd50168a257bd76feeb201756e3c64"
     },
     {
       "source": "Source/domainset/twitch.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "cdde015a5d5dfc37cbfd66320d31c76656590e6bcf0d689836a0f460ae608059"
+      "sha256": "b00dd3c0bde40cc17c3521141d11b47473af1509ff13722026207c73415f2d84"
     },
     {
       "source": "Source/domainset/twitter.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "6e7843b7ed0000e713397740171db36a4b20bf6df02be672787deb8f14c41f64"
+      "sha256": "92ee3a58c8b292a8d7ecaf0ce8079fed50a8f25e1ff3c164239c31470240479f"
     },
     {
       "source": "Source/domainset/whatsapp.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "8f57fce41eb3364d17da75f90d2dcbd700b5f5862b7e59178dbf2750596f91cd"
+      "sha256": "cd5207d3c46248371b1de56166906cb191d007e5b37102c76cee91a887866055"
     },
     {
       "source": "Source/domainset/xai.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "a9dc0bbcb56c679e8c579f64bc7dc8949185f814f1ee9d5e8bd9651d9b2f7387"
+      "sha256": "5209475757819e2f07b400996835043831b667fd3393cc9b13c5fec9f31195ea"
     },
     {
       "source": "Source/domainset/xbox.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "f95ba47c6eba82d0480fa3424d0c18f043270299c32f3c85dbd8977ee60b5778"
+      "sha256": "091036c037c0db44e231779ab3d2c4419c164147e7e87be90e4c3ca40f5e2bc4"
     },
     {
       "source": "Source/domainset/youtube.conf (pinned synchronization)",
       "role": "source",
-      "sha256": "bcc28fba29f1234533a7024b7eba898d6b1b37be0ab4b3edfa8bc52b9dda0335"
+      "sha256": "f94534e776ca06c0f4263317b8c1b0a8918ed82b84a99c982ba2726d1ac44c01"
     },
     {
       "source": "Source/ip/ai.conf (manual inherited source)",
@@ -815,7 +815,7 @@
     {
       "source": "Source/ip/china.conf (manual pinned snapshot)",
       "role": "source",
-      "sha256": "e19fa6b10c5b5a11d857a0fd7819bc721a6504f6eca5add985068757aeda4e9d"
+      "sha256": "2b7266f1190872c9ba063305cf2a225af3200a12d8ae62fc199b30f1de9d0411"
     },
     {
       "source": "Source/ip/domestic.conf (manual inherited source)",
@@ -845,12 +845,12 @@
     {
       "source": "Source/ip/openai.no-resolve.conf (manual pinned snapshot)",
       "role": "source",
-      "sha256": "99c653e0e6931655039760cdfa127f7adf6f74c67e962a10c9dde3d84837249b"
+      "sha256": "9c4aec3b42e5b32a2407c4ef22b5bdc9424b046837eb696fb26bf7c46705c005"
     },
     {
       "source": "Source/ip/private.resolve.conf (manual pinned snapshot)",
       "role": "source",
-      "sha256": "bc0c7624c913f6c5c68c6ad10ec314e4f8d7cd901b8be9eb36022ddb5970bf19"
+      "sha256": "6e6d036c8ef95a86e1c5f0defb09a2f068f931d61be5114af303ee10fc609ab3"
     },
     {
       "source": "Source/ip/reject.conf (manual inherited source)",
@@ -860,7 +860,7 @@
     {
       "source": "Source/ip/telegram.no-resolve.conf (manual pinned snapshot)",
       "role": "source",
-      "sha256": "cd36cbee54643b1c4fefb32dc3f6f407510be68f24fa85c09e2d98e568d92ec1"
+      "sha256": "5daaf96af50c6913be2d77255965e64f9898c6a142af398bef0ccaacc9a6d7fd"
     },
     {
       "source": "Source/ip/telegram_asn.conf (manual inherited source)",
@@ -895,7 +895,7 @@
     {
       "source": "Source/non_ip/china.conf (manual pinned snapshot)",
       "role": "source",
-      "sha256": "4d42d83a5c36cfa074d55cb142cffda697217a8a324d784394b525394b071f5f"
+      "sha256": "62ff0ed99f8d41644dac92b322d5c7cc9df3c28b609072232962976413fa0675"
     },
     {
       "source": "Source/non_ip/cloudmounter.ts (manual inherited source)",
@@ -940,7 +940,7 @@
     {
       "source": "Source/non_ip/global.conf (manual pinned snapshot)",
       "role": "source",
-      "sha256": "ceb2ee60f3548160c56f85dae2aef56e0ada4a0bc367bc0a33d67ce8ccd69d54"
+      "sha256": "705e7aad204fc03ef66c8ee937bc37add5d987d7e3f3e464a7d9c72562d7ddb8"
     },
     {
       "source": "Source/non_ip/global.ts (manual inherited source)",
@@ -1015,764 +1015,764 @@
     {
       "path": "Clash/domainset/advertising.txt",
       "producer": "writer",
-      "size": 17947,
-      "sha256": "f076672102b58570435261bd7d615cd81b440ed2545c0c1f3e4957bee4efab05"
+      "size": 17938,
+      "sha256": "78799072735b5cb2cd7dc6f7d3948aa8608b45c8368bbeba611d3da26ec82023"
     },
     {
       "path": "Clash/domainset/ai-other.txt",
       "producer": "writer",
-      "size": 4289,
-      "sha256": "fbee2ef7235e3ac4ce264952405cf6c63f457dc86b113cf00d1a8291e83e5936"
+      "size": 4280,
+      "sha256": "35a8d029a15404d30df65a785f10446d3ab035b5334141cf248dd61f8381795a"
     },
     {
       "path": "Clash/domainset/anthropic.txt",
       "producer": "writer",
-      "size": 1107,
-      "sha256": "8240399949713a62ebffff9ab27987bd4c7c2643b101867686473e0f314676e6"
+      "size": 1098,
+      "sha256": "61c13c3c8ab3b8b95e264805b795ceb32eec275b8fa59a534f8b90483bc7f688"
     },
     {
       "path": "Clash/domainset/apple-cn.txt",
       "producer": "writer",
-      "size": 887,
-      "sha256": "59a1d1e329b1cdeff424eb0a77b1c4bf7c4b36f55f0e5f713d18500308348526"
+      "size": 878,
+      "sha256": "6928e84320d54c41f7cd49ac5ad98a56420d3a03970750c429daf0506cdf3f37"
     },
     {
       "path": "Clash/domainset/apple-intelligence.txt",
       "producer": "writer",
-      "size": 799,
-      "sha256": "16eb5d59a2fc0fe0f2b726f7e1cbfce2d1e514cd6eb30402aa8893f7fa006483"
+      "size": 790,
+      "sha256": "f9ae09b0731899e1ffe252536bebc9f5f715fed312cd72f538023b9d26e8ba89"
     },
     {
       "path": "Clash/domainset/apple-music.txt",
       "producer": "writer",
-      "size": 876,
-      "sha256": "13bee79fec088e8ce8761272086de9e393f510155f50e5c32a0dcd1b4b8e1db2"
+      "size": 867,
+      "sha256": "9483924b1d0c3d8110440723cb8ac5a74b8cd4d2d951fb1f78af1e3bf5d0c038"
     },
     {
       "path": "Clash/domainset/apple-tv.txt",
       "producer": "writer",
-      "size": 844,
-      "sha256": "47bfe09c8c79640a9548c8c1eff98107593db208f8980f7b1410c973c1afca2a"
+      "size": 835,
+      "sha256": "616ed1a306e8461ca8342a277511d5d620893de3c7027deff2fe3410a042f456"
     },
     {
       "path": "Clash/domainset/apple.txt",
       "producer": "writer",
-      "size": 32750,
-      "sha256": "d9ad32361f2f3c718c80ed33374246fc3e914558d885f52f02d9d1938c27018d"
+      "size": 32741,
+      "sha256": "5443c20fe2df538a96be97129f79a18e837814d962530d102f44d2276ce1be91"
     },
     {
       "path": "Clash/domainset/apple_cdn.txt",
       "producer": "writer",
-      "size": 4845,
-      "sha256": "51161d48ede23089a0186e65c51ce50b1a8c95b454e8f635a48c1a30857b2d1e"
+      "size": 4839,
+      "sha256": "b0faa67a738bbf3652de5a6a3a66c491b81b8e2e90b352d47cce89dd03685891"
     },
     {
       "path": "Clash/domainset/aws.txt",
       "producer": "writer",
-      "size": 2057,
-      "sha256": "605caa535605130f28e6a3a1dc4ce42e4fe3bff182f0f536013ff20c8a860af3"
+      "size": 2048,
+      "sha256": "61faada5cc0fb544443b8ec7cdedc2a60b4be7ae96734533a1532ab4c4e2260d"
     },
     {
       "path": "Clash/domainset/bilibili-intl.txt",
       "producer": "writer",
-      "size": 975,
-      "sha256": "ad0342d020b1a6a135c3fe5427d8bbebd05924b16cbdfd65804a1bfa10211871"
+      "size": 966,
+      "sha256": "0a44c1c17d345d887a2efcc4837b75c7d0813d1b17410bab097f1d3b762de67b"
     },
     {
       "path": "Clash/domainset/bilibili.txt",
       "producer": "writer",
-      "size": 1438,
-      "sha256": "39304ec75daa8bf19f30b467af534aa9e68115422104ab360240fecbfd20b743"
+      "size": 1429,
+      "sha256": "77a3c6c26fd20c029567abda7ae2c5a6c1ad9d2a328a08f8f77215cc231624f7"
     },
     {
       "path": "Clash/domainset/cdn-cn.txt",
       "producer": "writer",
-      "size": 1993,
-      "sha256": "ee9a565eae2bcb4a4b87cea71c5a9510e8053021fd6256a79356075fc1fa2808"
+      "size": 1984,
+      "sha256": "27d3f7a92ae586e095bc835aa4f30c45d488677efece9d7a87c15bad44238fe6"
     },
     {
       "path": "Clash/domainset/cdn-global.txt",
       "producer": "writer",
-      "size": 4102,
-      "sha256": "b55dc672be29821eda8b50a78167fdd0fa9b6e9e51e6a953bebdb907115d8605"
+      "size": 4093,
+      "sha256": "fca1c91566a230281b6ce80f2749825b383f76667f69ee9143f424570c2bce63"
     },
     {
       "path": "Clash/domainset/cdn.txt",
       "producer": "writer",
-      "size": 91078,
-      "sha256": "42057661fee73e054eecbcd7cd767c63394ce262c3d3a556dc759670a77be587"
+      "size": 91072,
+      "sha256": "d06322a2ed088a2fe9e0b4c9ef540eb554c47078d2be27c88d2d89b07ed16218"
     },
     {
       "path": "Clash/domainset/china.txt",
       "producer": "writer",
-      "size": 12489,
-      "sha256": "f7e6b520876bca8f08eff1abf97146179e2d8aa671cdefb7da2c7f7bd3d4736f"
+      "size": 12480,
+      "sha256": "e6c723c971704588a1d5d75ecffe257b2af24f372e9012455f15093c43943bd4"
     },
     {
       "path": "Clash/domainset/cloudflare.txt",
       "producer": "writer",
-      "size": 2150,
-      "sha256": "b1b096aa1f5ebecbc4254488162fde32b8788ce3a50ae7d28c3af3d56d5cf6c6"
+      "size": 2141,
+      "sha256": "df91f7b9520ca0114425d17ab6e5430b10d9e0d0c3276c633e74069e1b9a3e72"
     },
     {
       "path": "Clash/domainset/copilot.txt",
       "producer": "writer",
-      "size": 962,
-      "sha256": "74aa5ad5d96af122b70a2a7d6af78bb87dc1359cd50216fe7b1fa37b265b9924"
+      "size": 953,
+      "sha256": "d2ed150383c4d51e252b95b8760c848d40ab9f62d00d69f8b4ae4ac51fc93a92"
     },
     {
       "path": "Clash/domainset/cursor.txt",
       "producer": "writer",
-      "size": 714,
-      "sha256": "85765f5e5823b530415a7933fe134cbee77f9dc2b668c72b813e34c1ce85b862"
+      "size": 705,
+      "sha256": "a48e16a3870f9f5528ec8d1fa32c2b34b606951ca8d128218491e04c12d1f103"
     },
     {
       "path": "Clash/domainset/developer.txt",
       "producer": "writer",
-      "size": 12368,
-      "sha256": "db2c97c38805f3c888ed9ad747e0b4f65833f17f27de44f23bd220685a0574a0"
+      "size": 12359,
+      "sha256": "3ac36ac5598812646dc2785973a74e292d8720d0a2904771560a6d126432a739"
     },
     {
       "path": "Clash/domainset/digitalocean.txt",
       "producer": "writer",
-      "size": 774,
-      "sha256": "22b6f228d19e3d3915d9288c3542708416ab1b8ff279fbd0ecdb657072e91e19"
+      "size": 765,
+      "sha256": "6a9838ce40eec1ee203db96df1d7e981685c739880fb395fa89e41b3b758c45b"
     },
     {
       "path": "Clash/domainset/discord.txt",
       "producer": "writer",
-      "size": 1201,
-      "sha256": "fedf56ebbe791beee0b50a54cd7aaa727131aba8f6f8a9a2d4969def1e085ed0"
+      "size": 1192,
+      "sha256": "355775746bf342080464511cdefd9fb37ea30b781ba2840cd24a6aa322e05978"
     },
     {
       "path": "Clash/domainset/disney.txt",
       "producer": "writer",
-      "size": 4724,
-      "sha256": "449e794c1db2fa01fdd75886f609e71c773fc733f94cc83e98f2fc2d5321a10f"
+      "size": 4715,
+      "sha256": "5ccbd4ffabad0276317beefd6e3053fb80742c663634858098923438d3027d6d"
     },
     {
       "path": "Clash/domainset/docker.txt",
       "producer": "writer",
-      "size": 834,
-      "sha256": "66ec771e51f0e5fc19783b22c1ef958da4edd54ffd94fa7f274930a3376e000a"
+      "size": 825,
+      "sha256": "8b9f4c26519833ac5bd89f3333da555bcfaa2c17742e4a23af68cb89441e14bc"
     },
     {
       "path": "Clash/domainset/download.txt",
       "producer": "writer",
-      "size": 46361,
-      "sha256": "612b6fbf0368a3c046f6c3073f4cd03fded209176e32d8590f2f4314bb83a022"
+      "size": 46355,
+      "sha256": "391367209abcd29137c8f2dc4f652385addc7e0502ce5529c423eba83397c03e"
     },
     {
       "path": "Clash/domainset/downloads.txt",
       "producer": "writer",
-      "size": 46494,
-      "sha256": "79a007eed8b41ab0b20c9465db9b6192d90048e8e104e17a382da71984d046e2"
+      "size": 46485,
+      "sha256": "d73b14f3fc946b8946519a1d5abae1a436602a90e1a38f126f10f02a410a6b10"
     },
     {
       "path": "Clash/domainset/epic-games.txt",
       "producer": "writer",
-      "size": 1191,
-      "sha256": "1f14cc58ee7f7728f2cfeefe515981631d7266a4888970a686028783505ab53c"
+      "size": 1182,
+      "sha256": "ca23aba903dd46b94e347517689c1c3225b637b7eb43377bef11f8cefddce73e"
     },
     {
       "path": "Clash/domainset/facebook.txt",
       "producer": "writer",
-      "size": 7747,
-      "sha256": "5d46ab137bfb57abc9f63a7c683053247445ec67a71bdaa1883f9d7a89b87584"
+      "size": 7738,
+      "sha256": "5c269f464c2bb7d9ae7c94e4f37d08c3d6f95188dda3a4d02b1b471bfeb331c9"
     },
     {
       "path": "Clash/domainset/game-download.txt",
       "producer": "writer",
-      "size": 1966,
-      "sha256": "3cdfc5addb9073ac3576bf798903433c9560cfba5551f413d851819a071c5c4c"
+      "size": 1960,
+      "sha256": "e7a10f062d003c66a2e64d86f1aaa6d702da94f43b2a7b1a11716c11e36859a9"
     },
     {
       "path": "Clash/domainset/game-downloads.txt",
       "producer": "writer",
-      "size": 1966,
-      "sha256": "06fe74eab2a991b8545b134e099b9718206d360128674a7b8058bc9b74807759"
+      "size": 1957,
+      "sha256": "db19f14bc79cd53e17cf0efd63e8789c090b74e8324cf5e241adfdd8e62829ea"
     },
     {
       "path": "Clash/domainset/games.txt",
       "producer": "writer",
-      "size": 20608,
-      "sha256": "07ebc87093df2c76881ed260c117612786d43594976cca21700ec43fbd9391e1"
+      "size": 20599,
+      "sha256": "edb8d61108ff8b13f01210b33d3e9c85141a3f55da8d30a380b7a365e11be184"
     },
     {
       "path": "Clash/domainset/gemini.txt",
       "producer": "writer",
-      "size": 1906,
-      "sha256": "54a9e4112af5717638d2ed430af47e61d0bc74014f9cf6a1699f3458dbafad82"
+      "size": 1897,
+      "sha256": "02902e18cd0f0230cfb47a3583d59872023662eb32dd6727300a81c590131c64"
     },
     {
       "path": "Clash/domainset/github.txt",
       "producer": "writer",
-      "size": 2402,
-      "sha256": "9601b7218845f2d7c77311afb2b65a5c49e17fc5c39512f7e79aac29197e08ca"
+      "size": 2393,
+      "sha256": "84f3afc1fba74d6cbe04fbe19590d246289bba76a5ea2757eec55aefaee33856"
     },
     {
       "path": "Clash/domainset/gitlab.txt",
       "producer": "writer",
-      "size": 757,
-      "sha256": "46ce0d12938a8206ef91d7b7530a9599236d31789f21683ba394a23b6feb6b9d"
+      "size": 748,
+      "sha256": "c0839655724c0bd1ea436899b730a2cca415a6946157e0ce4886c5f54dbfeef7"
     },
     {
       "path": "Clash/domainset/global.txt",
       "producer": "writer",
-      "size": 18171,
-      "sha256": "a04029d0f8c9bf294a65a3898a1728f95f92a65ef275f995bc77efe0ea41882d"
+      "size": 18162,
+      "sha256": "0f1d86ea6febf2e1b1b238b6d582e08e624156363d5f185135ee4a43eee2597f"
     },
     {
       "path": "Clash/domainset/google-fcm.txt",
       "producer": "writer",
-      "size": 918,
-      "sha256": "ab8da26e9728d6669cad9656cda40a4f4d15a3fa35764a6a5360d26b3429a409"
+      "size": 909,
+      "sha256": "593951a4cf0b98e904e13c12dd24b2e316ed0ff0f8c50f21a737dab71d2ec722"
     },
     {
       "path": "Clash/domainset/google.txt",
       "producer": "writer",
-      "size": 13756,
-      "sha256": "f390de3b0c953178b40b6fae9dc28404c95fd9e7731e6b3770b6b9812023218f"
+      "size": 13747,
+      "sha256": "929549dc34ee7ca6229ca9fcbeb81996bf7ca43f529e3d31bf69efe5f9cd111e"
     },
     {
       "path": "Clash/domainset/hbo.txt",
       "producer": "writer",
-      "size": 1612,
-      "sha256": "e3c7dee1f7b619068bd4ea010674bfa0a1a96de9025816702866ce62338ce1fa"
+      "size": 1603,
+      "sha256": "258697619af6c85399408b1f216de66110f1610ad9cf8b2990b4627d9a1c021a"
     },
     {
       "path": "Clash/domainset/icloud.txt",
       "producer": "writer",
-      "size": 1469,
-      "sha256": "85f2d24868cc20ba20fad3edcad22ec1363cc741604d5e9f4069cbf80044bfdf"
+      "size": 1460,
+      "sha256": "2c7310351edcd4fd354c8c01e2d80d1a512f96402625e77276f4a374a1424f35"
     },
     {
       "path": "Clash/domainset/icloud_private_relay.txt",
       "producer": "writer",
-      "size": 669,
-      "sha256": "ce521230a6a2f898e33fba96c3acf9edfa009050c898f390def2179d301e5b18"
+      "size": 663,
+      "sha256": "c8012acbb8df520ee8df505dc64d91c24ecc8ab99e4cdca807d3b2aa82142387"
     },
     {
       "path": "Clash/domainset/instagram.txt",
       "producer": "writer",
-      "size": 2055,
-      "sha256": "29fcaed9aa7228f492eba0ab9776fa6aaa05028b43db4c42b351aa855ee1758d"
+      "size": 2046,
+      "sha256": "293b6808e1bd6374f6cc85800e91aa7852bb6296031bd358d4959ff447b77733"
     },
     {
       "path": "Clash/domainset/jetbrains.txt",
       "producer": "writer",
-      "size": 1014,
-      "sha256": "9d6ffe92acf6f53bdb95d6b6172b3f8c54d81da777f500a35e1db9eeb0fc58e2"
+      "size": 1005,
+      "sha256": "83bfcae1cb22a812557c0aade4de7d16034c54859659722387d1afdac818cba0"
     },
     {
       "path": "Clash/domainset/meta.txt",
       "producer": "writer",
-      "size": 10483,
-      "sha256": "5862bbe1b4ced5a570e93af9e76fa6061184915d4f34fc0a589f9d080f611b3b"
+      "size": 10474,
+      "sha256": "10df4a173537f1fa48c4b4e8d5c3ed6bd43580f6f9fd48062170e1e964000ae6"
     },
     {
       "path": "Clash/domainset/microsoft.txt",
       "producer": "writer",
-      "size": 12484,
-      "sha256": "0f28aeb8cfc2e630a6f29841de085fe3c326abd7d78c08dc8ad51905fe583a30"
+      "size": 12475,
+      "sha256": "6933d0f4440acc7e530fe22e097c81216063ae6b685d499942d9f6ea617e0725"
     },
     {
       "path": "Clash/domainset/netflix.txt",
       "producer": "writer",
-      "size": 1111,
-      "sha256": "db9ec59ba9cbe0c8ab0a8d26dd038cf17c2d29b4b2f7501eab39b13dd6e9d276"
+      "size": 1102,
+      "sha256": "660e8f795198812eae74fa9c0ae67ae31b7378b6446ac54e7cc61d1230fec34d"
     },
     {
       "path": "Clash/domainset/nintendo.txt",
       "producer": "writer",
-      "size": 3062,
-      "sha256": "5bffdb441f17fb5128531fda7588490dc9fd486a14dda00e9ec26f977563c0be"
+      "size": 3053,
+      "sha256": "e4f98aad2e934b4534440661c15642b372cab37bfd282f9bcbe613134fac873d"
     },
     {
       "path": "Clash/domainset/npm.txt",
       "producer": "writer",
-      "size": 693,
-      "sha256": "f8a9ff77e1a93df0cc9c89d6ba0409fc36afea17a4d29625bc5d7fc926811574"
+      "size": 684,
+      "sha256": "0b500468cf78e6ca516d1337dc263513dceb2f61858bffad2321ccef6c4cc225"
     },
     {
       "path": "Clash/domainset/onedrive.txt",
       "producer": "writer",
-      "size": 967,
-      "sha256": "1a1d6425f29d702250c8efb795ab9cd70db93613e3b63faa8a19767630dbb8b6"
+      "size": 958,
+      "sha256": "47a426df304f8650fb1a80c6eea964c22854ba238f8eebeb69fe346a48f06cae"
     },
     {
       "path": "Clash/domainset/openai.txt",
       "producer": "writer",
-      "size": 1240,
-      "sha256": "028cb28a1a8f880a3c49c495704b1749949b6844f1ae5479803d613e4bc58f73"
+      "size": 1231,
+      "sha256": "93a0cc3fb4afb0443eb6460f769fa2d12bd3a987f598e85d82af5870dba81717"
     },
     {
       "path": "Clash/domainset/openrouter.txt",
       "producer": "writer",
-      "size": 554,
-      "sha256": "cc06486e677c094a3da62bfa16aaa035a2eb9aeda9282765a9f29b0dfdc266ca"
+      "size": 548,
+      "sha256": "918103de9357f2d393211da6f460dcce4cd2debb885eda7fc894c8086457bf1a"
     },
     {
       "path": "Clash/domainset/perplexity.txt",
       "producer": "writer",
-      "size": 763,
-      "sha256": "2d1679151204f162df7d059baa53637a976861ea8956055da5be1e5911df6b9b"
+      "size": 754,
+      "sha256": "ef7c185cef5d0e2b43e27e8371c5c3b0e07878ed860eff92b3d0b021d4af4f75"
     },
     {
       "path": "Clash/domainset/playstation.txt",
       "producer": "writer",
-      "size": 742,
-      "sha256": "3a459d23e9a9ddf5f2eff7a5e155dd70945340e88f447ec36cc251c26eadd5e0"
+      "size": 733,
+      "sha256": "f98210cd6f01cb297a1812127cb859532c940a80a7a10a51cc88afda74135d25"
     },
     {
       "path": "Clash/domainset/primevideo.txt",
       "producer": "writer",
-      "size": 1209,
-      "sha256": "6b98c98954a0a1d0b592576955b4e5e27404775ba6c34bb3791dcf9581b3d745"
+      "size": 1200,
+      "sha256": "c4e281ba96b1885648ea1e4a56428b1f3e7c910f5e52718de4684f0253dd07f8"
     },
     {
       "path": "Clash/domainset/private.txt",
       "producer": "writer",
-      "size": 1545,
-      "sha256": "eff9d8052dbb474025125d1890fe4dbc4f1c50d8de2839d15f34c56d6e5da501"
+      "size": 1536,
+      "sha256": "024927289537dee3851fc09a007c66761121cb049433f9e98d97c514c4625e4e"
     },
     {
       "path": "Clash/domainset/python.txt",
       "producer": "writer",
-      "size": 731,
-      "sha256": "dce17120c99023911f7e642f6176b90f201369e8877d84969b94765b3d7565a8"
+      "size": 722,
+      "sha256": "e64bba0fce77bec151888338596ca202c092d6149d35e4c4a6850c8b0c9bbd99"
     },
     {
       "path": "Clash/domainset/reddit.txt",
       "producer": "writer",
-      "size": 863,
-      "sha256": "19fe9385d0ee54c78738f462cea4bc0753f8b72efd1b7b89d73d2261839ebbe6"
+      "size": 854,
+      "sha256": "eab27a9e3b914e850a55155656df8742210d8e911f5a4b639bf37f90b636685a"
     },
     {
       "path": "Clash/domainset/reject.txt",
       "producer": "writer",
-      "size": 3754016,
-      "sha256": "6a6d07a4f42610d7516d470809a0be4881ce52a532551432baec1b4eea7c680b"
+      "size": 3754355,
+      "sha256": "4c86f30db99ad870eb9636ad8bc9792b788ad5158b58cc859597399dcb7a0c7b"
     },
     {
       "path": "Clash/domainset/reject_extra.txt",
       "producer": "writer",
-      "size": 2106011,
-      "sha256": "13f8d8921033c36bed0bcc6117a00177acb9845bea78874872a780f0c84cbacf"
+      "size": 2106319,
+      "sha256": "131c2b8f029985b76d43442c335290d11e5ccb66be0bf8be311af65ecf775ca3"
     },
     {
       "path": "Clash/domainset/reject_phishing.txt",
       "producer": "writer",
-      "size": 3363765,
-      "sha256": "e357cd0c44b8c6eb9f59e6d61e75c8b5743b2d8fb16700de6aee2aa84e39cec3"
+      "size": 3366666,
+      "sha256": "cb5aa7ce8e82b09ff5698a14d66ae406208b100113519a84448d94fdb4432957"
     },
     {
       "path": "Clash/domainset/speedtest.txt",
       "producer": "writer",
-      "size": 93437,
-      "sha256": "e5e06b47cb883edb534dc4b8819bff5eb6806c15d3f61f2e81986ca8af990815"
+      "size": 93431,
+      "sha256": "0d2653fc3f7de774945c94ccf3f00587a3f2ceae3a5851426dc5c61c5ec7faea"
     },
     {
       "path": "Clash/domainset/spotify.txt",
       "producer": "writer",
-      "size": 1207,
-      "sha256": "29c52da6e35906c44e38d800e01db125f0d2fcc01fde9a376c8e8245ccd95ec9"
+      "size": 1198,
+      "sha256": "19d9d0b5a5acee910c619fc739c71eda0a0514d289e4163bed9861385919422c"
     },
     {
       "path": "Clash/domainset/steam-cn.txt",
       "producer": "writer",
-      "size": 1067,
-      "sha256": "cdb2ff5d86dfb77d0bd7fabf00edd86d70acd6661180ddf2d2e2f72f0b604af6"
+      "size": 1058,
+      "sha256": "f9cdb98c4a3e15b50c81847992263bb59d09bc58f5e31e11022ac2723aac8b29"
     },
     {
       "path": "Clash/domainset/steam.txt",
       "producer": "writer",
-      "size": 1988,
-      "sha256": "2fc5b49a2a0a5f22c55971d7904c3f4811ecb62599434dbb6551e426b19fd50e"
+      "size": 1979,
+      "sha256": "7117d174603c0c5854cdca2654e617d38a2b546f138e847878160c948bfe796d"
     },
     {
       "path": "Clash/domainset/telegram.txt",
       "producer": "writer",
-      "size": 953,
-      "sha256": "f8c166f14ab9ac9263e59e7846fba1761cb1ec94c3fed2f6e305a7c5b8886f41"
+      "size": 944,
+      "sha256": "b35050df804d2bdb1904bc1afc698ae7b13d22413009e370b3c94194f145438d"
     },
     {
       "path": "Clash/domainset/tiktok.txt",
       "producer": "writer",
-      "size": 1408,
-      "sha256": "43e84324bb89e0ee33f564544d4d18141dc4ac77e13c9c3e5b1ac31729696d9f"
+      "size": 1399,
+      "sha256": "75c7d339dc0732f60448ae711c83a77bec1e27fe05b684a8b5e10cb08ed5137d"
     },
     {
       "path": "Clash/domainset/twitch.txt",
       "producer": "writer",
-      "size": 1546,
-      "sha256": "c91ecd7788bcb1cf98c0abb908f491358493d9cb62346dddf342e3db6dcf58a6"
+      "size": 1537,
+      "sha256": "0956f9f98da4e621598bf627794db78b4222fdcc229277b164c42cc226298de1"
     },
     {
       "path": "Clash/domainset/twitter.txt",
       "producer": "writer",
-      "size": 1028,
-      "sha256": "2be44816ed5e84f4b2569b3780de56caa3d38f2509226e04635ac99935e4c7ab"
+      "size": 1019,
+      "sha256": "9bdc1e2e37e3fe0f603cff761adb92ce209df9ab6231a25d1a71e851251bf172"
     },
     {
       "path": "Clash/domainset/whatsapp.txt",
       "producer": "writer",
-      "size": 836,
-      "sha256": "4f64335c54e2e1a369d2faa2d276251e221110a1faec5bdd82a9e29bc49d72fc"
+      "size": 827,
+      "sha256": "e83faecdb1e9ad61b0d59a80c4c469e7439f8206f941bc5b5579c69ca5539a4d"
     },
     {
       "path": "Clash/domainset/xai.txt",
       "producer": "writer",
-      "size": 715,
-      "sha256": "21ecae180436e427fcccb7ac6faba83bba828d0e79cf25227c3bb97488329299"
+      "size": 706,
+      "sha256": "37fe23077d526a10dbe496895567c848a3b979218fb6d58c8418ecc57cadc0f4"
     },
     {
       "path": "Clash/domainset/xbox.txt",
       "producer": "writer",
-      "size": 1422,
-      "sha256": "249347fe7d7133ac6a1622666ca377faf67308cb6cf64b82383a55c2fdc98cc3"
+      "size": 1413,
+      "sha256": "295d9173195fc52abbaced08570b405e1feeb0c0da90081e7effd16045fe9bac"
     },
     {
       "path": "Clash/domainset/youtube.txt",
       "producer": "writer",
-      "size": 3385,
-      "sha256": "58144a9f52219f93152a8342cdd0712bef9ba4fc41a59a457e5d4abfe3246e4b"
+      "size": 3376,
+      "sha256": "c0d07d8a4846f2611d0ba34f97668ffb595d7c55043619e5f2cc6898ef9dab0d"
     },
     {
       "path": "Clash/ip/ai.txt",
       "producer": "writer",
-      "size": 31386,
-      "sha256": "ac610bf94030f955f764f0888e2f3ce23ca7f52d0036b7f70234455c26c90dc1"
+      "size": 31380,
+      "sha256": "bf634fc8d0e6c468ac0c8babdfd0839d20b0b0833665e8f14994daea3c3064ec"
     },
     {
       "path": "Clash/ip/apple_services.txt",
       "producer": "writer",
-      "size": 872,
-      "sha256": "651c89aac64974db6717af6b6c26605260d0fa3c1f3d770dafd2c2cfdeba3e9f"
+      "size": 866,
+      "sha256": "4255a6e3b055d4c16d4a9b255c8facffe1d45bcbecd232c6a37ee3d4256d5ec4"
     },
     {
       "path": "Clash/ip/cdn.txt",
       "producer": "writer",
-      "size": 629,
-      "sha256": "fc7d00fabe69dfc0bea64ffd9c4b1bc5f1a0fe3fd63963090719ffe818d483ab"
+      "size": 623,
+      "sha256": "118ac8c52a8c1fa6b7f7d69c41d60a8b7d3cdfc86d0c33eaf24cdbee2c063151"
     },
     {
       "path": "Clash/ip/china.txt",
       "producer": "writer",
-      "size": 234170,
-      "sha256": "1d07646159999d4fa7eb566781df6b1a2a40fc2d62bbf29acb1b9bf1e859814e"
+      "size": 234161,
+      "sha256": "4d67b1d75ee1de47bb42a1efa3b90dcbeea85b4c655d8165132af1c063d26f30"
     },
     {
       "path": "Clash/ip/domestic.txt",
       "producer": "writer",
-      "size": 624,
-      "sha256": "9531bf39f34f23aaf50cd205501e01406a7e944ad9eca858f7950bed2282ce5a"
+      "size": 618,
+      "sha256": "4b2031e9b38fd49524fd35874b010cb1dca065bc76e02d8dfa9c30d2913e5720"
     },
     {
       "path": "Clash/ip/download.txt",
       "producer": "writer",
-      "size": 952,
-      "sha256": "81fffd18b4fc42f1e0094f53ea8c900a1a9eda2a1d20277ee49d5e8f99c230a8"
+      "size": 946,
+      "sha256": "78847a4310473e91fbc05fd371c17fdb52add260479d88a02cb72702816124f3"
     },
     {
       "path": "Clash/ip/lan.txt",
       "producer": "writer",
-      "size": 751,
-      "sha256": "3b9bdef3631778d87fc1f34ba91704fffb6b89206660a2eeb53e9be718eda0ce"
+      "size": 745,
+      "sha256": "cf0cb3c9420709915982902d81712b7338bf92da9a20ce215049b7ce9a36789d"
     },
     {
       "path": "Clash/ip/neteasemusic.txt",
       "producer": "writer",
-      "size": 1152,
-      "sha256": "a35e1b7b9fc3ceb4fc791b954dce3e1dbafe08bd147f1c02a308c22a525590c6"
+      "size": 1146,
+      "sha256": "3b0205808e13b8b7d5d2471fe7d7ad90f1ce2897f2f67c827be076a05a8f9114"
     },
     {
       "path": "Clash/ip/openai-api.no-resolve.txt",
       "producer": "writer",
-      "size": 945,
-      "sha256": "e3e5a21e483b71eea6e91d364d6c54bcc035f3b88567b4921ff8f408c9492b14"
+      "size": 939,
+      "sha256": "4151b26c6a27453dbef15129e6900eb08cb5f4befa633675a8be5697c4afc423"
     },
     {
       "path": "Clash/ip/openai.no-resolve.txt",
       "producer": "writer",
-      "size": 1600,
-      "sha256": "3127f10e448cafd654940e6afa51f598a34e853e57b62d5db9cc362f976d7ea2"
+      "size": 1591,
+      "sha256": "69ad7dc237f55b8279d8261af5d20e5d3b5ba056949afc20b7b7b5bf2a390170"
     },
     {
       "path": "Clash/ip/private.resolve.txt",
       "producer": "writer",
-      "size": 918,
-      "sha256": "dc9419d3b65eb5e7d499aba663c1ab8b170f5d7250454d0030b5255a3f6d52a6"
+      "size": 909,
+      "sha256": "c75940ac153229eaba30b0e30dedd8f3e90cfe3b8c112b88bf0582037a8ebcc0"
     },
     {
       "path": "Clash/ip/reject.txt",
       "producer": "writer",
-      "size": 22378,
-      "sha256": "5baf1cd77b63e9e7784cf070e42423dfe060536c72e2c47b2da0edde41e8ee40"
+      "size": 22372,
+      "sha256": "439b37e9811e756135ba03d49be9edac906de5e266021c62fd1f2971a8aa4831"
     },
     {
       "path": "Clash/ip/stream.txt",
       "producer": "writer",
-      "size": 1927,
-      "sha256": "f83b016fe35405d69213222d1a99fd71db01dfa484c6d157e4a2fe7aba7660fe"
+      "size": 1921,
+      "sha256": "9cbe61e1fe913005f0a103d0fb92adec1546959101bd275135e7fea67e5e2c10"
     },
     {
       "path": "Clash/ip/stream_eu.txt",
       "producer": "writer",
-      "size": 512,
-      "sha256": "ea0faae9d6c689d8ea6cbdba77eab5ef3abbd8046ba6c8f3e7d21b33b3b2ca37"
+      "size": 506,
+      "sha256": "7a5342b38880559abf2edea75b9613b93ea6eeaab303edf27329b09b6f6cca01"
     },
     {
       "path": "Clash/ip/stream_hk.txt",
       "producer": "writer",
-      "size": 574,
-      "sha256": "142a098efae56ea5a09f2ee6e6495e4c475445404daf82f9244c83cc811f271a"
+      "size": 568,
+      "sha256": "a2d5e8af1d24ff420da04ed4ffc791029129a727a26f0b8efd6625bed162d7fb"
     },
     {
       "path": "Clash/ip/stream_jp.txt",
       "producer": "writer",
-      "size": 573,
-      "sha256": "5b3ffab086c863d67f224c780c8d6eb21d1141d0ce07a915975272cd37136431"
+      "size": 567,
+      "sha256": "cf48b2415ab6bc79c3e63a8d73a9ec13d0d81db752f13c1b48fa3c8434cc8010"
     },
     {
       "path": "Clash/ip/stream_kr.txt",
       "producer": "writer",
-      "size": 509,
-      "sha256": "6058d3649f73b3c3e1b4e8a4937f8c12917e0eeca08dc7c3f35b5a108c5488f8"
+      "size": 503,
+      "sha256": "8287a25c4abe67091be184d05564c3741f643e10c0baf52c1fc9e8c918f8314d"
     },
     {
       "path": "Clash/ip/stream_tw.txt",
       "producer": "writer",
-      "size": 587,
-      "sha256": "11139f87cf3ee5409135a4cda6c43a9875fac96011e4bc6a1cccc577b40d28d9"
+      "size": 581,
+      "sha256": "8e0847656f73b16d068ffd0198f67b3d497389ad9b1d202def88b905faf82111"
     },
     {
       "path": "Clash/ip/stream_us.txt",
       "producer": "writer",
-      "size": 663,
-      "sha256": "d3ee3cf84ffa8ce9b815a1d3bdffadb9ea667e73e837de5b3f0fa908c425f5da"
+      "size": 657,
+      "sha256": "b028a8cae46c6722ebcbfee1b9e412288b6f2c4f177864ba4fb13534f3c7b99c"
     },
     {
       "path": "Clash/ip/telegram.no-resolve.txt",
       "producer": "writer",
-      "size": 1212,
-      "sha256": "d869f57a7efcb26140beddd355e3525fd654a0fce750bcd7d0afefc9c924111b"
+      "size": 1203,
+      "sha256": "b534d84fdfe7a418bbe25a99b3afe8c6ca2707efcf43833852d55536b381463e"
     },
     {
       "path": "Clash/ip/telegram_asn.txt",
       "producer": "writer",
-      "size": 743,
-      "sha256": "65aaa8a2cd870bde51f7a338a7a19ebf30d3e5d337c6d6c46787b611a4c8b336"
+      "size": 737,
+      "sha256": "9e3e22d1eb2b0f43c4164b450130ae84d1f1f8524059cd7614a3de78d3ed0de1"
     },
     {
       "path": "Clash/ip/teleproto.txt",
       "producer": "writer",
-      "size": 1174,
-      "sha256": "4e6bee81e5cd9763850ed282bc3c782773a0641bc7571fe1a44b47461b8419d1"
+      "size": 1168,
+      "sha256": "7edebca5291df9507c48a81fcecffbae3fb935565553a2a410db7e94aeb94673"
     },
     {
       "path": "Clash/non_ip/ai.txt",
       "producer": "writer",
-      "size": 2014,
-      "sha256": "2ceb45c7b8db13a7700a4af10102e2227fcd6358d0d3a3899349fef688b16f22"
+      "size": 2008,
+      "sha256": "6688d6134f51b600698eb82dde80a562c009dec554fee1b6511a2cf636ae3743"
     },
     {
       "path": "Clash/non_ip/apple_cn.txt",
       "producer": "writer",
-      "size": 884,
-      "sha256": "d4d0c7df4aef734ec96f9d5f97669190ec4eb5b67aebf79351b54928f0c5859c"
+      "size": 878,
+      "sha256": "311fa934952919a6b331b32c5c1897ebd2a6e49620ff6a39e6da131ec9722513"
     },
     {
       "path": "Clash/non_ip/apple_intelligence.txt",
       "producer": "writer",
-      "size": 689,
-      "sha256": "f389779ba8e5adbd443358a1a3ee557ec5080b84092cfe02e281432abce00989"
+      "size": 683,
+      "sha256": "ab8b6de1518ebe21f2ffc143608ff3e6b8396ef12d9745799fb019932d46d07b"
     },
     {
       "path": "Clash/non_ip/apple_services.txt",
       "producer": "writer",
-      "size": 1215,
-      "sha256": "dc5b559bc642dd49ff686f149e7592ad66b95015a84f603d73da96cc5c685899"
+      "size": 1209,
+      "sha256": "fcab3f75837bc221a1099c4bf20d09c7a75de9404fb4110f43b5cd095af9aa88"
     },
     {
       "path": "Clash/non_ip/cdn.txt",
       "producer": "writer",
-      "size": 3547,
-      "sha256": "8bbdfb8c6b96ab9f2bb226dd0966d764cdc7e670923a597237e72ee5a830d72a"
+      "size": 3541,
+      "sha256": "b785060a2e209754b2458e60c94ac2618f99db646939f8a7362be6893588af65"
     },
     {
       "path": "Clash/non_ip/china.txt",
       "producer": "writer",
-      "size": 723,
-      "sha256": "fc31fd0b6dd46db2c14543115810f4d5d67c289cebf1c2af861fba6541784c1b"
+      "size": 714,
+      "sha256": "743caae57a44df75091654fcb8eddb3c2b92662dd8d365efa1912f97b83de4ba"
     },
     {
       "path": "Clash/non_ip/cloudmounter.txt",
       "producer": "writer",
-      "size": 490,
-      "sha256": "6ff4f3b89deb327c3b1d898a3a6c48782bc8013a29de25c0a16e360cfe989f78"
+      "size": 484,
+      "sha256": "5e1b3f946145f8fabff52682d71fa378d294d68f22ac4c47ad8d7953a7758d1c"
     },
     {
       "path": "Clash/non_ip/direct.txt",
       "producer": "writer",
-      "size": 6337,
-      "sha256": "b44244542777e2ac45e0a3f1a1febef82fe66e21de01c88ae275c7be341e7b61"
+      "size": 6331,
+      "sha256": "a32a00c5a327029894810bfe12f0ac158f2b1a1f18d4abccb42f768ab692eab6"
     },
     {
       "path": "Clash/non_ip/domestic.txt",
       "producer": "writer",
-      "size": 22667,
-      "sha256": "7b418a879c836fe660eed937c01d6c88892a4d0e73e91e76843472764506941a"
+      "size": 22661,
+      "sha256": "f169ea853328a5cfc3d9bc69e169cf6d4ee7a4f5a21bd814c420c1d790ad775c"
     },
     {
       "path": "Clash/non_ip/domestic_cdn.txt",
       "producer": "writer",
-      "size": 1191,
-      "sha256": "e11d23218fd6775e9a02051cd147ba3f25aa96194ca3b53f9ba195581f374c1a"
+      "size": 1185,
+      "sha256": "7f870857c471264604e651e9068be35589603b938b8305e2accb9f70efa7216b"
     },
     {
       "path": "Clash/non_ip/download.txt",
       "producer": "writer",
-      "size": 890,
-      "sha256": "bf93d89f34794ae894cb142e014cd1e8780c7a7e3a7785b0bf2449d016ab52bf"
+      "size": 884,
+      "sha256": "807ad5da2079b4987f9cfb4df9a877faf6f90862c125f58a00cb6bf528caccf4"
     },
     {
       "path": "Clash/non_ip/global.txt",
       "producer": "writer",
-      "size": 3926,
-      "sha256": "70dd12dcd5bcbdd224a1f710cd94f7a3e18ffb5e9cedecff73695385c7109a7a"
+      "size": 3920,
+      "sha256": "ecd1f39e49cc195ef8e52967a6212be3937762a4129c6dfacbfb527440aca871"
     },
     {
       "path": "Clash/non_ip/lan.txt",
       "producer": "writer",
-      "size": 1926,
-      "sha256": "b1aa6670c67b5e87acf91a5bd6fafeaa28534741cc20b62567ccf4fd69bfaec4"
+      "size": 1920,
+      "sha256": "0973afea3d7522bc55b64de094005ba8169a340688a0e9f3ce9e55794f33c84f"
     },
     {
       "path": "Clash/non_ip/microsoft.txt",
       "producer": "writer",
-      "size": 1241,
-      "sha256": "19a62ff5b7d431db8a8bc3ca2d7fa64a4a0f429bdf5da6d061523517fa6e3162"
+      "size": 1235,
+      "sha256": "f3916323d92d261c12794751db50e12c7ae7a9b01eb2189ffd253b21a3a28318"
     },
     {
       "path": "Clash/non_ip/microsoft_cdn.txt",
       "producer": "writer",
-      "size": 2891,
-      "sha256": "27d02a687e58a4c3b8e9eeaa61ad4e78c7c50a1c1b0ae200cbabe0d4d935d378"
+      "size": 2885,
+      "sha256": "1d0cbd5996f9e2ec4aeeb275f20a874fbc8b2083ffe84eefebdefb26b61c13a2"
     },
     {
       "path": "Clash/non_ip/neteasemusic.txt",
       "producer": "writer",
-      "size": 584,
-      "sha256": "350289026eac00c644bc652c06dfd429fe08f6b1859d9b42f5faf9e2126c868a"
+      "size": 578,
+      "sha256": "b136d1ac65297311582ec971c94dbb49f7aef8c54dc755536cd66023730197b3"
     },
     {
       "path": "Clash/non_ip/reject-drop.txt",
       "producer": "writer",
-      "size": 1418,
-      "sha256": "3673f86711485d9040a83d80173667872d456a2efcc0ee6833bab5bd0ace9024"
+      "size": 1412,
+      "sha256": "dd43a0d7f175c5eee09740585d55a068d5475f224ba16c5fea5214670a1fc709"
     },
     {
       "path": "Clash/non_ip/reject-no-drop.txt",
       "producer": "writer",
-      "size": 1912,
-      "sha256": "9cf2eae677772b6522950fdd5382cf7d15cb06036dcd095313cf1df5ee06dfeb"
+      "size": 1906,
+      "sha256": "d6903c858d8860baff7fff0196ed540052be3bd7adc76f0fdae9aed852090caf"
     },
     {
       "path": "Clash/non_ip/reject-url-regex.txt",
       "producer": "writer",
-      "size": 666,
-      "sha256": "567c0b73ff0f9b03c57882014814454032c39abcabe9ecd2527eb56d542d6d9a"
+      "size": 660,
+      "sha256": "bada9b4cd0433a887bdbe19742e3d229fd44fd952fd6fcf6943e521cbd1a4772"
     },
     {
       "path": "Clash/non_ip/reject.txt",
       "producer": "writer",
-      "size": 13173,
-      "sha256": "6553acd56032d75d21991524c37cafdf66c8db3ddb7a97c999524421b8d3f9fe"
+      "size": 13167,
+      "sha256": "ebb2c411a87f21a8e802fddea8cfe34d06be6ae09f6d88f838d71c3911b8e485"
     },
     {
       "path": "Clash/non_ip/sogouinput.txt",
       "producer": "writer",
-      "size": 870,
-      "sha256": "c6635948ee49c34d3b2729106ee6fa7eef5f7fbd478ab50dcac535471231e048"
+      "size": 864,
+      "sha256": "dce8f1072e23f9f2388d215fe029e1d44309f8e0ae8b67c19f0bf50d3039e968"
     },
     {
       "path": "Clash/non_ip/stream.txt",
       "producer": "writer",
-      "size": 9509,
-      "sha256": "0eb1f528d08e30a95a62fe54806d571d53102b70686343baf6817e834a29544c"
+      "size": 9503,
+      "sha256": "b06bbacc8b1eeb9e54b31188ac65d663f5ec745d061ace5dd03cfa1525a4077b"
     },
     {
       "path": "Clash/non_ip/stream_eu.txt",
       "producer": "writer",
-      "size": 715,
-      "sha256": "6a114b8d9a2fbd71a6334412b64d7f00e1e4ac81d1621c9019aa91c55a1817c5"
+      "size": 709,
+      "sha256": "a11521e62d2831baba7e45c04a492907229602f529b6b3d8c9407bdc9df2c8b1"
     },
     {
       "path": "Clash/non_ip/stream_hk.txt",
       "producer": "writer",
-      "size": 1583,
-      "sha256": "79dfc5dadf0a6fd1a2b7e345347a3c73e6283fc82019cbf59083bc9080047652"
+      "size": 1577,
+      "sha256": "078c420863d44e9b63a9b37419c0b0fd78bd4ca4fb71017ee2666c72d9163ef7"
     },
     {
       "path": "Clash/non_ip/stream_jp.txt",
       "producer": "writer",
-      "size": 1238,
-      "sha256": "10fe30ad6fbbe534c2a71626d2b60dca96e7b3ac96af15266fbe275384040f80"
+      "size": 1232,
+      "sha256": "64cfb31d5a9eddd13a87f8e69dc17fd36209d8e9bcce891e75e0297de109e30c"
     },
     {
       "path": "Clash/non_ip/stream_kr.txt",
       "producer": "writer",
-      "size": 564,
-      "sha256": "24d1367b4ea5c0c41455ef9df0a4c385c857663b5b38bd0403b9411d020717bf"
+      "size": 558,
+      "sha256": "854be3e7f78c8c51b0fb05696e772170f52065eec0cf0c8709bf24413680dd15"
     },
     {
       "path": "Clash/non_ip/stream_tw.txt",
       "producer": "writer",
-      "size": 1585,
-      "sha256": "7028be05da830f6d7877c7d2e213b135f022fdf8e5822dba77a31c80a12244fa"
+      "size": 1579,
+      "sha256": "907cdd1890813fbb8bed87f2560e6ee78202b9cad98d4cf66bd34b3f5c5f3868"
     },
     {
       "path": "Clash/non_ip/stream_us.txt",
       "producer": "writer",
-      "size": 1828,
-      "sha256": "73365c550f3354f395d995089b3b5556c8ac72b5ddcd940790ba2a8fefdc4963"
+      "size": 1822,
+      "sha256": "8e4a71e35d19d76ea5279e48d2d89d8d7779ad96722680a3e1333859ef35d21d"
     },
     {
       "path": "Clash/non_ip/telegram.txt",
       "producer": "writer",
-      "size": 565,
-      "sha256": "217c712e95857ee7fbb72f44c670130353e2a8c5dab08dfdedfdce9b16efab82"
+      "size": 559,
+      "sha256": "086f64a522ce2face33ef64f1049c712809197f76a58ccd79a47e0ff131787a6"
     },
     {
       "path": "Config/README.md",
       "producer": "writer",
-      "size": 716,
-      "sha256": "ca7eb3f6cb8f052fbbef464bf701aa28b8c4bb428465326e3bff29c6e9278f52"
+      "size": 710,
+      "sha256": "3e3acb43636ddae7c65f4fb1ffd24af6b6c80fab16684c3d7d786d87634afc28"
     },
     {
       "path": "Config/Shadowrocket/advertising.conf",
       "producer": "writer",
-      "size": 13863,
-      "sha256": "8c19ab21980ea6e72e47ac9c4fd00f296b2426a59d0ec86065e1e3b95239f8d3"
+      "size": 13494,
+      "sha256": "62a9d3330eecb345ec2b13f74b4fe98754355d8f44e43586a80baa7fa87379f7"
     },
     {
       "path": "Config/Shadowrocket/advertising.svg",
       "producer": "writer",
-      "size": 2856,
-      "sha256": "e55970698410624f07f49d72723529237b5b2106158f79f4359baa2abdbdfd35"
+      "size": 2883,
+      "sha256": "b973b073a82c0bd194e06d99e4f9d128abab886c7bdd0f37a268870b5b31cd5f"
     },
     {
       "path": "Config/Shadowrocket/standard.conf",
       "producer": "writer",
-      "size": 12926,
-      "sha256": "d51487fc991aadadd0a01324535f566f305ecfa14d024cf645a7a01af08e689b"
+      "size": 12584,
+      "sha256": "77f958a6c4e3f5d09189ddb3cfe5f88f2760d4db3f25c255d5e7042d923b4e1f"
     },
     {
       "path": "Config/Shadowrocket/standard.svg",
       "producer": "writer",
-      "size": 2907,
-      "sha256": "9a9d7afef1f193b1e52c340027440555da2e5266dfdd590cfefe1f17b6431932"
+      "size": 2828,
+      "sha256": "75754b52c865711345757abf038d2cdb767cb223ae0ce6cc74cb2b634cec72f1"
     },
     {
       "path": "Config/capability-gaps.json",
@@ -1783,38 +1783,38 @@
     {
       "path": "Config/mihomo/advertising.yaml",
       "producer": "writer",
-      "size": 38659,
-      "sha256": "0a8e6092e10fbfd671999dcb88fa1da06255ac287805bfc5e1326445c486e16e"
+      "size": 38293,
+      "sha256": "600316327f4dc7e86bc6783cf3f3aa0b7dc58cbd8a2cdda81ee45d9664e1a089"
     },
     {
       "path": "Config/mihomo/standard.yaml",
       "producer": "writer",
-      "size": 35864,
-      "sha256": "995bcdea0cddd5fc721a09479d7b9150d722a70f9e8fdd7b753c31411fc158f7"
+      "size": 35525,
+      "sha256": "70464ce3fc1e53f285a48d0ed8bac5baa4d6ba974da985a7e2b89ed79440246a"
     },
     {
       "path": "Config/singbox/advertising.json",
       "producer": "writer",
-      "size": 58333,
-      "sha256": "1f3bc54a5f040dc3ad9d7ef667bb8ee0639d0cafdc671e867f458e78dd9ed7b4"
+      "size": 57967,
+      "sha256": "62c667e8f6ed319e243f6b79086533ae25660055f983aa12ae75aac7140a59ed"
     },
     {
       "path": "Config/singbox/standard.json",
       "producer": "writer",
-      "size": 54724,
-      "sha256": "632cc191fc71b59534d5c87201cb64493d7d6266b8742ab8cf5d8d7e9b8e13ef"
+      "size": 54385,
+      "sha256": "c23491d3baf61a2919ce1c1ae3bbcb7156d2c505b8e3e1904482233a5e40c1a3"
     },
     {
       "path": "Config/surge/advertising.conf",
       "producer": "writer",
-      "size": 13794,
-      "sha256": "e3bb4d110a6a62c2186545dc7ecb4eac63b6e82b65c250179c960e8e49b07cc1"
+      "size": 13428,
+      "sha256": "04d84dc6fb3c9008ea96cfb0d887d117ac75d6e454720a24e94260011db2069f"
     },
     {
       "path": "Config/surge/standard.conf",
       "producer": "writer",
-      "size": 12847,
-      "sha256": "1f83950c9fc0eb5ee14cb73d8f8e17879de548b8329bbdf68548e9efafaebd7e"
+      "size": 12508,
+      "sha256": "55cd2d04011909269531e43f372ea3878ff96fb568f6aa1589299f59448bc026"
     },
     {
       "path": "Internal/august_asn.txt",
@@ -1849,80 +1849,80 @@
     {
       "path": "Internal/mihomo_nameserver_policy/alibaba.txt",
       "producer": "writer",
-      "size": 3010,
-      "sha256": "13641ab1ea7a9afde63f2b167a97d79a321cfe2121ce93f5e193c72dccd25a54"
+      "size": 3004,
+      "sha256": "a06fd94da2c5e05e12bac8f35828949d6ca84f583bcbaaddcb1b741f58f42648"
     },
     {
       "path": "Internal/mihomo_nameserver_policy/baidu.txt",
       "producer": "writer",
-      "size": 1589,
-      "sha256": "e39143f9c53e4b6e706361aac17ab5889468fd85e8dcc5757b09bf6eb52b9ecc"
+      "size": 1583,
+      "sha256": "d299dc605d8f7f9e17b7232842f7b144e3bd454143595d658bb7d9760b44aa1a"
     },
     {
       "path": "Internal/mihomo_nameserver_policy/bilibili.txt",
       "producer": "writer",
-      "size": 1189,
-      "sha256": "1c19dcc87baa84eeb5b85359f08935735127d56157b24134b7c42843ee3578a9"
+      "size": 1183,
+      "sha256": "f99c08ee50f08de0574f95df5beb6c51ae010a7a73ddba9ccf9558950c3b482b"
     },
     {
       "path": "Internal/mihomo_nameserver_policy/bytedance.txt",
       "producer": "writer",
-      "size": 2656,
-      "sha256": "57f2864f55f6637c273aa8a8eebc1935fd093d89e15eb38c6c85425855eff025"
+      "size": 2650,
+      "sha256": "6c6548b61615ad56b85f107c68cd268c9047bac95604def9878a4a63b144fd2b"
     },
     {
       "path": "Internal/mihomo_nameserver_policy/hotspot_captive_portal.txt",
       "producer": "writer",
-      "size": 879,
-      "sha256": "4009266b79dd0559ad318eefae1b0c4433ec7b84410b86c00eb630f4b33da7db"
+      "size": 873,
+      "sha256": "47f6aabdd44912b613b899ea6dd6409513f8c6a72fccf47f32927c5eb4d19541"
     },
     {
       "path": "Internal/mihomo_nameserver_policy/lan_with_realip.txt",
       "producer": "writer",
-      "size": 878,
-      "sha256": "ebf1fac74ee657f08092b1809505e1839114b6b21f9ea14d44ff426f149a9cc9"
+      "size": 872,
+      "sha256": "663e605ea1b4ecd2fc7a396245fb1915cbe3efb9f885c0cd0b1775a618a777a7"
     },
     {
       "path": "Internal/mihomo_nameserver_policy/lan_without_real_ip.txt",
       "producer": "writer",
-      "size": 2073,
-      "sha256": "10403395fd07cd1f1c01d751001b79b822f4674fd709fef931ae5dc81046646b"
+      "size": 2067,
+      "sha256": "f2b90f0499ae1738cb2b733d1b135878746936cef32759c73844358cb0751256"
     },
     {
       "path": "Internal/mihomo_nameserver_policy/lancache.txt",
       "producer": "writer",
-      "size": 5192,
-      "sha256": "b1ca651f33d0277e1488726101b82b70bff188f392ba6735bf427c94f001620c"
+      "size": 5186,
+      "sha256": "fb29a47687a78ebfe0851ad5b0b99daa3c137169c0c4355a78f47d00355ac623"
     },
     {
       "path": "Internal/mihomo_nameserver_policy/qihoo360.txt",
       "producer": "writer",
-      "size": 1306,
-      "sha256": "8f48b05bd9e555659d5ddcc3d3079eac6907e2a7113ef504911439ac63ef1c51"
+      "size": 1300,
+      "sha256": "f62b3b9f322b8d97d04d6bb785f79a786e04892a6ba31f15a3cb58cc07890d50"
     },
     {
       "path": "Internal/mihomo_nameserver_policy/tencent.txt",
       "producer": "writer",
-      "size": 2042,
-      "sha256": "306813dd0621f02e2c914120c3d7191c5412e6ebb5f59c8ce256393425399543"
+      "size": 2036,
+      "sha256": "7fc3603c85b8c51e90e21c0228945e6af4358d245f770595f314eefe38921bb1"
     },
     {
       "path": "Internal/mihomo_nameserver_policy/xiaomi.txt",
       "producer": "writer",
-      "size": 1242,
-      "sha256": "35c6c789962d6588981d534aef3971ce7948993b8c3b9d7c2b0a747334e5accb"
+      "size": 1236,
+      "sha256": "a668f93d93a40ab7d717fa091f4ee009fb040a80fe0a9f4e12649970b8c6afc9"
     },
     {
       "path": "Internal/mtproto-dc-config.json",
       "producer": "writer",
-      "size": 2454,
-      "sha256": "c77da2ba36b60e32b133fb845328ace209b541a67a9868720d409620ae86c216"
+      "size": 2644,
+      "sha256": "0b11ead9e17d6ba27a44769974086c767181f8fb2377b18c86a9339ff437f510"
     },
     {
       "path": "Internal/reject-adguardhome.txt",
       "producer": "writer",
-      "size": 3973434,
-      "sha256": "1e45fed04e2bf5f3bf35fd72ca12c76a77fbbaf47976d6a82cf1177794fe0f63"
+      "size": 3973794,
+      "sha256": "c125e2edbc59c1e328f798d134bbd609dc91142f95ff3f5960ad949b8db104f1"
     },
     {
       "path": "Internal/rules/domainset/advertising.json",
@@ -2671,734 +2671,734 @@
     {
       "path": "List/domainset/advertising.conf",
       "producer": "writer",
-      "size": 17203,
-      "sha256": "47ff95d873f4e044b79c47b83758c7393e05dc10e5fe3c0619c4b6643f2a65fe"
+      "size": 17194,
+      "sha256": "583a72da530b1f2f8de17f39a73c29edb4f13595579ebf03f810507be8e08065"
     },
     {
       "path": "List/domainset/ai-other.conf",
       "producer": "writer",
-      "size": 4130,
-      "sha256": "89423b901f87006aaf635f42a9967acb93d344d32230df03ab708431e438d698"
+      "size": 4121,
+      "sha256": "c19463712b20a58f7de358a7780a81fe2bfc5738a81c62defd6441599d443a49"
     },
     {
       "path": "List/domainset/anthropic.conf",
       "producer": "writer",
-      "size": 1089,
-      "sha256": "d0e85369f06b5e145a94c04792e695f9988cabc236580989a8d9952fc6fe98a8"
+      "size": 1080,
+      "sha256": "b6f60a82ce1fc62b04370f4843244911ade9411412fc261dd0b48d1f0a31f6e5"
     },
     {
       "path": "List/domainset/apple-cn.conf",
       "producer": "writer",
-      "size": 881,
-      "sha256": "3c57caf90cd3cbc3a634f4b9a02781f052f5c66b3e38c3b6fb6517ded0810377"
+      "size": 872,
+      "sha256": "efea57690343aff3fb3427c17f2938f7bb794ba9fc51a6ab0710a0996880c29e"
     },
     {
       "path": "List/domainset/apple-intelligence.conf",
       "producer": "writer",
-      "size": 799,
-      "sha256": "16eb5d59a2fc0fe0f2b726f7e1cbfce2d1e514cd6eb30402aa8893f7fa006483"
+      "size": 790,
+      "sha256": "f9ae09b0731899e1ffe252536bebc9f5f715fed312cd72f538023b9d26e8ba89"
     },
     {
       "path": "List/domainset/apple-music.conf",
       "producer": "writer",
-      "size": 865,
-      "sha256": "f2a77df9de3a49813238ec64cd58373d5f96935c22f6f5c992682f846485df0c"
+      "size": 856,
+      "sha256": "97067c09b00f65a40ea1155891c7109ed609739d9562229c3f7c771728971ded"
     },
     {
       "path": "List/domainset/apple-tv.conf",
       "producer": "writer",
-      "size": 843,
-      "sha256": "33aaa631793f3d455f8931bd7d1e4750ea5c9ab173d20db934f07a21d8498c6c"
+      "size": 834,
+      "sha256": "bf8bcb124f5062bd1cc18876215609bb3b848621e11ea972680ed633502eee0d"
     },
     {
       "path": "List/domainset/apple.conf",
       "producer": "writer",
-      "size": 31213,
-      "sha256": "b4b14cee4baec972ef8049d6ff64d99257db34fcfadcf6d413fe8201f086cb26"
+      "size": 31204,
+      "sha256": "67c57ffe0cb3f0a69e144ec28277c04af3cbf1da32544b2f07e48e7bc12e3903"
     },
     {
       "path": "List/domainset/apple_cdn.conf",
       "producer": "writer",
-      "size": 4686,
-      "sha256": "7cdbb42ec4077a2e5c7465e8f5bdb6ac37d2946a7fea9ea95a090c11a8980d99"
+      "size": 4680,
+      "sha256": "62f3bde1fa2044b8d6529bd9d524f35ad1365b3d6f626fb8a42edfdc1a442525"
     },
     {
       "path": "List/domainset/aws.conf",
       "producer": "writer",
-      "size": 1980,
-      "sha256": "549836bbe96088811e8d88dbc4f114b104a1f864018457fad006d6bd0dab9a0f"
+      "size": 1971,
+      "sha256": "942dabf89c2feea3c9627cfb215f2a9b1f17c66d596c7996e789ff138b3f1231"
     },
     {
       "path": "List/domainset/bilibili-intl.conf",
       "producer": "writer",
-      "size": 964,
-      "sha256": "60966cb6352429a8f92e8db47bee99534240e4cde8d923c8b280351795a932eb"
+      "size": 955,
+      "sha256": "a617082f001e2ac823ab83817acc9dd6b44206aa097db7a2714f148c60ce67c3"
     },
     {
       "path": "List/domainset/bilibili.conf",
       "producer": "writer",
-      "size": 1386,
-      "sha256": "61fdb86cbf902107390ed6a1f3a1e1dc6eb7c058e14134444199b3fc71633456"
+      "size": 1377,
+      "sha256": "18c93415bdcbe53184fc7ca322bcf7c75662aa5467500a4d68f12ff97b1271b6"
     },
     {
       "path": "List/domainset/cdn-cn.conf",
       "producer": "writer",
-      "size": 1900,
-      "sha256": "1c1149e9ae1d6fbf3bd099c04fc47713f7a15f7ef7c33f2f55ff02a9c6122b5b"
+      "size": 1891,
+      "sha256": "db55ea22ddeb351710a35a468d5de46db15a92d681fada3483b30171998adb7a"
     },
     {
       "path": "List/domainset/cdn-global.conf",
       "producer": "writer",
-      "size": 3907,
-      "sha256": "ddf562396e1a2c0cf07c0f48c94ad8100ca64732a8796bdcd166356e6362a134"
+      "size": 3898,
+      "sha256": "ef06025c50d3b54f600db472d3066f7655f09e76c1d965c0c9fa82332fc56a6a"
     },
     {
       "path": "List/domainset/cdn.conf",
       "producer": "writer",
-      "size": 89847,
-      "sha256": "08a6ccf1fd79157b56b079b2f069f850609f1c6adba7db404fc06b8455444a61"
+      "size": 89841,
+      "sha256": "b5ac1f10598e1416f2708033a435658499c01e1ef08fbf73d87fecbe3244212a"
     },
     {
       "path": "List/domainset/china.conf",
       "producer": "writer",
-      "size": 11648,
-      "sha256": "8ed2e0bf936b3ac7b478ef044de573bf8b99073cf2983c5ccc1665bbf3169877"
+      "size": 11639,
+      "sha256": "00d787ccd9ffd1f9fddc8e248421fe2253146ed1f875c0b28a9adca98e2c6771"
     },
     {
       "path": "List/domainset/cloudflare.conf",
       "producer": "writer",
-      "size": 2074,
-      "sha256": "ceedcc4734cffaf8ff68d74be07e058dd95e1cb19489573be98cd6ed50bbde22"
+      "size": 2065,
+      "sha256": "7a780decee74969fe87808da7d056ed5a41e92df87c1a45967b91664fe6435fc"
     },
     {
       "path": "List/domainset/copilot.conf",
       "producer": "writer",
-      "size": 957,
-      "sha256": "5eeab33178ab91771f80faaf38914f0f06f372ce993a03dc02c4d59314314149"
+      "size": 948,
+      "sha256": "64142495d1d265c11f9a10a97e66d33044908c2f6173abd2cf30153737e6936c"
     },
     {
       "path": "List/domainset/cursor.conf",
       "producer": "writer",
-      "size": 710,
-      "sha256": "e728b3f9336c19e7388565a2e86e2c01096f23d4fd61d0b3a759826333eb8fcb"
+      "size": 701,
+      "sha256": "9f735377fc64df322060cb4ce8ef28c227ed4ff0ba62cd849b4c05ddc532b7e7"
     },
     {
       "path": "List/domainset/developer.conf",
       "producer": "writer",
-      "size": 11802,
-      "sha256": "f7612a54be3f711a22f290f1719f4efa46fc3649c9cbbb11f6ac911913d92721"
+      "size": 11793,
+      "sha256": "75ebed8a40361074e94b306375ba30d07076f88e7cf6486c6c00b7a62610ac41"
     },
     {
       "path": "List/domainset/digitalocean.conf",
       "producer": "writer",
-      "size": 768,
-      "sha256": "0a7ea98804d823a6b6f3216da930c8d8fd22acaf6e8a8577a88d8266db8795d3"
+      "size": 759,
+      "sha256": "475a50e79bf7f5d8ebcb847bb9b17a76acbd171fe75ad80a6ba3b0aac8101dd0"
     },
     {
       "path": "List/domainset/discord.conf",
       "producer": "writer",
-      "size": 1175,
-      "sha256": "f4c0916cbcad09849a8f8a32d52badae43a29d59fe3aa43b75b3d325db7a0af1"
+      "size": 1166,
+      "sha256": "f8402d5055e1ae0bfaed07d0f0adfae822887d1cb84b567d0ffaea45fbcd20ed"
     },
     {
       "path": "List/domainset/disney.conf",
       "producer": "writer",
-      "size": 4506,
-      "sha256": "258c88208c8559a964395a30c6e4cb09531486ee040350d31447662728be9c4d"
+      "size": 4497,
+      "sha256": "6d032486d43a10d62c4660c8cbb1f8f4c15a7165822867175f3b9447a6dbfb61"
     },
     {
       "path": "List/domainset/docker.conf",
       "producer": "writer",
-      "size": 830,
-      "sha256": "ed7a733facc5f859ace55d21a15f41d6ba36c5a045f83b7511c3100fe28f8d99"
+      "size": 821,
+      "sha256": "58188330fdb18dd017e95629a93c9636c8831965f945dac1c554ed28d595c562"
     },
     {
       "path": "List/domainset/download.conf",
       "producer": "writer",
-      "size": 45826,
-      "sha256": "67436091ed7e3a089a8e1e00c5582e18dc40072fc5154ffbc0a59813b20b4de6"
+      "size": 45820,
+      "sha256": "63c1bcfaa14d811bcd937775941885750e1f95485ca9b8409a9faeca0e7e4b81"
     },
     {
       "path": "List/domainset/downloads.conf",
       "producer": "writer",
-      "size": 45959,
-      "sha256": "f2e5a9c778818795215271ab547f4631ff11bd3f6bae4c74713b37edf7d8e657"
+      "size": 45950,
+      "sha256": "f285e1bc0a01f8b38a2fbb12142ca962871ba95bd901e2a42c69c3eafe509b06"
     },
     {
       "path": "List/domainset/epic-games.conf",
       "producer": "writer",
-      "size": 1161,
-      "sha256": "8c3d533d413c718af4bb3a190b631cae0eca8de475a220b4dda705a231dbc4d5"
+      "size": 1152,
+      "sha256": "008c898dac8d724848f24a3182136ab1b78513ac74713189ebbe1d0153e7aaca"
     },
     {
       "path": "List/domainset/facebook.conf",
       "producer": "writer",
-      "size": 7353,
-      "sha256": "9a5f54d327adeec977307f33787a0d65db0966b0c0042799564eb655551c1231"
+      "size": 7344,
+      "sha256": "d9c69fa4f3bf2820d353f513c669929004847643c4f5273a6b3cf7cb3d4cb723"
     },
     {
       "path": "List/domainset/game-download.conf",
       "producer": "writer",
-      "size": 1950,
-      "sha256": "0acdbbd59ed404864330c758a781a3cfa42a16e9ca58e788a90b9c94d0501192"
+      "size": 1944,
+      "sha256": "0310dc4939f03a64ee2bafcf7e97345491255d4e77677eec9d6af09600dd85bd"
     },
     {
       "path": "List/domainset/game-downloads.conf",
       "producer": "writer",
-      "size": 1950,
-      "sha256": "99340394c518750b293a38a549ad1560849884d6adbf3a253bed28776f97f5ec"
+      "size": 1941,
+      "sha256": "9d6c48e429a604b5bcbad25d742385d578c6909042d7192b75febff79e65bf0f"
     },
     {
       "path": "List/domainset/games.conf",
       "producer": "writer",
-      "size": 19587,
-      "sha256": "45beba752aa7bdd81d546871bca640d044f366273adb053e961a55db5073ee81"
+      "size": 19578,
+      "sha256": "c38098f6204b9e85a6e24468ac5f169d11309f9f75785f5c940e279c70abb27d"
     },
     {
       "path": "List/domainset/gemini.conf",
       "producer": "writer",
-      "size": 1872,
-      "sha256": "22220b6ebf98d4906bb6b1077b0a512f77fbf6bff17ac2e9c948deb10437ce03"
+      "size": 1863,
+      "sha256": "83c9adff1d67992960e9c18c416b8f9f1e083a0e6afe69f44483791e70160956"
     },
     {
       "path": "List/domainset/github.conf",
       "producer": "writer",
-      "size": 2371,
-      "sha256": "79120a4923cb373c09c25399d65fa03b2ff5977888ffad40492eedb5e5cfa4e2"
+      "size": 2362,
+      "sha256": "d1f7f54b6b66766bcdfcc839697525247d5c3662f3e4ec072037a517f54de114"
     },
     {
       "path": "List/domainset/gitlab.conf",
       "producer": "writer",
-      "size": 753,
-      "sha256": "2d94cec243661640d6968d67d1d6f81e7f8ea5b9174bbb6f0d77b8d28007bf0c"
+      "size": 744,
+      "sha256": "daa369e8f4e9c86fb9c5a7d71d0f42dc96c94eee108bb0603bdc756a2aff1779"
     },
     {
       "path": "List/domainset/global.conf",
       "producer": "writer",
-      "size": 16914,
-      "sha256": "2176ac52c702fdc4ae0b8771ffc7fa75ac0e391980afc3b3046d9370441e653f"
+      "size": 16905,
+      "sha256": "6a1e282ca066e40170f409a753f20ac4c875a3b1334fe1e7b55f2bbef5f83df5"
     },
     {
       "path": "List/domainset/google-fcm.conf",
       "producer": "writer",
-      "size": 918,
-      "sha256": "ab8da26e9728d6669cad9656cda40a4f4d15a3fa35764a6a5360d26b3429a409"
+      "size": 909,
+      "sha256": "593951a4cf0b98e904e13c12dd24b2e316ed0ff0f8c50f21a737dab71d2ec722"
     },
     {
       "path": "List/domainset/google.conf",
       "producer": "writer",
-      "size": 12928,
-      "sha256": "3d27ca3589fc251a6ad323fce925de75072a63b013d518bff210e8c706dc7128"
+      "size": 12919,
+      "sha256": "768eac7c3534c37515ac82d304d7cf5cd601ac28f39b2493053bedb70b69416e"
     },
     {
       "path": "List/domainset/hbo.conf",
       "producer": "writer",
-      "size": 1547,
-      "sha256": "f52b8370d20596276d164a0eb8dc4c1f1a12bd13e19d186815edad5d7b3c40bc"
+      "size": 1538,
+      "sha256": "eadad84fbd5f2fa4dc2a5f2f37c38fd31582f29738256c4cef1d9257d69c7bc3"
     },
     {
       "path": "List/domainset/icloud.conf",
       "producer": "writer",
-      "size": 1417,
-      "sha256": "142aa65ccd7e8adc8cdf552b0ac7f68831e50198148b9b1b070922b7ffd69788"
+      "size": 1408,
+      "sha256": "67eab999cbfc3fc54b17a4179b583e14928254efdd2524f5accfc2ac3f8463b3"
     },
     {
       "path": "List/domainset/icloud_private_relay.conf",
       "producer": "writer",
-      "size": 669,
-      "sha256": "ce521230a6a2f898e33fba96c3acf9edfa009050c898f390def2179d301e5b18"
+      "size": 663,
+      "sha256": "c8012acbb8df520ee8df505dc64d91c24ecc8ab99e4cdca807d3b2aa82142387"
     },
     {
       "path": "List/domainset/instagram.conf",
       "producer": "writer",
-      "size": 1983,
-      "sha256": "a61bdfd76bf22d780d917b95f66e9ba8081d39f8167148b3b74d7752c791a179"
+      "size": 1974,
+      "sha256": "7b14a9acb8a7721a9bf85b93c4c0b3b8e767a750748c2ffa4cd971462e28095e"
     },
     {
       "path": "List/domainset/jetbrains.conf",
       "producer": "writer",
-      "size": 991,
-      "sha256": "5970b9928e8bf516bc2d68abe354a069db350838f91f2dff47cc2a187f87c605"
+      "size": 982,
+      "sha256": "81eabda76916149c9813c15f0bfae5f9691d90a83f47ee7222a1f06af7cd7897"
     },
     {
       "path": "List/domainset/meta.conf",
       "producer": "writer",
-      "size": 9933,
-      "sha256": "96ade2569d7d311f124df4d20da2effed7034009ba4a767bbe998579edec4962"
+      "size": 9924,
+      "sha256": "cae3cc0fdd807d45f68de49f4696957c26976b4403a0b94ed2ef2b8ac34bed63"
     },
     {
       "path": "List/domainset/microsoft.conf",
       "producer": "writer",
-      "size": 11863,
-      "sha256": "5d5b3ac5f9629a25bb1b03f378d1ed640fec673e569c792be1a99be3112542d5"
+      "size": 11854,
+      "sha256": "9977ae561235f12592cef41799329a740995dac8678ef5b7f4caf72da9524083"
     },
     {
       "path": "List/domainset/netflix.conf",
       "producer": "writer",
-      "size": 1088,
-      "sha256": "4c42555560c162959e3c3b8670970b20e9877ac2ea673181b78f2892d15c035f"
+      "size": 1079,
+      "sha256": "09bbe030f774e5876065286831c61506a11b516ee6942951f41442d1591331e2"
     },
     {
       "path": "List/domainset/nintendo.conf",
       "producer": "writer",
-      "size": 2938,
-      "sha256": "448fcccc92476b702292ba9bfc212c7b5523a68104cf5873538c7b997888a526"
+      "size": 2929,
+      "sha256": "4d793542d80b9ea4b414648505c181e6ba3dea6d83c1eaa25144879f4242355f"
     },
     {
       "path": "List/domainset/npm.conf",
       "producer": "writer",
-      "size": 690,
-      "sha256": "8e31f16f1d221ecf459125a14d0fabeb22e2b05235b560e80a1e0fe07d908736"
+      "size": 681,
+      "sha256": "a48beef0313e602f21f50721c58012075a67f3bc8bab7c4c97f07626ff64e229"
     },
     {
       "path": "List/domainset/onedrive.conf",
       "producer": "writer",
-      "size": 951,
-      "sha256": "2ae36ec3ceaee8dfc337d782422809c5ef915eb652215494b22ce93c965e146b"
+      "size": 942,
+      "sha256": "e4c290361d9179fe21f7ecdaf081f09de5c7d1e8276e9c6a8793838196cdc696"
     },
     {
       "path": "List/domainset/openai.conf",
       "producer": "writer",
-      "size": 1226,
-      "sha256": "128cfdf68c897192e512a163fa3dbe0460b89d82c49105777f537fd92fbd0794"
+      "size": 1217,
+      "sha256": "64ad90df7dc9d194b9abda7eab35c316b12400a96b74e5e4705c59ccd1c70d84"
     },
     {
       "path": "List/domainset/openrouter.conf",
       "producer": "writer",
-      "size": 553,
-      "sha256": "5b174c4c8e2d1704bf1ed0be60d538b2d5869dbaf2dfaa950b38e9871af5606c"
+      "size": 547,
+      "sha256": "c2c8261ac913ac0c8b45a973196e49e7111f8f367cba17b53cd051705c4703b2"
     },
     {
       "path": "List/domainset/perplexity.conf",
       "producer": "writer",
-      "size": 760,
-      "sha256": "7ef2c85c0dd9c522dc80a1659a6708992d780878ddd3158e472040809476ab21"
+      "size": 751,
+      "sha256": "55b174fe35af6c4568d4265a3d892996be5a1f09d3c8a109e3464e1ecd78bd7f"
     },
     {
       "path": "List/domainset/playstation.conf",
       "producer": "writer",
-      "size": 738,
-      "sha256": "eb2b4ad7d69c8cebf42298211b35761b3b1340315e77521934a8886088faadcb"
+      "size": 729,
+      "sha256": "37e8cb2516a3c71ae570948a40cd4b1a333a655e5e4b70cb1a2a5a1969ad2763"
     },
     {
       "path": "List/domainset/primevideo.conf",
       "producer": "writer",
-      "size": 1196,
-      "sha256": "5a5562da3dcbc24e2d40a673ebfe86e086de48fb283fa4aecd06401f97eb34e5"
+      "size": 1187,
+      "sha256": "cde57bc58f900f2e667b449b1c75c42872db6b9c2d1d235b08fabdbc3cf3a3a1"
     },
     {
       "path": "List/domainset/private.conf",
       "producer": "writer",
-      "size": 1507,
-      "sha256": "befcf57a819c2729098771005d3e1d53c5c29e188cb52c202ecd63542683f92d"
+      "size": 1498,
+      "sha256": "fa6eaf5f7e52533886cbc44648e75e92f8a86197e16c30c0cf877deab19456c2"
     },
     {
       "path": "List/domainset/python.conf",
       "producer": "writer",
-      "size": 725,
-      "sha256": "441ef846612d8ffbf6cbf40c91c9d648dd4288362fd1f8f3babb44372c525915"
+      "size": 716,
+      "sha256": "8dbd754d082225f287e28adee92dca6da6f068a53f89ef119f9115a34bea818a"
     },
     {
       "path": "List/domainset/reddit.conf",
       "producer": "writer",
-      "size": 851,
-      "sha256": "b08e568ac725c983c2f7f14a00fd0753d7ad8aa8e73bcfc61c5fadbf975ca5ac"
+      "size": 842,
+      "sha256": "5939bb36de2b6c38adbf787e83fe100b56424309a22374b6d3aad36935456f24"
     },
     {
       "path": "List/domainset/reject.conf",
       "producer": "writer",
-      "size": 3595834,
-      "sha256": "f11b23b8077bb83e3b1c076e5da03a63e542b34c99bb350ad522b3abf13181a1"
+      "size": 3596158,
+      "sha256": "573998c017059155237ea815c5c447bab9a11c83907170b7e12d3236d424258f"
     },
     {
       "path": "List/domainset/reject_extra.conf",
       "producer": "writer",
-      "size": 2003384,
-      "sha256": "616a5f53a937b5437b4403f711c657c83f9c8b5e07100b07e2f0d76c5dd32348"
+      "size": 2003676,
+      "sha256": "8fc91f54ae093b77c50f076be6f83a8ddf09dc7cacbcd87035014f81a405d800"
     },
     {
       "path": "List/domainset/reject_phishing.conf",
       "producer": "writer",
-      "size": 3219421,
-      "sha256": "c610229df87340b34e207a7bd54279dab7bbdc310bae8e6ae85a75967d44becb"
+      "size": 3222271,
+      "sha256": "5ff6e12a64c8f0d9e3ef8037f24b068e2595f2bf1143123d8b313b1eb30fa4da"
     },
     {
       "path": "List/domainset/speedtest.conf",
       "producer": "writer",
-      "size": 93324,
-      "sha256": "d02bda23baeb8e6214e238f9666a984a55ae6493468c73f58bc886ef5aeb9e65"
+      "size": 93318,
+      "sha256": "0c90a46e7b6d7129cf685518f58a3a36d9d74b482e45a543ba767a125ea19987"
     },
     {
       "path": "List/domainset/spotify.conf",
       "producer": "writer",
-      "size": 1190,
-      "sha256": "829ba4d82b0602349fc6e7ecf9cf32de61d46237c2510b003ae0c0b19b73f7a3"
+      "size": 1181,
+      "sha256": "e43c610c5b5d3cf744dc1d5d2c6e72012032ec4b6f5bf0d5e771342472d8f065"
     },
     {
       "path": "List/domainset/steam-cn.conf",
       "producer": "writer",
-      "size": 1051,
-      "sha256": "17175c76f39660b2af1655364d88af75329089968e5ca4e49a138f73a0b51752"
+      "size": 1042,
+      "sha256": "39fe926475896f0f6c7e53cfd81291416cb7388e44adc3da8b1bf4ed3cb40217"
     },
     {
       "path": "List/domainset/steam.conf",
       "producer": "writer",
-      "size": 1947,
-      "sha256": "047ff60dfe1f047852947e90b28d0a26a89393f1101570f80313b13a64963448"
+      "size": 1938,
+      "sha256": "b3948d87188194ad47fc61b33674b0659e766d4fe2a8369c8102e54a40b336ff"
     },
     {
       "path": "List/domainset/telegram.conf",
       "producer": "writer",
-      "size": 932,
-      "sha256": "1dfe59c7e448e1d26b35256e36ae0dfd6a5e862450fc28a46f51396c3c4c9da3"
+      "size": 923,
+      "sha256": "9ca03bdb65159dc0d6b3f34783d0711b775ff136a46d4f38fefbb1a8e7ac19ff"
     },
     {
       "path": "List/domainset/tiktok.conf",
       "producer": "writer",
-      "size": 1378,
-      "sha256": "dec669c4a648d7f16bafc85e4f690d6ab621174f06f76d4337c0653346ca11cb"
+      "size": 1369,
+      "sha256": "0b100a8457a051face5300fe2b4a9489529ae0a46a5c368cebff6dd9791e1e5e"
     },
     {
       "path": "List/domainset/twitch.conf",
       "producer": "writer",
-      "size": 1538,
-      "sha256": "e5f3f866c2bfce6f3423ba9a08b7599816fefa174e2a4e925b9638200fc7a210"
+      "size": 1529,
+      "sha256": "c143959ab135a3b926fd033b518e667f9fb6c59c9844e32d386ff9faa16fd01e"
     },
     {
       "path": "List/domainset/twitter.conf",
       "producer": "writer",
-      "size": 1004,
-      "sha256": "93a60015691ea5875e6b9f4f12c3bd75779760c8155e2861df5ca1c717be345e"
+      "size": 995,
+      "sha256": "dca3cba7daa62e78106e4ba50bdee4ab8b5880d78fe9e784fca6db7b28f5663d"
     },
     {
       "path": "List/domainset/whatsapp.conf",
       "producer": "writer",
-      "size": 825,
-      "sha256": "d6fc3f27ec9abfeb574840c80acd7d1eaa82a1bde16eaa9858322d77d23a67fa"
+      "size": 816,
+      "sha256": "be801194cab3eaea5c833ebbbd8c8c7c8c7dc47ebc6a8280ba2bd25b0d91cec4"
     },
     {
       "path": "List/domainset/xai.conf",
       "producer": "writer",
-      "size": 710,
-      "sha256": "ffe0363b32c75ec0969d70ec4080f57ba440971be5bba274e36fffe958f5bcef"
+      "size": 701,
+      "sha256": "b1e742669293927fbc3a06e34aa1948e921a1c2724f5dc6b70b955f340aa47f0"
     },
     {
       "path": "List/domainset/xbox.conf",
       "producer": "writer",
-      "size": 1379,
-      "sha256": "46a77ee4ae37bbd06643b1d170d8018394577d7a43628a82a6f3a859c9a8650b"
+      "size": 1370,
+      "sha256": "f3ccea845730b400ad3cf780157d078dc61326e308af15aafa3b24f9ab0d2749"
     },
     {
       "path": "List/domainset/youtube.conf",
       "producer": "writer",
-      "size": 3209,
-      "sha256": "87a3e21545ee8abb189d43185ceb9ecf6ec69b06d75887b8ab0c9cbafa91f0b2"
+      "size": 3200,
+      "sha256": "cd9df6728fcbd0dcda7e31ef9f3ba52ac14a416c98484661d8dfcb2ad65faa44"
     },
     {
       "path": "List/ip/ai.conf",
       "producer": "writer",
-      "size": 31386,
-      "sha256": "ac610bf94030f955f764f0888e2f3ce23ca7f52d0036b7f70234455c26c90dc1"
+      "size": 31380,
+      "sha256": "bf634fc8d0e6c468ac0c8babdfd0839d20b0b0833665e8f14994daea3c3064ec"
     },
     {
       "path": "List/ip/apple_services.conf",
       "producer": "writer",
-      "size": 872,
-      "sha256": "651c89aac64974db6717af6b6c26605260d0fa3c1f3d770dafd2c2cfdeba3e9f"
+      "size": 866,
+      "sha256": "4255a6e3b055d4c16d4a9b255c8facffe1d45bcbecd232c6a37ee3d4256d5ec4"
     },
     {
       "path": "List/ip/cdn.conf",
       "producer": "writer",
-      "size": 629,
-      "sha256": "fc7d00fabe69dfc0bea64ffd9c4b1bc5f1a0fe3fd63963090719ffe818d483ab"
+      "size": 623,
+      "sha256": "118ac8c52a8c1fa6b7f7d69c41d60a8b7d3cdfc86d0c33eaf24cdbee2c063151"
     },
     {
       "path": "List/ip/china.conf",
       "producer": "writer",
-      "size": 234170,
-      "sha256": "1d07646159999d4fa7eb566781df6b1a2a40fc2d62bbf29acb1b9bf1e859814e"
+      "size": 234161,
+      "sha256": "4d67b1d75ee1de47bb42a1efa3b90dcbeea85b4c655d8165132af1c063d26f30"
     },
     {
       "path": "List/ip/domestic.conf",
       "producer": "writer",
-      "size": 624,
-      "sha256": "9531bf39f34f23aaf50cd205501e01406a7e944ad9eca858f7950bed2282ce5a"
+      "size": 618,
+      "sha256": "4b2031e9b38fd49524fd35874b010cb1dca065bc76e02d8dfa9c30d2913e5720"
     },
     {
       "path": "List/ip/download.conf",
       "producer": "writer",
-      "size": 952,
-      "sha256": "81fffd18b4fc42f1e0094f53ea8c900a1a9eda2a1d20277ee49d5e8f99c230a8"
+      "size": 946,
+      "sha256": "78847a4310473e91fbc05fd371c17fdb52add260479d88a02cb72702816124f3"
     },
     {
       "path": "List/ip/lan.conf",
       "producer": "writer",
-      "size": 751,
-      "sha256": "3b9bdef3631778d87fc1f34ba91704fffb6b89206660a2eeb53e9be718eda0ce"
+      "size": 745,
+      "sha256": "cf0cb3c9420709915982902d81712b7338bf92da9a20ce215049b7ce9a36789d"
     },
     {
       "path": "List/ip/neteasemusic.conf",
       "producer": "writer",
-      "size": 1152,
-      "sha256": "a35e1b7b9fc3ceb4fc791b954dce3e1dbafe08bd147f1c02a308c22a525590c6"
+      "size": 1146,
+      "sha256": "3b0205808e13b8b7d5d2471fe7d7ad90f1ce2897f2f67c827be076a05a8f9114"
     },
     {
       "path": "List/ip/openai-api.no-resolve.conf",
       "producer": "writer",
-      "size": 945,
-      "sha256": "e3e5a21e483b71eea6e91d364d6c54bcc035f3b88567b4921ff8f408c9492b14"
+      "size": 939,
+      "sha256": "4151b26c6a27453dbef15129e6900eb08cb5f4befa633675a8be5697c4afc423"
     },
     {
       "path": "List/ip/openai.no-resolve.conf",
       "producer": "writer",
-      "size": 1600,
-      "sha256": "3127f10e448cafd654940e6afa51f598a34e853e57b62d5db9cc362f976d7ea2"
+      "size": 1591,
+      "sha256": "69ad7dc237f55b8279d8261af5d20e5d3b5ba056949afc20b7b7b5bf2a390170"
     },
     {
       "path": "List/ip/private.resolve.conf",
       "producer": "writer",
-      "size": 918,
-      "sha256": "dc9419d3b65eb5e7d499aba663c1ab8b170f5d7250454d0030b5255a3f6d52a6"
+      "size": 909,
+      "sha256": "c75940ac153229eaba30b0e30dedd8f3e90cfe3b8c112b88bf0582037a8ebcc0"
     },
     {
       "path": "List/ip/reject.conf",
       "producer": "writer",
-      "size": 22378,
-      "sha256": "5baf1cd77b63e9e7784cf070e42423dfe060536c72e2c47b2da0edde41e8ee40"
+      "size": 22372,
+      "sha256": "439b37e9811e756135ba03d49be9edac906de5e266021c62fd1f2971a8aa4831"
     },
     {
       "path": "List/ip/stream.conf",
       "producer": "writer",
-      "size": 1927,
-      "sha256": "f83b016fe35405d69213222d1a99fd71db01dfa484c6d157e4a2fe7aba7660fe"
+      "size": 1921,
+      "sha256": "9cbe61e1fe913005f0a103d0fb92adec1546959101bd275135e7fea67e5e2c10"
     },
     {
       "path": "List/ip/stream_eu.conf",
       "producer": "writer",
-      "size": 512,
-      "sha256": "ea0faae9d6c689d8ea6cbdba77eab5ef3abbd8046ba6c8f3e7d21b33b3b2ca37"
+      "size": 506,
+      "sha256": "7a5342b38880559abf2edea75b9613b93ea6eeaab303edf27329b09b6f6cca01"
     },
     {
       "path": "List/ip/stream_hk.conf",
       "producer": "writer",
-      "size": 574,
-      "sha256": "142a098efae56ea5a09f2ee6e6495e4c475445404daf82f9244c83cc811f271a"
+      "size": 568,
+      "sha256": "a2d5e8af1d24ff420da04ed4ffc791029129a727a26f0b8efd6625bed162d7fb"
     },
     {
       "path": "List/ip/stream_jp.conf",
       "producer": "writer",
-      "size": 573,
-      "sha256": "5b3ffab086c863d67f224c780c8d6eb21d1141d0ce07a915975272cd37136431"
+      "size": 567,
+      "sha256": "cf48b2415ab6bc79c3e63a8d73a9ec13d0d81db752f13c1b48fa3c8434cc8010"
     },
     {
       "path": "List/ip/stream_kr.conf",
       "producer": "writer",
-      "size": 509,
-      "sha256": "6058d3649f73b3c3e1b4e8a4937f8c12917e0eeca08dc7c3f35b5a108c5488f8"
+      "size": 503,
+      "sha256": "8287a25c4abe67091be184d05564c3741f643e10c0baf52c1fc9e8c918f8314d"
     },
     {
       "path": "List/ip/stream_tw.conf",
       "producer": "writer",
-      "size": 587,
-      "sha256": "11139f87cf3ee5409135a4cda6c43a9875fac96011e4bc6a1cccc577b40d28d9"
+      "size": 581,
+      "sha256": "8e0847656f73b16d068ffd0198f67b3d497389ad9b1d202def88b905faf82111"
     },
     {
       "path": "List/ip/stream_us.conf",
       "producer": "writer",
-      "size": 663,
-      "sha256": "d3ee3cf84ffa8ce9b815a1d3bdffadb9ea667e73e837de5b3f0fa908c425f5da"
+      "size": 657,
+      "sha256": "b028a8cae46c6722ebcbfee1b9e412288b6f2c4f177864ba4fb13534f3c7b99c"
     },
     {
       "path": "List/ip/telegram.no-resolve.conf",
       "producer": "writer",
-      "size": 1212,
-      "sha256": "d869f57a7efcb26140beddd355e3525fd654a0fce750bcd7d0afefc9c924111b"
+      "size": 1203,
+      "sha256": "b534d84fdfe7a418bbe25a99b3afe8c6ca2707efcf43833852d55536b381463e"
     },
     {
       "path": "List/ip/telegram_asn.conf",
       "producer": "writer",
-      "size": 743,
-      "sha256": "65aaa8a2cd870bde51f7a338a7a19ebf30d3e5d337c6d6c46787b611a4c8b336"
+      "size": 737,
+      "sha256": "9e3e22d1eb2b0f43c4164b450130ae84d1f1f8524059cd7614a3de78d3ed0de1"
     },
     {
       "path": "List/ip/teleproto.conf",
       "producer": "writer",
-      "size": 1174,
-      "sha256": "4e6bee81e5cd9763850ed282bc3c782773a0641bc7571fe1a44b47461b8419d1"
+      "size": 1168,
+      "sha256": "7edebca5291df9507c48a81fcecffbae3fb935565553a2a410db7e94aeb94673"
     },
     {
       "path": "List/non_ip/ai.conf",
       "producer": "writer",
-      "size": 2090,
-      "sha256": "983185280a4e5fd1c67de0ae5e0c0a4f3f508095d0b6f2875c8b45a110fd1b8f"
+      "size": 2084,
+      "sha256": "8d214369039d3f5cea4ecbd0b4485dd0802ee360a964ec5aa8d6f00cc7aa848c"
     },
     {
       "path": "List/non_ip/apple_cn.conf",
       "producer": "writer",
-      "size": 884,
-      "sha256": "d4d0c7df4aef734ec96f9d5f97669190ec4eb5b67aebf79351b54928f0c5859c"
+      "size": 878,
+      "sha256": "311fa934952919a6b331b32c5c1897ebd2a6e49620ff6a39e6da131ec9722513"
     },
     {
       "path": "List/non_ip/apple_intelligence.conf",
       "producer": "writer",
-      "size": 689,
-      "sha256": "f389779ba8e5adbd443358a1a3ee557ec5080b84092cfe02e281432abce00989"
+      "size": 683,
+      "sha256": "ab8b6de1518ebe21f2ffc143608ff3e6b8396ef12d9745799fb019932d46d07b"
     },
     {
       "path": "List/non_ip/apple_services.conf",
       "producer": "writer",
-      "size": 1215,
-      "sha256": "dc5b559bc642dd49ff686f149e7592ad66b95015a84f603d73da96cc5c685899"
+      "size": 1209,
+      "sha256": "fcab3f75837bc221a1099c4bf20d09c7a75de9404fb4110f43b5cd095af9aa88"
     },
     {
       "path": "List/non_ip/cdn.conf",
       "producer": "writer",
-      "size": 3547,
-      "sha256": "8bbdfb8c6b96ab9f2bb226dd0966d764cdc7e670923a597237e72ee5a830d72a"
+      "size": 3541,
+      "sha256": "b785060a2e209754b2458e60c94ac2618f99db646939f8a7362be6893588af65"
     },
     {
       "path": "List/non_ip/china.conf",
       "producer": "writer",
-      "size": 823,
-      "sha256": "45ecbf68218cb30630355898bf6949adf1d487d5bfbbb84418e3d5acce0064a8"
+      "size": 814,
+      "sha256": "ed00d96e43c135b36d0760fe4d09d18255ea414eb4d313e132028c061de67b2c"
     },
     {
       "path": "List/non_ip/cloudmounter.conf",
       "producer": "writer",
-      "size": 3019,
-      "sha256": "6d29156975462bac915058d7d69c7b01813b737c82f385c97f154967bf8d254a"
+      "size": 3013,
+      "sha256": "9fe4c11cf477bb340928f22ca69408937d88a340a877609fe4662bf3eb844d3d"
     },
     {
       "path": "List/non_ip/direct.conf",
       "producer": "writer",
-      "size": 6367,
-      "sha256": "b81a60c164eb84e33a5634a591da3a2b3284c5e0af62e3a5de5fe1f5edafb0c6"
+      "size": 6361,
+      "sha256": "04086cdb42b49f8aec427c5e822e576642fb548fcaf2a115b172d7380ed325e6"
     },
     {
       "path": "List/non_ip/domestic.conf",
       "producer": "writer",
-      "size": 22767,
-      "sha256": "2a51ddd5d06b5088bee89cd16b324c83f837ac4525566298b47810f39594968c"
+      "size": 22761,
+      "sha256": "1746487a7c2199bce014a21e5c7e0d6ade3013e82e41e9ebde29e5fd03ed0b98"
     },
     {
       "path": "List/non_ip/domestic_cdn.conf",
       "producer": "writer",
-      "size": 1191,
-      "sha256": "e11d23218fd6775e9a02051cd147ba3f25aa96194ca3b53f9ba195581f374c1a"
+      "size": 1185,
+      "sha256": "7f870857c471264604e651e9068be35589603b938b8305e2accb9f70efa7216b"
     },
     {
       "path": "List/non_ip/download.conf",
       "producer": "writer",
-      "size": 932,
-      "sha256": "e9f95398f37b6aec3b2b3c4c68800504c617f8370471016deb992ab16ff87c34"
+      "size": 926,
+      "sha256": "e3ff03f827622bacf3ef8cbefccfb8cbfe40a71bb85dcc9cf462b045dbec92ca"
     },
     {
       "path": "List/non_ip/global.conf",
       "producer": "writer",
-      "size": 3943,
-      "sha256": "f36b7c75e326c679fbdb361aeefcd884d84b0500e9ecc3f7d460756ce98710cc"
+      "size": 3937,
+      "sha256": "34b5d700c07450bd1be5ed210802e9a18de9fb0e9f200fc4f6053525d0a99859"
     },
     {
       "path": "List/non_ip/lan.conf",
       "producer": "writer",
-      "size": 1926,
-      "sha256": "b1aa6670c67b5e87acf91a5bd6fafeaa28534741cc20b62567ccf4fd69bfaec4"
+      "size": 1920,
+      "sha256": "0973afea3d7522bc55b64de094005ba8169a340688a0e9f3ce9e55794f33c84f"
     },
     {
       "path": "List/non_ip/microsoft.conf",
       "producer": "writer",
-      "size": 1241,
-      "sha256": "19a62ff5b7d431db8a8bc3ca2d7fa64a4a0f429bdf5da6d061523517fa6e3162"
+      "size": 1235,
+      "sha256": "f3916323d92d261c12794751db50e12c7ae7a9b01eb2189ffd253b21a3a28318"
     },
     {
       "path": "List/non_ip/microsoft_cdn.conf",
       "producer": "writer",
-      "size": 2980,
-      "sha256": "90f2e874e185c644edbbf3c652590b976099f9e4e0a2eb325a84247b6f8ae26e"
+      "size": 2974,
+      "sha256": "da2352de2843a44a1f2ff0bd5ef6c3d35455eedcd59ff96e18db822a4e3c8345"
     },
     {
       "path": "List/non_ip/neteasemusic.conf",
       "producer": "writer",
-      "size": 666,
-      "sha256": "76a5c820d718e30855dc7775b20fd15c9da84b00535506385837f6a5d60a7ac9"
+      "size": 660,
+      "sha256": "25edc7c2acb06ff0ed398d1f64c1821204e03bd242873658c17eaa35afcffc09"
     },
     {
       "path": "List/non_ip/reject-drop.conf",
       "producer": "writer",
-      "size": 1418,
-      "sha256": "3673f86711485d9040a83d80173667872d456a2efcc0ee6833bab5bd0ace9024"
+      "size": 1412,
+      "sha256": "dd43a0d7f175c5eee09740585d55a068d5475f224ba16c5fea5214670a1fc709"
     },
     {
       "path": "List/non_ip/reject-no-drop.conf",
       "producer": "writer",
-      "size": 1966,
-      "sha256": "0e90d1eeca69ae96aae42f14243714c0195b9db8c0600391ed62af656bb2916a"
+      "size": 1960,
+      "sha256": "cd91b00538852f1e97a24737492ce292f5ed276c980b0aa0fcda4f6fd967ea52"
     },
     {
       "path": "List/non_ip/reject-url-regex.conf",
       "producer": "writer",
-      "size": 12250,
-      "sha256": "2c2f3b090bda4fcb13f79e94239de4c561280f148ac83ecfbdf9336c80329dec"
+      "size": 12244,
+      "sha256": "1b5de6a5bf13a5fe48c990c735f4a5d08b716d4a94769823a7fb245678228020"
     },
     {
       "path": "List/non_ip/reject.conf",
       "producer": "writer",
-      "size": 13238,
-      "sha256": "927df0c33ddc0c8362d2a5383a92bb449ac55dfad6e669fd1cc3986cb3dacfa7"
+      "size": 13232,
+      "sha256": "e0d02ab4e5efc4c17b9eae6f202251e72efd02ebb7ff625f00f7956f44a75a86"
     },
     {
       "path": "List/non_ip/sogouinput.conf",
       "producer": "writer",
-      "size": 937,
-      "sha256": "f6e10009835be625180930ddc0c7a9f15aa414442814ed046c5cfa6ab33db100"
+      "size": 931,
+      "sha256": "88d8ade9f2675bcc8fe4dfd6abdcb6f7a3001184ff0af0b4ae7e503b0adfdf5c"
     },
     {
       "path": "List/non_ip/stream.conf",
       "producer": "writer",
-      "size": 10545,
-      "sha256": "b0f0d7be68e3264ac98bf30f3f92cf9bbdd35017ab35aeeda7e9a77bab196070"
+      "size": 10539,
+      "sha256": "636510c337fc8f6a215e536f9b52fc89c956f647d3955e03047a7484fc42f443"
     },
     {
       "path": "List/non_ip/stream_eu.conf",
       "producer": "writer",
-      "size": 762,
-      "sha256": "ee5ed4db7d0f1e975fa5f5d7686e7ff37599367522a6eb7f75000425b4c59c61"
+      "size": 756,
+      "sha256": "c9651d7ca041a7279b8ac669f255929e4cd119ca3dc33a11a90781f032f515ad"
     },
     {
       "path": "List/non_ip/stream_hk.conf",
       "producer": "writer",
-      "size": 1616,
-      "sha256": "4955226f9e06163279ef0e304c7d2788866a2f46f558ed113ad2cdd5c4727929"
+      "size": 1610,
+      "sha256": "e6a595aa162942377ecfae5d34e156123fd58cc9d753546df5f6608046f051d8"
     },
     {
       "path": "List/non_ip/stream_jp.conf",
       "producer": "writer",
-      "size": 1279,
-      "sha256": "9485ed827cc102fbe37fcfc4a37f615614f3e8e48e886e3fe44f9164079911ef"
+      "size": 1273,
+      "sha256": "a98ecb736ae03816e72d9da5ba8d927c1a90b0f6eeaf28b571e8ca66cc8c9a2b"
     },
     {
       "path": "List/non_ip/stream_kr.conf",
       "producer": "writer",
-      "size": 585,
-      "sha256": "b56b0797c5287bd2e9864228d2154c45e2860f63bd496a14b958b4836fc9a84b"
+      "size": 579,
+      "sha256": "9481ad809fd4a9c56163fc2e0a36419d4f7278f3d090ed4b7968509e7f1877fe"
     },
     {
       "path": "List/non_ip/stream_tw.conf",
       "producer": "writer",
-      "size": 1670,
-      "sha256": "ad06e7dbcb05590cbc3ee0624811c9dc8a500b52eacc05c5340302027b12c6b1"
+      "size": 1664,
+      "sha256": "ac138ef9856dca8589448780d3750f68fe2f1034a9546aeec7200b3f4346c3a2"
     },
     {
       "path": "List/non_ip/stream_us.conf",
       "producer": "writer",
-      "size": 2017,
-      "sha256": "dccafdf6ab128b224edaa5de49c22fb7a9e11bce64f7c73dd12b7e62232a4727"
+      "size": 2011,
+      "sha256": "ae7a81eebb5375eb5595b78007600dc4bd77d964983e84b13055b98b9a8e62ab"
     },
     {
       "path": "List/non_ip/telegram.conf",
       "producer": "writer",
-      "size": 565,
-      "sha256": "217c712e95857ee7fbb72f44c670130353e2a8c5dab08dfdedfdce9b16efab82"
+      "size": 559,
+      "sha256": "086f64a522ce2face33ef64f1049c712809197f76a58ccd79a47e0ff131787a6"
     },
     {
       "path": "Mock/200.array.json",
@@ -3505,68 +3505,68 @@
     {
       "path": "Modules/Rules/sukka_local_dns_mapping/alibaba.conf",
       "producer": "writer",
-      "size": 2917,
-      "sha256": "9204b1b6751474a48884b1e2e7e2f65d5692b3c4292275366ad5e112bf5ca76c"
+      "size": 2911,
+      "sha256": "2d07922cfbb9fda7604610c636c351ee015578bd27c61988e147a50e66af6359"
     },
     {
       "path": "Modules/Rules/sukka_local_dns_mapping/baidu.conf",
       "producer": "writer",
-      "size": 1496,
-      "sha256": "b67c26815e8005da8ff752e9618ccdd04576a32cfdd7222880c8912cd6c7e791"
+      "size": 1490,
+      "sha256": "3ea91216223ddd8e14f528309b7713116f279d6353c5bf4b19d6119021da36a8"
     },
     {
       "path": "Modules/Rules/sukka_local_dns_mapping/bilibili.conf",
       "producer": "writer",
-      "size": 1096,
-      "sha256": "4e0d582b70e3ef308edf3aebfb92e61117360097a1f7ef041f791e2c259a0865"
+      "size": 1090,
+      "sha256": "a48f8a59351685fc28e57e63fb24b0bd29a01a44feae7abfdac36ff99a31b7a3"
     },
     {
       "path": "Modules/Rules/sukka_local_dns_mapping/bytedance.conf",
       "producer": "writer",
-      "size": 2563,
-      "sha256": "019159f189c69e1bea4cb8c4f307a9249b3700e03b59e61093493f4908fe8f83"
+      "size": 2557,
+      "sha256": "f5de852867ebddf720d8336fd93fdf8817ccb3df39e61e36df345dd19f75222f"
     },
     {
       "path": "Modules/Rules/sukka_local_dns_mapping/hotspot_captive_portal.conf",
       "producer": "writer",
-      "size": 786,
-      "sha256": "35217a99fcdbdcc63090272cc3b02984ef2fd1302ab39830effe44cf452096c8"
+      "size": 780,
+      "sha256": "7cd07bad295022847bc5e94255ca1ddfc735fa3f0acd3d4dd3939d8b1c9104a1"
     },
     {
       "path": "Modules/Rules/sukka_local_dns_mapping/lan_with_realip.conf",
       "producer": "writer",
-      "size": 785,
-      "sha256": "58778048657e85cea0541d27c3f8ee2155f4f226fd4a7c58b7b49cc32f962f4d"
+      "size": 779,
+      "sha256": "b0349944bc2318323dbec73650eefff160ed49d223463d62764d44a9665195a8"
     },
     {
       "path": "Modules/Rules/sukka_local_dns_mapping/lan_without_real_ip.conf",
       "producer": "writer",
-      "size": 1980,
-      "sha256": "7c4b5dedb2b9839a3ff2c24ce8a213aa9224e16fd4457e8da403f392d0258e80"
+      "size": 1974,
+      "sha256": "c34d9653609c2de8d1d10a3073b7cfa1e5b57116cc08cf5577c2b96d4ae4890b"
     },
     {
       "path": "Modules/Rules/sukka_local_dns_mapping/lancache.conf",
       "producer": "writer",
-      "size": 5099,
-      "sha256": "951c7c723586089a0cee0878ea14effd69b7ca1c4fcdd27fb8224ec35f0a1e40"
+      "size": 5093,
+      "sha256": "15275cd4030907a998b0b347fc842480e430c6ecd3dc97c0d19f8da7fd700742"
     },
     {
       "path": "Modules/Rules/sukka_local_dns_mapping/qihoo360.conf",
       "producer": "writer",
-      "size": 1213,
-      "sha256": "561325c5004fcd1b6bdafd035a167a383b636e4eb8f878616780a908f71bfb1f"
+      "size": 1207,
+      "sha256": "137d15b8cca53edf74565e36a038ca5535cff8cc7272c8a821415f0e939f0fc5"
     },
     {
       "path": "Modules/Rules/sukka_local_dns_mapping/tencent.conf",
       "producer": "writer",
-      "size": 1949,
-      "sha256": "de63d6b5a2a0221353b8d6554cd2fb6ec779a10ceada3e65fcaac85d2ee36026"
+      "size": 1943,
+      "sha256": "23fb999c55fd2eebebadec888be2618e4e58d1778dd3384bf6180a988dfcc5ae"
     },
     {
       "path": "Modules/Rules/sukka_local_dns_mapping/xiaomi.conf",
       "producer": "writer",
-      "size": 1149,
-      "sha256": "2a3b702fb660df5e06d10adb1234efdc7ed309d62f45b64692a7ada9f44138ef"
+      "size": 1143,
+      "sha256": "4d237052a969f99b12d4834046dd07a01608500e1035ecef42a3c8a89f9bbf57"
     },
     {
       "path": "Modules/google_cn_307.sgmodule",
@@ -3637,1046 +3637,1046 @@
     {
       "path": "README.md",
       "producer": "writer",
-      "size": 538,
-      "sha256": "98e76a27fcf398ca3281646693263ef6d930119a1cd90cc9f319a2d47567f53a"
+      "size": 529,
+      "sha256": "fc6112222762faf3fc26f5f2a93bc3ec52e1f0970c8245eee6bf095d9b0b0d59"
     },
     {
       "path": "Shadowrocket/domainset/advertising.conf",
       "producer": "writer",
-      "size": 27967,
-      "sha256": "09e3bb163a53ab61a151ae3961299404978398169768eb32a0ca7bfa6841eace"
+      "size": 27958,
+      "sha256": "ab43aea6a8332596acafdd9b7e3136142dee7ef86b949ff657a36fbf61126031"
     },
     {
       "path": "Shadowrocket/domainset/ai-other.conf",
       "producer": "writer",
-      "size": 6414,
-      "sha256": "fd10cd91d96f360133e19e52062cb2e29700483cedb2d210af4dbacedb4027bc"
+      "size": 6405,
+      "sha256": "10418fc96eef0ed671d5c8f7c9411c00bd83f24016beca88202e918dde67db79"
     },
     {
       "path": "Shadowrocket/domainset/anthropic.conf",
       "producer": "writer",
-      "size": 1365,
-      "sha256": "a7ba4c8069fcf2dc70845f0678f1d3236c9818b45dca6f0d73e8e78cb670a25a"
+      "size": 1356,
+      "sha256": "2eec0555f0ae455e432886cea337448388a6656db7d50b6d7470013ceba59431"
     },
     {
       "path": "Shadowrocket/domainset/apple-cn.conf",
       "producer": "writer",
-      "size": 987,
-      "sha256": "b3006d9b938bed585e9ffcb0d5d402d4a6c06eb6d86252198cbeffc2b9c9b392"
+      "size": 978,
+      "sha256": "181e59a7ec6fdfab1f48b8562f7df68ac103bc3720d8777bf89fabd217fa5a8a"
     },
     {
       "path": "Shadowrocket/domainset/apple-intelligence.conf",
       "producer": "writer",
-      "size": 841,
-      "sha256": "2c663f6dce9d42d955916f003485078e40964f3dbe889076f233d191b12a5040"
+      "size": 832,
+      "sha256": "e3c1c0d3e498ac5f2309ffe0f44cf9ead5eaa9fd68538650e62cd6f8e19cb460"
     },
     {
       "path": "Shadowrocket/domainset/apple-music.conf",
       "producer": "writer",
-      "size": 1015,
-      "sha256": "9867f6ac7da4ea9d4b565e4263e4407870815bdb909350da74a8725b7fe6067d"
+      "size": 1006,
+      "sha256": "24321fc3b000ab4125a6277ef33fe2b94ecc06bed99e0ca844f7156fccbd17ee"
     },
     {
       "path": "Shadowrocket/domainset/apple-tv.conf",
       "producer": "writer",
-      "size": 912,
-      "sha256": "0f241f284b95ef405bc06d5967dc22e74b3ee918c7a1579c98e36c3eb3e64665"
+      "size": 903,
+      "sha256": "cd42b595fc949a5f33a1211f7894358a9b5d4843551219f3ae0ec63803c5d699"
     },
     {
       "path": "Shadowrocket/domainset/apple.conf",
       "producer": "writer",
-      "size": 51537,
-      "sha256": "e9e2b34523da25b89be49d87b46509c9f8e209e46fe79943ab603200d68ae273"
+      "size": 51528,
+      "sha256": "0f7cc4e19c65f7b0a84cd8dc6d4b5163a243b28acfef09feb491b4e8644c2685"
     },
     {
       "path": "Shadowrocket/domainset/apple_cdn.conf",
       "producer": "writer",
-      "size": 6760,
-      "sha256": "beb0202c299b33f5158a3999b4e76b047dc4bc077afe3065eb71bb3930f79e93"
+      "size": 6754,
+      "sha256": "bfedfddd39b2f7a48afd4e0189f288a522c2ac538c2a60d14d10c2176c70eff6"
     },
     {
       "path": "Shadowrocket/domainset/aws.conf",
       "producer": "writer",
-      "size": 2988,
-      "sha256": "994aff86b01c89172d37d8d1a30f76c0f3931447f85a135fd4babb9a18a1d2b8"
+      "size": 2979,
+      "sha256": "bb87ed504b94941507d17565de4943c2c560c38c78d38be8ac5284b40193c71e"
     },
     {
       "path": "Shadowrocket/domainset/bilibili-intl.conf",
       "producer": "writer",
-      "size": 1114,
-      "sha256": "0b6cb762b9fbede4c7ba0a8fa020c900a38303793dea90343a517cb252dfd9cd"
+      "size": 1105,
+      "sha256": "2b6085c5ce321828bce1632c23380624258311933fd4f63b72d0161648003a53"
     },
     {
       "path": "Shadowrocket/domainset/bilibili.conf",
       "producer": "writer",
-      "size": 2076,
-      "sha256": "76fd1d947518ccb0d43e8d5f86c703ed506894a6f125f5328cdbabbc30a8a191"
+      "size": 2067,
+      "sha256": "d4ebdc82e7f043007f32ced5bdc8bd3671d4a0f072385f8ad623592e26638695"
     },
     {
       "path": "Shadowrocket/domainset/cdn-cn.conf",
       "producer": "writer",
-      "size": 3116,
-      "sha256": "53d7d90f634a41a2bfeb35dc22d5cdf4253289d53be4ab2858ff727f3b7dc70d"
+      "size": 3107,
+      "sha256": "cfd94e4aaca77b61125423f2e24c2c42642cb257d4a3f97e49fc5ac3c2c84be7"
     },
     {
       "path": "Shadowrocket/domainset/cdn-global.conf",
       "producer": "writer",
-      "size": 6449,
-      "sha256": "cba5a9d6160e26b5de7bad9e6a10460e2bd4f4eef7594c65890cf0580bb5995a"
+      "size": 6440,
+      "sha256": "47b845e9c1b3229ad7e66ea7cadf4bf883cf77fab1ace599eecfaf39689e7c35"
     },
     {
       "path": "Shadowrocket/domainset/cdn.conf",
       "producer": "writer",
-      "size": 130028,
-      "sha256": "f55cbae2278846a6d5092de38a5f83e637039cd33f7fa0f8697b0c166bc45024"
+      "size": 130022,
+      "sha256": "57f022d8d57b0151adf004265686d4dd6d845957ab4937c22f09401b93e5d51f"
     },
     {
       "path": "Shadowrocket/domainset/china.conf",
       "producer": "writer",
-      "size": 22770,
-      "sha256": "fc8e5a6b2f202b90b593f19214f3a27b346fbd4ea02fc7784ac6e3744c008e8a"
+      "size": 22761,
+      "sha256": "41da72df856040fd2ef725054b06e6ed92c5327623d1172aac806a02537f24b3"
     },
     {
       "path": "Shadowrocket/domainset/cloudflare.conf",
       "producer": "writer",
-      "size": 3069,
-      "sha256": "5d5fa5d0805febe2e1bf5fbd62180053073903853aac4702050a32e73c8989df"
+      "size": 3060,
+      "sha256": "9f24c6ce6540961efbfcf59644aec7dec44dbbbaec21c038b186af15ee62f0cb"
     },
     {
       "path": "Shadowrocket/domainset/copilot.conf",
       "producer": "writer",
-      "size": 1064,
-      "sha256": "600d932e11624a2b720738baba34212cd4c983f0f93797de692d275f530b62cb"
+      "size": 1055,
+      "sha256": "13f35d608064b5f6b2bf07ab7944edc551a50bf4f48e447a7b937cfd139c6f13"
     },
     {
       "path": "Shadowrocket/domainset/cursor.conf",
       "producer": "writer",
-      "size": 769,
-      "sha256": "e31df68cf5420a8031fb126e315aabcca55c38c9f3e0cf2cd718d4b622ff799b"
+      "size": 760,
+      "sha256": "877b64d357cefeb80c1be943f8934593ac103cf719de00b71d42eb1776e05a2c"
     },
     {
       "path": "Shadowrocket/domainset/developer.conf",
       "producer": "writer",
-      "size": 19657,
-      "sha256": "3f5be5083355acb549ac805f94e40eb9b5bfa96fe1fec074f1c3337d3f98e0af"
+      "size": 19648,
+      "sha256": "418387a526e8bc07909c67a6afbed0025596af963d703662e12484604535189b"
     },
     {
       "path": "Shadowrocket/domainset/digitalocean.conf",
       "producer": "writer",
-      "size": 853,
-      "sha256": "1eb9e992610d1402993d58173f5eac79e2d52dae1c5456aee4ce6f83e813f3e5"
+      "size": 844,
+      "sha256": "251acb4c1fbf1de5bcb58710be8a9aa17d594c1f12a2017b0bd5de86e4311586"
     },
     {
       "path": "Shadowrocket/domainset/discord.conf",
       "producer": "writer",
-      "size": 1534,
-      "sha256": "0d28580aea0293e95fb10ed12ec30bffcf139754e780f03289e66821760b661d"
+      "size": 1525,
+      "sha256": "96d929c1da24fffde6f5dd4d75a6355733e2533e623f90afc8c20bddd87869ca"
     },
     {
       "path": "Shadowrocket/domainset/disney.conf",
       "producer": "writer",
-      "size": 7375,
-      "sha256": "c60650e020114b43569d219688ddcd007e0742ae328a8bc1ea9d621563b89386"
+      "size": 7366,
+      "sha256": "e4cd6aa44a3fa21a2ffe2193278b0e18b57f64410353db45c3d546ac58f84822"
     },
     {
       "path": "Shadowrocket/domainset/docker.conf",
       "producer": "writer",
-      "size": 903,
-      "sha256": "c7d765d535390c196ca322f0ac3e19c431ab608a7428d4219d6db782d697760a"
+      "size": 894,
+      "sha256": "463af45af90e8c89e09c351b055ac8330898090d4d6f452ebb88ae26bfba78f7"
     },
     {
       "path": "Shadowrocket/domainset/download.conf",
       "producer": "writer",
-      "size": 62840,
-      "sha256": "a4c2b5a3218b204864a8a97da0e5e750e3bcef429d9ab501b883c4718c2b864c"
+      "size": 62834,
+      "sha256": "5e900fa8a3316cfffb9168848c587c0e76bfb5e3b5ff2943bd4eeae29931b63d"
     },
     {
       "path": "Shadowrocket/domainset/downloads.conf",
       "producer": "writer",
-      "size": 62973,
-      "sha256": "90b3344b0f8eaa3a5d953d925417e1c83bfe5ed63e49f45988978c70a1f36297"
+      "size": 62964,
+      "sha256": "6d1051c46deb859c8fa462a0d6c94207b62b32867e4d9c84481c66e4e7a07b50"
     },
     {
       "path": "Shadowrocket/domainset/epic-games.conf",
       "producer": "writer",
-      "size": 1558,
-      "sha256": "29c32df07236db64ee278cd3407440da8b34f7a2b491e742d537cb6a4e86d91f"
+      "size": 1549,
+      "sha256": "4b76dc3ab59f7fd6fa683dda8a84e1d2fa41faa9ce3180d5a7191d466d647393"
     },
     {
       "path": "Shadowrocket/domainset/facebook.conf",
       "producer": "writer",
-      "size": 12489,
-      "sha256": "f06a11ace2c2f4e700d0ab69d7d542150903c717873b0025ddb0ca06cd178249"
+      "size": 12480,
+      "sha256": "7dd07e79a17e99a3918bc65a47d11134b599317864619dbb08df51263d77138c"
     },
     {
       "path": "Shadowrocket/domainset/game-download.conf",
       "producer": "writer",
-      "size": 2417,
-      "sha256": "0df258d880a32b98b6df32f5b1500a6ac5aea503179e570b9c37b88c6acb62c8"
+      "size": 2411,
+      "sha256": "93405d7e5eb25e5bf01e98df26cff06f1d3c174cddf5351f2d6c7739c65b7e01"
     },
     {
       "path": "Shadowrocket/domainset/game-downloads.conf",
       "producer": "writer",
-      "size": 2417,
-      "sha256": "056bf7ca856e2023fadef6e4613dd398a253651044690ee8788fee6c4818efef"
+      "size": 2408,
+      "sha256": "33dc240fbefd878e263874e3f09f1ce4b67bf0fb50ffef34ef49a451f208fd43"
     },
     {
       "path": "Shadowrocket/domainset/games.conf",
       "producer": "writer",
-      "size": 33525,
-      "sha256": "34e7320db0bde0740593670ea31a83261f4a5471bbfb72dd8b335ce9d34d6a9f"
+      "size": 33516,
+      "sha256": "2e770fad890a27a2727c5f6633ced843242e0b629845d7fa0018c9b5d1e8b6c3"
     },
     {
       "path": "Shadowrocket/domainset/gemini.conf",
       "producer": "writer",
-      "size": 2433,
-      "sha256": "7981e4e88ab7072a5da049010f41108978a09cf9d51b139b2d9506d71a5108ac"
+      "size": 2424,
+      "sha256": "87373322348fbea02406fa7b053343efc724a1dfdc20fa423254075f84e0e5e1"
     },
     {
       "path": "Shadowrocket/domainset/github.conf",
       "producer": "writer",
-      "size": 2977,
-      "sha256": "014627149c4550297a477727e4b97dcc8392ad041306fe01df865543a129f926"
+      "size": 2968,
+      "sha256": "f8696d896dd5414dfabedd43c49ac138b1a910eac85f84d2709139657627a36e"
     },
     {
       "path": "Shadowrocket/domainset/gitlab.conf",
       "producer": "writer",
-      "size": 819,
-      "sha256": "fe7156615094786760b91af6efa43602d7d0747b274417396d1e780f977be597"
+      "size": 810,
+      "sha256": "62877687e8936dbab8cb9335f4852f94d3b827df501b7f142d3c16c0c5569759"
     },
     {
       "path": "Shadowrocket/domainset/global.conf",
       "producer": "writer",
-      "size": 33311,
-      "sha256": "6330821c846b52530c9eb7626fa13622bf0fe63733b177ff654cc06ab6f9cc4a"
+      "size": 33302,
+      "sha256": "d684010a010afc97557c6e4de50648186e71aace3735fb7b2d1d1d80d248237c"
     },
     {
       "path": "Shadowrocket/domainset/google-fcm.conf",
       "producer": "writer",
-      "size": 1009,
-      "sha256": "2cd93a51c4f738467f984f3826775d4873c662823e36f996e551cc54e319b5ef"
+      "size": 1000,
+      "sha256": "7a796a2135051065edc3dce3fc8e2f21384f343382c535b69cd53f3ce1381c7a"
     },
     {
       "path": "Shadowrocket/domainset/google.conf",
       "producer": "writer",
-      "size": 23832,
-      "sha256": "32c23dc6eeadb763059b57b4eee7eb1525ac4e50fbf03d3b21bf41ffaa2e7df3"
+      "size": 23823,
+      "sha256": "2cd588c6d47aa78ca71afd32a7d8a567c51f3f6ab2697625c71a9b6212b0fcbc"
     },
     {
       "path": "Shadowrocket/domainset/hbo.conf",
       "producer": "writer",
-      "size": 2399,
-      "sha256": "0cb043de42bf42c3a74ed3edf9b8b4af83e7dd480fc3451c02f33a53f3ec68ed"
+      "size": 2390,
+      "sha256": "cab2443f149926b8403fd7003b26f93344af20f08016e7fbef60e0cb36b9980a"
     },
     {
       "path": "Shadowrocket/domainset/icloud.conf",
       "producer": "writer",
-      "size": 2107,
-      "sha256": "f5655e28eb47409bbedd2a5110cf4744adc2405026574b9d6e46681dbddfca0f"
+      "size": 2098,
+      "sha256": "0ff248769212c57b08922cc4d4271761dd9267db2283595aa4da5a001f8c7f35"
     },
     {
       "path": "Shadowrocket/domainset/icloud_private_relay.conf",
       "producer": "writer",
-      "size": 718,
-      "sha256": "03b4d86d721901dd12e714463e78ceaddb0321ebd024c4df0a30f4aa96310e19"
+      "size": 712,
+      "sha256": "6e3d41bef876dd90b597687a10956b0c267542189eb5f0dbdf8ba2c778b74eed"
     },
     {
       "path": "Shadowrocket/domainset/instagram.conf",
       "producer": "writer",
-      "size": 2926,
-      "sha256": "8d1112bf504a7fefe6bc2dd24184d90c3a1e7bd42329c2d248ec310b2a333915"
+      "size": 2917,
+      "sha256": "db3af69a53e05c84969e25b7a7be0e3b98fa749c6198e21eb80dbf1d19bc2981"
     },
     {
       "path": "Shadowrocket/domainset/jetbrains.conf",
       "producer": "writer",
-      "size": 1297,
-      "sha256": "bc4baa953515f7d3c941266caf510f1cb632b2ade4ef5e56e259a8fc3d9df188"
+      "size": 1288,
+      "sha256": "4f77e39bdcbd651b71b0c261f4f9242e16b035a0e2113bcd66245adc33a303df"
     },
     {
       "path": "Shadowrocket/domainset/meta.conf",
       "producer": "writer",
-      "size": 17097,
-      "sha256": "33735a9205a461605f523d5108204afdc104e2cdde2f20b9d6c7a206f405d6f2"
+      "size": 17088,
+      "sha256": "6f7b5ab92f6352d9b3948d58a9a4aa566d3d5ff0bb7ad169595b4abd9c78b271"
     },
     {
       "path": "Shadowrocket/domainset/microsoft.conf",
       "producer": "writer",
-      "size": 20055,
-      "sha256": "190aa8e2b675a6cfd83fafdb7591748894fa99c6a88741274db2df4f5f8554bd"
+      "size": 20046,
+      "sha256": "89eee0cddeb1735bf1ede055e6c33dfc614ecc1472133bf96da4d41c10c131d5"
     },
     {
       "path": "Shadowrocket/domainset/netflix.conf",
       "producer": "writer",
-      "size": 1401,
-      "sha256": "6fd2c3c661f96b0a56f0ebf7bae3e26e7d19eaeb608d8f91e26f842bee297aa8"
+      "size": 1392,
+      "sha256": "09df2ba044a502117b9c45452e2cf6b43e721d4fb7ca2c6fc6fec29653d631e2"
     },
     {
       "path": "Shadowrocket/domainset/nintendo.conf",
       "producer": "writer",
-      "size": 4557,
-      "sha256": "4837464ed5fbd3498d54fa58d32e390a30a9bf1e99d07629c643e446eeb46d29"
+      "size": 4548,
+      "sha256": "fc275bdece14e55da8a2a8ab66aa9ff4cbf4e77fc39d352af34aa4d9424d3e47"
     },
     {
       "path": "Shadowrocket/domainset/npm.conf",
       "producer": "writer",
-      "size": 736,
-      "sha256": "2e34a2a5f90c50a45708ca83ed935cf11303eaac3397668c4b52f40efee23c66"
+      "size": 727,
+      "sha256": "afa6a6ae4e4e948a1740b8662171c0c69d5edcd80844827fe7db5dae83196375"
     },
     {
       "path": "Shadowrocket/domainset/onedrive.conf",
       "producer": "writer",
-      "size": 1166,
-      "sha256": "53af54d6eea5c945db5468c083f860cc7c555b725413f54eca2af2c9ba260d36"
+      "size": 1157,
+      "sha256": "814a1402e15ada5a45b7d473309bca45025368228a97265bb9abffc891acb805"
     },
     {
       "path": "Shadowrocket/domainset/openai.conf",
       "producer": "writer",
-      "size": 1492,
-      "sha256": "25d808e64bbe330b68aaf8543302079389e84bb5339c5c52af155f7e8cd7c0a0"
+      "size": 1483,
+      "sha256": "aab9594bdb4d8e82ac897359d2143e089bcaa645218c974a80ed7f69e74ec6e4"
     },
     {
       "path": "Shadowrocket/domainset/openrouter.conf",
       "producer": "writer",
-      "size": 573,
-      "sha256": "e5297b809836971339171b22c150d0654c4251d5db6779a09efbdf7b24e82de2"
+      "size": 567,
+      "sha256": "995c708916b97a6bb0089977a81469e45c95470ebcb67e9842e520ed62cadccd"
     },
     {
       "path": "Shadowrocket/domainset/perplexity.conf",
       "producer": "writer",
-      "size": 820,
-      "sha256": "3f2d43eed86c2f73b95e440d73117631e5ba0d83bb8105f51a323c574ba28303"
+      "size": 811,
+      "sha256": "b2c9564614f7dc0150fcd6c0c1b958079a2758c5c48c7e3a2865fcff1fd8e935"
     },
     {
       "path": "Shadowrocket/domainset/playstation.conf",
       "producer": "writer",
-      "size": 797,
-      "sha256": "bd8eec68ad0fd35182ecfb7618afac5518bd11c18fb8db1d889bbd6835d13574"
+      "size": 788,
+      "sha256": "6e0ff8867051488272b3cf824042f939ecba269fef7e0863a4714c89b75dadc1"
     },
     {
       "path": "Shadowrocket/domainset/primevideo.conf",
       "producer": "writer",
-      "size": 1442,
-      "sha256": "8e9c0896b35cdced5127cd42ecba895cbd6a8e45c0db2ccbc7e36217b755804e"
+      "size": 1433,
+      "sha256": "fe7fcfb93842da867dd3a38804b3b48b3a09c0f4e2d8b2b7dcc6ad4e3cfdff55"
     },
     {
       "path": "Shadowrocket/domainset/private.conf",
       "producer": "writer",
-      "size": 2085,
-      "sha256": "66a571fbbd083773bd735219fc9bdcfdabee5c1cc5c9a4ee1e3218e447f06d14"
+      "size": 2076,
+      "sha256": "98d71d378383e264fc3c030022acdb8d42dd091c7568d978307ae84a10274108"
     },
     {
       "path": "Shadowrocket/domainset/python.conf",
       "producer": "writer",
-      "size": 810,
-      "sha256": "45e73b6dc79cc722d559ae20e85cd8215e8c88462e4b63292eb3262bd8c78478"
+      "size": 801,
+      "sha256": "1f0b115cb34ee4d45b34af9f8395ac49eced33a01bd773243ccfe7dfef692973"
     },
     {
       "path": "Shadowrocket/domainset/reddit.conf",
       "producer": "writer",
-      "size": 1014,
-      "sha256": "362de16f7f6e62cc6238348cc69e60c922e966ade57c82ff7e081c9b2e485d81"
+      "size": 1005,
+      "sha256": "60e1d8e846d4e96ab5f2cc2f67872b6c524bf5a4e253fdd28016310d0dfe4a2b"
     },
     {
       "path": "Shadowrocket/domainset/reject.conf",
       "producer": "writer",
-      "size": 5666899,
-      "sha256": "7cfe857dd862da85bca04f826d09a6b11677f7559254c64ec3156c8f34d8c1b3"
+      "size": 5667418,
+      "sha256": "085a45a4efc3bd0365819bc9346f4aade567cbd17870b6018655c1623be75740"
     },
     {
       "path": "Shadowrocket/domainset/reject_extra.conf",
       "producer": "writer",
-      "size": 3344233,
-      "sha256": "c319d8289b53126754edeb1c07c9af426d89f9cfcb002db66a23a601f9439114"
+      "size": 3344733,
+      "sha256": "4f858771c2999c0381506e0c108e6f684af1ad757a6f24952da84c72cbe183ba"
     },
     {
       "path": "Shadowrocket/domainset/reject_phishing.conf",
       "producer": "writer",
-      "size": 5102486,
-      "sha256": "a0ace86b9fd5b3a289af8860b65cee58e680736b5da4dc9d037ff727215f9a77"
+      "size": 5105999,
+      "sha256": "82c5e4619359d7f5853ef65e84100dba7b6abcc7a6050ca2ea560a87e2c04123"
     },
     {
       "path": "Shadowrocket/domainset/speedtest.conf",
       "producer": "writer",
-      "size": 119363,
-      "sha256": "d408273c702244ca1d87f9ab4669eac4e2853c3555789e89956323e9cf519900"
+      "size": 119357,
+      "sha256": "c31fa3a714b06edf836353bb19f7ce726dbc0392fedb601006fd3be71d84a585"
     },
     {
       "path": "Shadowrocket/domainset/spotify.conf",
       "producer": "writer",
-      "size": 1474,
-      "sha256": "87c843b6c193057328fbaebb8e1d5038a00bbe7cb30e09a4828a1dbda056c146"
+      "size": 1465,
+      "sha256": "d2462317f0e28c69ae7042093eab1fec48f0c855855a25cce4cd64ba55f4dabc"
     },
     {
       "path": "Shadowrocket/domainset/steam-cn.conf",
       "producer": "writer",
-      "size": 1287,
-      "sha256": "f23c2fceac576735095294ca882ae0f63d6a6128f1b9edcc485eeb0bd8fc2378"
+      "size": 1278,
+      "sha256": "2f70e83e4cd3e43a42c131fa0c5b95b4e69be6d8e62999daded3bde638fb542b"
     },
     {
       "path": "Shadowrocket/domainset/steam.conf",
       "producer": "writer",
-      "size": 2613,
-      "sha256": "4f7fc02e84b896bd6b259c7fcd5efe33484605a03acdb507ed1610ef0bb9cf44"
+      "size": 2604,
+      "sha256": "e0bb35548cc1e376ec46f90aa84bbf8644960f8cf1fc635171c978a6fc1f0d81"
     },
     {
       "path": "Shadowrocket/domainset/telegram.conf",
       "producer": "writer",
-      "size": 1212,
-      "sha256": "37b898e9329dbac3350aa9b04c138bb9040dfeb7c38549feda389f5d3f3922b4"
+      "size": 1203,
+      "sha256": "560dad277053af8fa1971ce3a0f7c113179bda654e96d5c0f8618aad95d00a1c"
     },
     {
       "path": "Shadowrocket/domainset/tiktok.conf",
       "producer": "writer",
-      "size": 1817,
-      "sha256": "fa02540d4ebf7908c1714ede3ef7e183da25e37612cb23144178571eaeed4752"
+      "size": 1808,
+      "sha256": "ab637795545a1a293262dc6cf78180f9ea4aad2aa8d00e9a8292422695beb049"
     },
     {
       "path": "Shadowrocket/domainset/twitch.conf",
       "producer": "writer",
-      "size": 1831,
-      "sha256": "2706bc0d933b0f016f2bccaf2a8a6fca681c213a344c1a6208aaede4e56b1c03"
+      "size": 1822,
+      "sha256": "520c653cc1149491a1af385842ede732d8c0f79321e3c08d95582afa1510722f"
     },
     {
       "path": "Shadowrocket/domainset/twitter.conf",
       "producer": "writer",
-      "size": 1323,
-      "sha256": "e9750adbb6a3831183662774d44de469693a6be284479e8bdf77b48b5ba2d836"
+      "size": 1314,
+      "sha256": "5b75775bf600a0ee9d3344d75924932c82ef33ea0ef7112314ee07ef194d67b7"
     },
     {
       "path": "Shadowrocket/domainset/whatsapp.conf",
       "producer": "writer",
-      "size": 975,
-      "sha256": "84e9df4f10cd687e419d45538020eff2a2ab2a8bb750043a90dfedccebaffe35"
+      "size": 966,
+      "sha256": "1402938e704483d22537c9a84310fdf6ed33e9e6786fb99f8f210d68ff009a37"
     },
     {
       "path": "Shadowrocket/domainset/xai.conf",
       "producer": "writer",
-      "size": 782,
-      "sha256": "4acba47ff36399460d3d52e8741cfed1726d60025c9b8c4fe94c4b9fa87daaa3"
+      "size": 773,
+      "sha256": "fbed78cbf3101d11640c55605485d49b7eb46da043ef4ee682baa339a15200cd"
     },
     {
       "path": "Shadowrocket/domainset/xbox.conf",
       "producer": "writer",
-      "size": 1959,
-      "sha256": "0a99bd00f97d73c2e80bf46ad78c4d9df6b10cfb0af94b3d5f0acb9417ad9f2a"
+      "size": 1950,
+      "sha256": "74f79d3ab310dbe738d7a49b3f9db86709ff392a82aba2567fd8476d0568a890"
     },
     {
       "path": "Shadowrocket/domainset/youtube.conf",
       "producer": "writer",
-      "size": 5511,
-      "sha256": "a3244cdf0b0e35c813f5dd0a5d7d06833c8500caa84a53db6fe9ee9c6bb46fcf"
+      "size": 5502,
+      "sha256": "539cd586924b35b87b11939a0a3589ed723e8a728580e35679a9c3ffb17198ef"
     },
     {
       "path": "Shadowrocket/ip/ai.conf",
       "producer": "writer",
-      "size": 31386,
-      "sha256": "ac610bf94030f955f764f0888e2f3ce23ca7f52d0036b7f70234455c26c90dc1"
+      "size": 31380,
+      "sha256": "bf634fc8d0e6c468ac0c8babdfd0839d20b0b0833665e8f14994daea3c3064ec"
     },
     {
       "path": "Shadowrocket/ip/apple_services.conf",
       "producer": "writer",
-      "size": 872,
-      "sha256": "651c89aac64974db6717af6b6c26605260d0fa3c1f3d770dafd2c2cfdeba3e9f"
+      "size": 866,
+      "sha256": "4255a6e3b055d4c16d4a9b255c8facffe1d45bcbecd232c6a37ee3d4256d5ec4"
     },
     {
       "path": "Shadowrocket/ip/cdn.conf",
       "producer": "writer",
-      "size": 629,
-      "sha256": "fc7d00fabe69dfc0bea64ffd9c4b1bc5f1a0fe3fd63963090719ffe818d483ab"
+      "size": 623,
+      "sha256": "118ac8c52a8c1fa6b7f7d69c41d60a8b7d3cdfc86d0c33eaf24cdbee2c063151"
     },
     {
       "path": "Shadowrocket/ip/china.conf",
       "producer": "writer",
-      "size": 234170,
-      "sha256": "1d07646159999d4fa7eb566781df6b1a2a40fc2d62bbf29acb1b9bf1e859814e"
+      "size": 234161,
+      "sha256": "4d67b1d75ee1de47bb42a1efa3b90dcbeea85b4c655d8165132af1c063d26f30"
     },
     {
       "path": "Shadowrocket/ip/domestic.conf",
       "producer": "writer",
-      "size": 624,
-      "sha256": "9531bf39f34f23aaf50cd205501e01406a7e944ad9eca858f7950bed2282ce5a"
+      "size": 618,
+      "sha256": "4b2031e9b38fd49524fd35874b010cb1dca065bc76e02d8dfa9c30d2913e5720"
     },
     {
       "path": "Shadowrocket/ip/download.conf",
       "producer": "writer",
-      "size": 952,
-      "sha256": "81fffd18b4fc42f1e0094f53ea8c900a1a9eda2a1d20277ee49d5e8f99c230a8"
+      "size": 946,
+      "sha256": "78847a4310473e91fbc05fd371c17fdb52add260479d88a02cb72702816124f3"
     },
     {
       "path": "Shadowrocket/ip/lan.conf",
       "producer": "writer",
-      "size": 751,
-      "sha256": "3b9bdef3631778d87fc1f34ba91704fffb6b89206660a2eeb53e9be718eda0ce"
+      "size": 745,
+      "sha256": "cf0cb3c9420709915982902d81712b7338bf92da9a20ce215049b7ce9a36789d"
     },
     {
       "path": "Shadowrocket/ip/neteasemusic.conf",
       "producer": "writer",
-      "size": 1152,
-      "sha256": "a35e1b7b9fc3ceb4fc791b954dce3e1dbafe08bd147f1c02a308c22a525590c6"
+      "size": 1146,
+      "sha256": "3b0205808e13b8b7d5d2471fe7d7ad90f1ce2897f2f67c827be076a05a8f9114"
     },
     {
       "path": "Shadowrocket/ip/openai-api.no-resolve.conf",
       "producer": "writer",
-      "size": 945,
-      "sha256": "e3e5a21e483b71eea6e91d364d6c54bcc035f3b88567b4921ff8f408c9492b14"
+      "size": 939,
+      "sha256": "4151b26c6a27453dbef15129e6900eb08cb5f4befa633675a8be5697c4afc423"
     },
     {
       "path": "Shadowrocket/ip/openai.no-resolve.conf",
       "producer": "writer",
-      "size": 1600,
-      "sha256": "3127f10e448cafd654940e6afa51f598a34e853e57b62d5db9cc362f976d7ea2"
+      "size": 1591,
+      "sha256": "69ad7dc237f55b8279d8261af5d20e5d3b5ba056949afc20b7b7b5bf2a390170"
     },
     {
       "path": "Shadowrocket/ip/private.resolve.conf",
       "producer": "writer",
-      "size": 918,
-      "sha256": "dc9419d3b65eb5e7d499aba663c1ab8b170f5d7250454d0030b5255a3f6d52a6"
+      "size": 909,
+      "sha256": "c75940ac153229eaba30b0e30dedd8f3e90cfe3b8c112b88bf0582037a8ebcc0"
     },
     {
       "path": "Shadowrocket/ip/reject.conf",
       "producer": "writer",
-      "size": 22378,
-      "sha256": "5baf1cd77b63e9e7784cf070e42423dfe060536c72e2c47b2da0edde41e8ee40"
+      "size": 22372,
+      "sha256": "439b37e9811e756135ba03d49be9edac906de5e266021c62fd1f2971a8aa4831"
     },
     {
       "path": "Shadowrocket/ip/stream.conf",
       "producer": "writer",
-      "size": 1927,
-      "sha256": "f83b016fe35405d69213222d1a99fd71db01dfa484c6d157e4a2fe7aba7660fe"
+      "size": 1921,
+      "sha256": "9cbe61e1fe913005f0a103d0fb92adec1546959101bd275135e7fea67e5e2c10"
     },
     {
       "path": "Shadowrocket/ip/stream_eu.conf",
       "producer": "writer",
-      "size": 512,
-      "sha256": "ea0faae9d6c689d8ea6cbdba77eab5ef3abbd8046ba6c8f3e7d21b33b3b2ca37"
+      "size": 506,
+      "sha256": "7a5342b38880559abf2edea75b9613b93ea6eeaab303edf27329b09b6f6cca01"
     },
     {
       "path": "Shadowrocket/ip/stream_hk.conf",
       "producer": "writer",
-      "size": 574,
-      "sha256": "142a098efae56ea5a09f2ee6e6495e4c475445404daf82f9244c83cc811f271a"
+      "size": 568,
+      "sha256": "a2d5e8af1d24ff420da04ed4ffc791029129a727a26f0b8efd6625bed162d7fb"
     },
     {
       "path": "Shadowrocket/ip/stream_jp.conf",
       "producer": "writer",
-      "size": 573,
-      "sha256": "5b3ffab086c863d67f224c780c8d6eb21d1141d0ce07a915975272cd37136431"
+      "size": 567,
+      "sha256": "cf48b2415ab6bc79c3e63a8d73a9ec13d0d81db752f13c1b48fa3c8434cc8010"
     },
     {
       "path": "Shadowrocket/ip/stream_kr.conf",
       "producer": "writer",
-      "size": 509,
-      "sha256": "6058d3649f73b3c3e1b4e8a4937f8c12917e0eeca08dc7c3f35b5a108c5488f8"
+      "size": 503,
+      "sha256": "8287a25c4abe67091be184d05564c3741f643e10c0baf52c1fc9e8c918f8314d"
     },
     {
       "path": "Shadowrocket/ip/stream_tw.conf",
       "producer": "writer",
-      "size": 587,
-      "sha256": "11139f87cf3ee5409135a4cda6c43a9875fac96011e4bc6a1cccc577b40d28d9"
+      "size": 581,
+      "sha256": "8e0847656f73b16d068ffd0198f67b3d497389ad9b1d202def88b905faf82111"
     },
     {
       "path": "Shadowrocket/ip/stream_us.conf",
       "producer": "writer",
-      "size": 663,
-      "sha256": "d3ee3cf84ffa8ce9b815a1d3bdffadb9ea667e73e837de5b3f0fa908c425f5da"
+      "size": 657,
+      "sha256": "b028a8cae46c6722ebcbfee1b9e412288b6f2c4f177864ba4fb13534f3c7b99c"
     },
     {
       "path": "Shadowrocket/ip/telegram.no-resolve.conf",
       "producer": "writer",
-      "size": 1212,
-      "sha256": "d869f57a7efcb26140beddd355e3525fd654a0fce750bcd7d0afefc9c924111b"
+      "size": 1203,
+      "sha256": "b534d84fdfe7a418bbe25a99b3afe8c6ca2707efcf43833852d55536b381463e"
     },
     {
       "path": "Shadowrocket/ip/telegram_asn.conf",
       "producer": "writer",
-      "size": 743,
-      "sha256": "65aaa8a2cd870bde51f7a338a7a19ebf30d3e5d337c6d6c46787b611a4c8b336"
+      "size": 737,
+      "sha256": "9e3e22d1eb2b0f43c4164b450130ae84d1f1f8524059cd7614a3de78d3ed0de1"
     },
     {
       "path": "Shadowrocket/ip/teleproto.conf",
       "producer": "writer",
-      "size": 1174,
-      "sha256": "4e6bee81e5cd9763850ed282bc3c782773a0641bc7571fe1a44b47461b8419d1"
+      "size": 1168,
+      "sha256": "7edebca5291df9507c48a81fcecffbae3fb935565553a2a410db7e94aeb94673"
     },
     {
       "path": "Shadowrocket/non_ip/ai.conf",
       "producer": "writer",
-      "size": 2090,
-      "sha256": "983185280a4e5fd1c67de0ae5e0c0a4f3f508095d0b6f2875c8b45a110fd1b8f"
+      "size": 2084,
+      "sha256": "8d214369039d3f5cea4ecbd0b4485dd0802ee360a964ec5aa8d6f00cc7aa848c"
     },
     {
       "path": "Shadowrocket/non_ip/apple_cn.conf",
       "producer": "writer",
-      "size": 884,
-      "sha256": "d4d0c7df4aef734ec96f9d5f97669190ec4eb5b67aebf79351b54928f0c5859c"
+      "size": 878,
+      "sha256": "311fa934952919a6b331b32c5c1897ebd2a6e49620ff6a39e6da131ec9722513"
     },
     {
       "path": "Shadowrocket/non_ip/apple_intelligence.conf",
       "producer": "writer",
-      "size": 689,
-      "sha256": "f389779ba8e5adbd443358a1a3ee557ec5080b84092cfe02e281432abce00989"
+      "size": 683,
+      "sha256": "ab8b6de1518ebe21f2ffc143608ff3e6b8396ef12d9745799fb019932d46d07b"
     },
     {
       "path": "Shadowrocket/non_ip/apple_services.conf",
       "producer": "writer",
-      "size": 1215,
-      "sha256": "dc5b559bc642dd49ff686f149e7592ad66b95015a84f603d73da96cc5c685899"
+      "size": 1209,
+      "sha256": "fcab3f75837bc221a1099c4bf20d09c7a75de9404fb4110f43b5cd095af9aa88"
     },
     {
       "path": "Shadowrocket/non_ip/cdn.conf",
       "producer": "writer",
-      "size": 3547,
-      "sha256": "8bbdfb8c6b96ab9f2bb226dd0966d764cdc7e670923a597237e72ee5a830d72a"
+      "size": 3541,
+      "sha256": "b785060a2e209754b2458e60c94ac2618f99db646939f8a7362be6893588af65"
     },
     {
       "path": "Shadowrocket/non_ip/china.conf",
       "producer": "writer",
-      "size": 823,
-      "sha256": "45ecbf68218cb30630355898bf6949adf1d487d5bfbbb84418e3d5acce0064a8"
+      "size": 814,
+      "sha256": "ed00d96e43c135b36d0760fe4d09d18255ea414eb4d313e132028c061de67b2c"
     },
     {
       "path": "Shadowrocket/non_ip/cloudmounter.conf",
       "producer": "writer",
-      "size": 3019,
-      "sha256": "6d29156975462bac915058d7d69c7b01813b737c82f385c97f154967bf8d254a"
+      "size": 3013,
+      "sha256": "9fe4c11cf477bb340928f22ca69408937d88a340a877609fe4662bf3eb844d3d"
     },
     {
       "path": "Shadowrocket/non_ip/direct.conf",
       "producer": "writer",
-      "size": 6367,
-      "sha256": "b81a60c164eb84e33a5634a591da3a2b3284c5e0af62e3a5de5fe1f5edafb0c6"
+      "size": 6361,
+      "sha256": "04086cdb42b49f8aec427c5e822e576642fb548fcaf2a115b172d7380ed325e6"
     },
     {
       "path": "Shadowrocket/non_ip/domestic.conf",
       "producer": "writer",
-      "size": 22767,
-      "sha256": "2a51ddd5d06b5088bee89cd16b324c83f837ac4525566298b47810f39594968c"
+      "size": 22761,
+      "sha256": "1746487a7c2199bce014a21e5c7e0d6ade3013e82e41e9ebde29e5fd03ed0b98"
     },
     {
       "path": "Shadowrocket/non_ip/domestic_cdn.conf",
       "producer": "writer",
-      "size": 1191,
-      "sha256": "e11d23218fd6775e9a02051cd147ba3f25aa96194ca3b53f9ba195581f374c1a"
+      "size": 1185,
+      "sha256": "7f870857c471264604e651e9068be35589603b938b8305e2accb9f70efa7216b"
     },
     {
       "path": "Shadowrocket/non_ip/download.conf",
       "producer": "writer",
-      "size": 932,
-      "sha256": "e9f95398f37b6aec3b2b3c4c68800504c617f8370471016deb992ab16ff87c34"
+      "size": 926,
+      "sha256": "e3ff03f827622bacf3ef8cbefccfb8cbfe40a71bb85dcc9cf462b045dbec92ca"
     },
     {
       "path": "Shadowrocket/non_ip/global.conf",
       "producer": "writer",
-      "size": 3943,
-      "sha256": "f36b7c75e326c679fbdb361aeefcd884d84b0500e9ecc3f7d460756ce98710cc"
+      "size": 3937,
+      "sha256": "34b5d700c07450bd1be5ed210802e9a18de9fb0e9f200fc4f6053525d0a99859"
     },
     {
       "path": "Shadowrocket/non_ip/lan.conf",
       "producer": "writer",
-      "size": 1926,
-      "sha256": "b1aa6670c67b5e87acf91a5bd6fafeaa28534741cc20b62567ccf4fd69bfaec4"
+      "size": 1920,
+      "sha256": "0973afea3d7522bc55b64de094005ba8169a340688a0e9f3ce9e55794f33c84f"
     },
     {
       "path": "Shadowrocket/non_ip/microsoft.conf",
       "producer": "writer",
-      "size": 1241,
-      "sha256": "19a62ff5b7d431db8a8bc3ca2d7fa64a4a0f429bdf5da6d061523517fa6e3162"
+      "size": 1235,
+      "sha256": "f3916323d92d261c12794751db50e12c7ae7a9b01eb2189ffd253b21a3a28318"
     },
     {
       "path": "Shadowrocket/non_ip/microsoft_cdn.conf",
       "producer": "writer",
-      "size": 2980,
-      "sha256": "90f2e874e185c644edbbf3c652590b976099f9e4e0a2eb325a84247b6f8ae26e"
+      "size": 2974,
+      "sha256": "da2352de2843a44a1f2ff0bd5ef6c3d35455eedcd59ff96e18db822a4e3c8345"
     },
     {
       "path": "Shadowrocket/non_ip/neteasemusic.conf",
       "producer": "writer",
-      "size": 666,
-      "sha256": "76a5c820d718e30855dc7775b20fd15c9da84b00535506385837f6a5d60a7ac9"
+      "size": 660,
+      "sha256": "25edc7c2acb06ff0ed398d1f64c1821204e03bd242873658c17eaa35afcffc09"
     },
     {
       "path": "Shadowrocket/non_ip/reject-drop.conf",
       "producer": "writer",
-      "size": 1418,
-      "sha256": "3673f86711485d9040a83d80173667872d456a2efcc0ee6833bab5bd0ace9024"
+      "size": 1412,
+      "sha256": "dd43a0d7f175c5eee09740585d55a068d5475f224ba16c5fea5214670a1fc709"
     },
     {
       "path": "Shadowrocket/non_ip/reject-no-drop.conf",
       "producer": "writer",
-      "size": 1966,
-      "sha256": "0e90d1eeca69ae96aae42f14243714c0195b9db8c0600391ed62af656bb2916a"
+      "size": 1960,
+      "sha256": "cd91b00538852f1e97a24737492ce292f5ed276c980b0aa0fcda4f6fd967ea52"
     },
     {
       "path": "Shadowrocket/non_ip/reject-url-regex.conf",
       "producer": "writer",
-      "size": 12250,
-      "sha256": "2c2f3b090bda4fcb13f79e94239de4c561280f148ac83ecfbdf9336c80329dec"
+      "size": 12244,
+      "sha256": "1b5de6a5bf13a5fe48c990c735f4a5d08b716d4a94769823a7fb245678228020"
     },
     {
       "path": "Shadowrocket/non_ip/reject.conf",
       "producer": "writer",
-      "size": 13238,
-      "sha256": "927df0c33ddc0c8362d2a5383a92bb449ac55dfad6e669fd1cc3986cb3dacfa7"
+      "size": 13232,
+      "sha256": "e0d02ab4e5efc4c17b9eae6f202251e72efd02ebb7ff625f00f7956f44a75a86"
     },
     {
       "path": "Shadowrocket/non_ip/sogouinput.conf",
       "producer": "writer",
-      "size": 937,
-      "sha256": "f6e10009835be625180930ddc0c7a9f15aa414442814ed046c5cfa6ab33db100"
+      "size": 931,
+      "sha256": "88d8ade9f2675bcc8fe4dfd6abdcb6f7a3001184ff0af0b4ae7e503b0adfdf5c"
     },
     {
       "path": "Shadowrocket/non_ip/stream.conf",
       "producer": "writer",
-      "size": 10545,
-      "sha256": "b0f0d7be68e3264ac98bf30f3f92cf9bbdd35017ab35aeeda7e9a77bab196070"
+      "size": 10539,
+      "sha256": "636510c337fc8f6a215e536f9b52fc89c956f647d3955e03047a7484fc42f443"
     },
     {
       "path": "Shadowrocket/non_ip/stream_eu.conf",
       "producer": "writer",
-      "size": 762,
-      "sha256": "ee5ed4db7d0f1e975fa5f5d7686e7ff37599367522a6eb7f75000425b4c59c61"
+      "size": 756,
+      "sha256": "c9651d7ca041a7279b8ac669f255929e4cd119ca3dc33a11a90781f032f515ad"
     },
     {
       "path": "Shadowrocket/non_ip/stream_hk.conf",
       "producer": "writer",
-      "size": 1616,
-      "sha256": "4955226f9e06163279ef0e304c7d2788866a2f46f558ed113ad2cdd5c4727929"
+      "size": 1610,
+      "sha256": "e6a595aa162942377ecfae5d34e156123fd58cc9d753546df5f6608046f051d8"
     },
     {
       "path": "Shadowrocket/non_ip/stream_jp.conf",
       "producer": "writer",
-      "size": 1279,
-      "sha256": "9485ed827cc102fbe37fcfc4a37f615614f3e8e48e886e3fe44f9164079911ef"
+      "size": 1273,
+      "sha256": "a98ecb736ae03816e72d9da5ba8d927c1a90b0f6eeaf28b571e8ca66cc8c9a2b"
     },
     {
       "path": "Shadowrocket/non_ip/stream_kr.conf",
       "producer": "writer",
-      "size": 585,
-      "sha256": "b56b0797c5287bd2e9864228d2154c45e2860f63bd496a14b958b4836fc9a84b"
+      "size": 579,
+      "sha256": "9481ad809fd4a9c56163fc2e0a36419d4f7278f3d090ed4b7968509e7f1877fe"
     },
     {
       "path": "Shadowrocket/non_ip/stream_tw.conf",
       "producer": "writer",
-      "size": 1670,
-      "sha256": "ad06e7dbcb05590cbc3ee0624811c9dc8a500b52eacc05c5340302027b12c6b1"
+      "size": 1664,
+      "sha256": "ac138ef9856dca8589448780d3750f68fe2f1034a9546aeec7200b3f4346c3a2"
     },
     {
       "path": "Shadowrocket/non_ip/stream_us.conf",
       "producer": "writer",
-      "size": 2017,
-      "sha256": "dccafdf6ab128b224edaa5de49c22fb7a9e11bce64f7c73dd12b7e62232a4727"
+      "size": 2011,
+      "sha256": "ae7a81eebb5375eb5595b78007600dc4bd77d964983e84b13055b98b9a8e62ab"
     },
     {
       "path": "Shadowrocket/non_ip/telegram.conf",
       "producer": "writer",
-      "size": 565,
-      "sha256": "217c712e95857ee7fbb72f44c670130353e2a8c5dab08dfdedfdce9b16efab82"
+      "size": 559,
+      "sha256": "086f64a522ce2face33ef64f1049c712809197f76a58ccd79a47e0ff131787a6"
     },
     {
       "path": "Surfboard/ip/ai.conf",
       "producer": "writer",
-      "size": 31372,
-      "sha256": "08718261a4751282f06a2f9c94034ef84fc7f5937f379bee43eedb451104731e"
+      "size": 31366,
+      "sha256": "91e09820559df4487b75f6bb5de832391c981a9b269c31bb96a10dfc5f268370"
     },
     {
       "path": "Surfboard/ip/apple_services.conf",
       "producer": "writer",
-      "size": 872,
-      "sha256": "651c89aac64974db6717af6b6c26605260d0fa3c1f3d770dafd2c2cfdeba3e9f"
+      "size": 866,
+      "sha256": "4255a6e3b055d4c16d4a9b255c8facffe1d45bcbecd232c6a37ee3d4256d5ec4"
     },
     {
       "path": "Surfboard/ip/cdn.conf",
       "producer": "writer",
-      "size": 629,
-      "sha256": "fc7d00fabe69dfc0bea64ffd9c4b1bc5f1a0fe3fd63963090719ffe818d483ab"
+      "size": 623,
+      "sha256": "118ac8c52a8c1fa6b7f7d69c41d60a8b7d3cdfc86d0c33eaf24cdbee2c063151"
     },
     {
       "path": "Surfboard/ip/china.conf",
       "producer": "writer",
-      "size": 234170,
-      "sha256": "1d07646159999d4fa7eb566781df6b1a2a40fc2d62bbf29acb1b9bf1e859814e"
+      "size": 234161,
+      "sha256": "4d67b1d75ee1de47bb42a1efa3b90dcbeea85b4c655d8165132af1c063d26f30"
     },
     {
       "path": "Surfboard/ip/domestic.conf",
       "producer": "writer",
-      "size": 624,
-      "sha256": "9531bf39f34f23aaf50cd205501e01406a7e944ad9eca858f7950bed2282ce5a"
+      "size": 618,
+      "sha256": "4b2031e9b38fd49524fd35874b010cb1dca065bc76e02d8dfa9c30d2913e5720"
     },
     {
       "path": "Surfboard/ip/download.conf",
       "producer": "writer",
-      "size": 952,
-      "sha256": "81fffd18b4fc42f1e0094f53ea8c900a1a9eda2a1d20277ee49d5e8f99c230a8"
+      "size": 946,
+      "sha256": "78847a4310473e91fbc05fd371c17fdb52add260479d88a02cb72702816124f3"
     },
     {
       "path": "Surfboard/ip/lan.conf",
       "producer": "writer",
-      "size": 751,
-      "sha256": "3b9bdef3631778d87fc1f34ba91704fffb6b89206660a2eeb53e9be718eda0ce"
+      "size": 745,
+      "sha256": "cf0cb3c9420709915982902d81712b7338bf92da9a20ce215049b7ce9a36789d"
     },
     {
       "path": "Surfboard/ip/neteasemusic.conf",
       "producer": "writer",
-      "size": 1152,
-      "sha256": "a35e1b7b9fc3ceb4fc791b954dce3e1dbafe08bd147f1c02a308c22a525590c6"
+      "size": 1146,
+      "sha256": "3b0205808e13b8b7d5d2471fe7d7ad90f1ce2897f2f67c827be076a05a8f9114"
     },
     {
       "path": "Surfboard/ip/openai-api.no-resolve.conf",
       "producer": "writer",
-      "size": 945,
-      "sha256": "e3e5a21e483b71eea6e91d364d6c54bcc035f3b88567b4921ff8f408c9492b14"
+      "size": 939,
+      "sha256": "4151b26c6a27453dbef15129e6900eb08cb5f4befa633675a8be5697c4afc423"
     },
     {
       "path": "Surfboard/ip/openai.no-resolve.conf",
       "producer": "writer",
-      "size": 1600,
-      "sha256": "3127f10e448cafd654940e6afa51f598a34e853e57b62d5db9cc362f976d7ea2"
+      "size": 1591,
+      "sha256": "69ad7dc237f55b8279d8261af5d20e5d3b5ba056949afc20b7b7b5bf2a390170"
     },
     {
       "path": "Surfboard/ip/private.resolve.conf",
       "producer": "writer",
-      "size": 918,
-      "sha256": "dc9419d3b65eb5e7d499aba663c1ab8b170f5d7250454d0030b5255a3f6d52a6"
+      "size": 909,
+      "sha256": "c75940ac153229eaba30b0e30dedd8f3e90cfe3b8c112b88bf0582037a8ebcc0"
     },
     {
       "path": "Surfboard/ip/reject.conf",
       "producer": "writer",
-      "size": 22189,
-      "sha256": "7f5b7906ef6c521e57d16936a365cb93829cce6bd1ff9218705ad1bb14c31187"
+      "size": 22183,
+      "sha256": "0e7bcb451025f40cc65f05697e1770ae2b6e4e13486d00845952336eb3e5d1d0"
     },
     {
       "path": "Surfboard/ip/stream.conf",
       "producer": "writer",
-      "size": 1927,
-      "sha256": "f83b016fe35405d69213222d1a99fd71db01dfa484c6d157e4a2fe7aba7660fe"
+      "size": 1921,
+      "sha256": "9cbe61e1fe913005f0a103d0fb92adec1546959101bd275135e7fea67e5e2c10"
     },
     {
       "path": "Surfboard/ip/stream_eu.conf",
       "producer": "writer",
-      "size": 512,
-      "sha256": "ea0faae9d6c689d8ea6cbdba77eab5ef3abbd8046ba6c8f3e7d21b33b3b2ca37"
+      "size": 506,
+      "sha256": "7a5342b38880559abf2edea75b9613b93ea6eeaab303edf27329b09b6f6cca01"
     },
     {
       "path": "Surfboard/ip/stream_hk.conf",
       "producer": "writer",
-      "size": 574,
-      "sha256": "142a098efae56ea5a09f2ee6e6495e4c475445404daf82f9244c83cc811f271a"
+      "size": 568,
+      "sha256": "a2d5e8af1d24ff420da04ed4ffc791029129a727a26f0b8efd6625bed162d7fb"
     },
     {
       "path": "Surfboard/ip/stream_jp.conf",
       "producer": "writer",
-      "size": 573,
-      "sha256": "5b3ffab086c863d67f224c780c8d6eb21d1141d0ce07a915975272cd37136431"
+      "size": 567,
+      "sha256": "cf48b2415ab6bc79c3e63a8d73a9ec13d0d81db752f13c1b48fa3c8434cc8010"
     },
     {
       "path": "Surfboard/ip/stream_kr.conf",
       "producer": "writer",
-      "size": 509,
-      "sha256": "6058d3649f73b3c3e1b4e8a4937f8c12917e0eeca08dc7c3f35b5a108c5488f8"
+      "size": 503,
+      "sha256": "8287a25c4abe67091be184d05564c3741f643e10c0baf52c1fc9e8c918f8314d"
     },
     {
       "path": "Surfboard/ip/stream_tw.conf",
       "producer": "writer",
-      "size": 587,
-      "sha256": "11139f87cf3ee5409135a4cda6c43a9875fac96011e4bc6a1cccc577b40d28d9"
+      "size": 581,
+      "sha256": "8e0847656f73b16d068ffd0198f67b3d497389ad9b1d202def88b905faf82111"
     },
     {
       "path": "Surfboard/ip/stream_us.conf",
       "producer": "writer",
-      "size": 663,
-      "sha256": "d3ee3cf84ffa8ce9b815a1d3bdffadb9ea667e73e837de5b3f0fa908c425f5da"
+      "size": 657,
+      "sha256": "b028a8cae46c6722ebcbfee1b9e412288b6f2c4f177864ba4fb13534f3c7b99c"
     },
     {
       "path": "Surfboard/ip/telegram.no-resolve.conf",
       "producer": "writer",
-      "size": 1212,
-      "sha256": "d869f57a7efcb26140beddd355e3525fd654a0fce750bcd7d0afefc9c924111b"
+      "size": 1203,
+      "sha256": "b534d84fdfe7a418bbe25a99b3afe8c6ca2707efcf43833852d55536b381463e"
     },
     {
       "path": "Surfboard/ip/telegram_asn.conf",
       "producer": "writer",
-      "size": 677,
-      "sha256": "0813cc26e9452e52760cf8969553575c18653ca250c558c61282073f48422444"
+      "size": 671,
+      "sha256": "1b2cce1261508b993c8021018327805393ed1d30ab775f68832e4209280c2045"
     },
     {
       "path": "Surfboard/ip/teleproto.conf",
       "producer": "writer",
-      "size": 1174,
-      "sha256": "4e6bee81e5cd9763850ed282bc3c782773a0641bc7571fe1a44b47461b8419d1"
+      "size": 1168,
+      "sha256": "7edebca5291df9507c48a81fcecffbae3fb935565553a2a410db7e94aeb94673"
     },
     {
       "path": "Surfboard/non_ip/ai.conf",
       "producer": "writer",
-      "size": 2014,
-      "sha256": "2ceb45c7b8db13a7700a4af10102e2227fcd6358d0d3a3899349fef688b16f22"
+      "size": 2008,
+      "sha256": "6688d6134f51b600698eb82dde80a562c009dec554fee1b6511a2cf636ae3743"
     },
     {
       "path": "Surfboard/non_ip/apple_cn.conf",
       "producer": "writer",
-      "size": 884,
-      "sha256": "d4d0c7df4aef734ec96f9d5f97669190ec4eb5b67aebf79351b54928f0c5859c"
+      "size": 878,
+      "sha256": "311fa934952919a6b331b32c5c1897ebd2a6e49620ff6a39e6da131ec9722513"
     },
     {
       "path": "Surfboard/non_ip/apple_intelligence.conf",
       "producer": "writer",
-      "size": 689,
-      "sha256": "f389779ba8e5adbd443358a1a3ee557ec5080b84092cfe02e281432abce00989"
+      "size": 683,
+      "sha256": "ab8b6de1518ebe21f2ffc143608ff3e6b8396ef12d9745799fb019932d46d07b"
     },
     {
       "path": "Surfboard/non_ip/apple_services.conf",
       "producer": "writer",
-      "size": 1215,
-      "sha256": "dc5b559bc642dd49ff686f149e7592ad66b95015a84f603d73da96cc5c685899"
+      "size": 1209,
+      "sha256": "fcab3f75837bc221a1099c4bf20d09c7a75de9404fb4110f43b5cd095af9aa88"
     },
     {
       "path": "Surfboard/non_ip/cdn.conf",
       "producer": "writer",
-      "size": 1358,
-      "sha256": "cfd61afc08c9bf65506f737c4848fd177a207b4c28e59cebe4ef835dbaab9e66"
+      "size": 1352,
+      "sha256": "13288aad7cf6d9368f38502655fa24e1a4e9de4b41ed21f61df6646003dcbc18"
     },
     {
       "path": "Surfboard/non_ip/china.conf",
       "producer": "writer",
-      "size": 695,
-      "sha256": "bf23b72ba851cb0d6ba5e675306f05e688b3b743aa75ae722bbc293b6024c70c"
+      "size": 686,
+      "sha256": "eeea0262f9b5b367a63c578186c79f5be38e2139bbb72f33da97b17f71a0118d"
     },
     {
       "path": "Surfboard/non_ip/cloudmounter.conf",
       "producer": "writer",
-      "size": 490,
-      "sha256": "6ff4f3b89deb327c3b1d898a3a6c48782bc8013a29de25c0a16e360cfe989f78"
+      "size": 484,
+      "sha256": "5e1b3f946145f8fabff52682d71fa378d294d68f22ac4c47ad8d7953a7758d1c"
     },
     {
       "path": "Surfboard/non_ip/direct.conf",
       "producer": "writer",
-      "size": 6337,
-      "sha256": "b44244542777e2ac45e0a3f1a1febef82fe66e21de01c88ae275c7be341e7b61"
+      "size": 6331,
+      "sha256": "a32a00c5a327029894810bfe12f0ac158f2b1a1f18d4abccb42f768ab692eab6"
     },
     {
       "path": "Surfboard/non_ip/domestic.conf",
       "producer": "writer",
-      "size": 22639,
-      "sha256": "908871fcb6980a2fd5ae959b4ea8720c11c1df33bbec83bc17af1b0635fad4da"
+      "size": 22633,
+      "sha256": "d3bce64df5246a01891c58e3ad007f3f4cdf851e608cfb3397b1de8ea14a47c9"
     },
     {
       "path": "Surfboard/non_ip/domestic_cdn.conf",
       "producer": "writer",
-      "size": 1163,
-      "sha256": "744c815b230acb33cc91149ba31fb32d1a6635d174a1c18518e395ed1dc08a81"
+      "size": 1157,
+      "sha256": "d5726cebff829aee30041bf1f4914b02ed839cf843efa43e659f92cc8a4d70f4"
     },
     {
       "path": "Surfboard/non_ip/download.conf",
       "producer": "writer",
-      "size": 565,
-      "sha256": "a93d1b4347201e7f96e713e341ff24d0ca728b7bb20dbacc079fc14fdeb88a1d"
+      "size": 559,
+      "sha256": "4b32a92f9e3a7323e6a89d50ef5c6bfe2ca9589f6060f60cecb858a658a7cf5d"
     },
     {
       "path": "Surfboard/non_ip/global.conf",
       "producer": "writer",
-      "size": 3926,
-      "sha256": "70dd12dcd5bcbdd224a1f710cd94f7a3e18ffb5e9cedecff73695385c7109a7a"
+      "size": 3920,
+      "sha256": "ecd1f39e49cc195ef8e52967a6212be3937762a4129c6dfacbfb527440aca871"
     },
     {
       "path": "Surfboard/non_ip/lan.conf",
       "producer": "writer",
-      "size": 1926,
-      "sha256": "b1aa6670c67b5e87acf91a5bd6fafeaa28534741cc20b62567ccf4fd69bfaec4"
+      "size": 1920,
+      "sha256": "0973afea3d7522bc55b64de094005ba8169a340688a0e9f3ce9e55794f33c84f"
     },
     {
       "path": "Surfboard/non_ip/microsoft.conf",
       "producer": "writer",
-      "size": 1241,
-      "sha256": "19a62ff5b7d431db8a8bc3ca2d7fa64a4a0f429bdf5da6d061523517fa6e3162"
+      "size": 1235,
+      "sha256": "f3916323d92d261c12794751db50e12c7ae7a9b01eb2189ffd253b21a3a28318"
     },
     {
       "path": "Surfboard/non_ip/microsoft_cdn.conf",
       "producer": "writer",
-      "size": 2891,
-      "sha256": "27d02a687e58a4c3b8e9eeaa61ad4e78c7c50a1c1b0ae200cbabe0d4d935d378"
+      "size": 2885,
+      "sha256": "1d0cbd5996f9e2ec4aeeb275f20a874fbc8b2083ffe84eefebdefb26b61c13a2"
     },
     {
       "path": "Surfboard/non_ip/neteasemusic.conf",
       "producer": "writer",
-      "size": 584,
-      "sha256": "350289026eac00c644bc652c06dfd429fe08f6b1859d9b42f5faf9e2126c868a"
+      "size": 578,
+      "sha256": "b136d1ac65297311582ec971c94dbb49f7aef8c54dc755536cd66023730197b3"
     },
     {
       "path": "Surfboard/non_ip/reject-drop.conf",
       "producer": "writer",
-      "size": 1382,
-      "sha256": "f0f142442de7017946e3d99f1c9bc774cc677ac426d068cbae5016bd4948dc2b"
+      "size": 1376,
+      "sha256": "8214511059fc9d1b5814768679b8e024e06d946ddef2df22c2476aacc473dbb7"
     },
     {
       "path": "Surfboard/non_ip/reject-no-drop.conf",
       "producer": "writer",
-      "size": 1660,
-      "sha256": "bc30af7b86a32482a22e9127701ad0e5a71a40ebbe209aef24677dcbe6130b4d"
+      "size": 1654,
+      "sha256": "4ff631c898c5a4cdfbf6a1d91d6a7c1abed16d0532b452f1c934c633af74f11b"
     },
     {
       "path": "Surfboard/non_ip/reject-url-regex.conf",
       "producer": "writer",
-      "size": 666,
-      "sha256": "567c0b73ff0f9b03c57882014814454032c39abcabe9ecd2527eb56d542d6d9a"
+      "size": 660,
+      "sha256": "bada9b4cd0433a887bdbe19742e3d229fd44fd952fd6fcf6943e521cbd1a4772"
     },
     {
       "path": "Surfboard/non_ip/reject.conf",
       "producer": "writer",
-      "size": 12607,
-      "sha256": "2fc42d9535352c45ce9a2b60cd0e10d6a51e7b82b2fa8d314959ca404d3c02cd"
+      "size": 12601,
+      "sha256": "489fb21a1e2fbb2cf59caa03c8bb802eab85df3e8eebb659b85564816a079469"
     },
     {
       "path": "Surfboard/non_ip/sogouinput.conf",
       "producer": "writer",
-      "size": 870,
-      "sha256": "c6635948ee49c34d3b2729106ee6fa7eef5f7fbd478ab50dcac535471231e048"
+      "size": 864,
+      "sha256": "dce8f1072e23f9f2388d215fe029e1d44309f8e0ae8b67c19f0bf50d3039e968"
     },
     {
       "path": "Surfboard/non_ip/stream.conf",
       "producer": "writer",
-      "size": 9509,
-      "sha256": "0eb1f528d08e30a95a62fe54806d571d53102b70686343baf6817e834a29544c"
+      "size": 9503,
+      "sha256": "b06bbacc8b1eeb9e54b31188ac65d663f5ec745d061ace5dd03cfa1525a4077b"
     },
     {
       "path": "Surfboard/non_ip/stream_eu.conf",
       "producer": "writer",
-      "size": 715,
-      "sha256": "6a114b8d9a2fbd71a6334412b64d7f00e1e4ac81d1621c9019aa91c55a1817c5"
+      "size": 709,
+      "sha256": "a11521e62d2831baba7e45c04a492907229602f529b6b3d8c9407bdc9df2c8b1"
     },
     {
       "path": "Surfboard/non_ip/stream_hk.conf",
       "producer": "writer",
-      "size": 1583,
-      "sha256": "79dfc5dadf0a6fd1a2b7e345347a3c73e6283fc82019cbf59083bc9080047652"
+      "size": 1577,
+      "sha256": "078c420863d44e9b63a9b37419c0b0fd78bd4ca4fb71017ee2666c72d9163ef7"
     },
     {
       "path": "Surfboard/non_ip/stream_jp.conf",
       "producer": "writer",
-      "size": 1238,
-      "sha256": "10fe30ad6fbbe534c2a71626d2b60dca96e7b3ac96af15266fbe275384040f80"
+      "size": 1232,
+      "sha256": "64cfb31d5a9eddd13a87f8e69dc17fd36209d8e9bcce891e75e0297de109e30c"
     },
     {
       "path": "Surfboard/non_ip/stream_kr.conf",
       "producer": "writer",
-      "size": 564,
-      "sha256": "24d1367b4ea5c0c41455ef9df0a4c385c857663b5b38bd0403b9411d020717bf"
+      "size": 558,
+      "sha256": "854be3e7f78c8c51b0fb05696e772170f52065eec0cf0c8709bf24413680dd15"
     },
     {
       "path": "Surfboard/non_ip/stream_tw.conf",
       "producer": "writer",
-      "size": 1585,
-      "sha256": "7028be05da830f6d7877c7d2e213b135f022fdf8e5822dba77a31c80a12244fa"
+      "size": 1579,
+      "sha256": "907cdd1890813fbb8bed87f2560e6ee78202b9cad98d4cf66bd34b3f5c5f3868"
     },
     {
       "path": "Surfboard/non_ip/stream_us.conf",
       "producer": "writer",
-      "size": 1828,
-      "sha256": "73365c550f3354f395d995089b3b5556c8ac72b5ddcd940790ba2a8fefdc4963"
+      "size": 1822,
+      "sha256": "8e4a71e35d19d76ea5279e48d2d89d8d7779ad96722680a3e1333859ef35d21d"
     },
     {
       "path": "Surfboard/non_ip/telegram.conf",
       "producer": "writer",
-      "size": 565,
-      "sha256": "217c712e95857ee7fbb72f44c670130353e2a8c5dab08dfdedfdce9b16efab82"
+      "size": 559,
+      "sha256": "086f64a522ce2face33ef64f1049c712809197f76a58ccd79a47e0ff131787a6"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -4694,13 +4694,13 @@
       "path": "deploy-check.txt",
       "producer": "writer",
       "size": 41,
-      "sha256": "d6ab4a2e28a4a7cc288cb6542683c962c5c213acbe0a94f3dbd01e0be3a52c59"
+      "sha256": "e1ffef26177f912184121168d1b2a46d3cd67696ab43672cde8df9045043499e"
     },
     {
       "path": "index.html",
       "producer": "writer",
-      "size": 130773,
-      "sha256": "6a00572b74d7d70d3d80e848181041c9a35ad8a7130d92cc74a21da661980ac2"
+      "size": 130689,
+      "sha256": "7dc1947da4eafe9f0fd591c84600264d6d217d701524003ea1a3125835cf14d6"
     },
     {
       "path": "sing-box/domainset/advertising.json",
@@ -5041,20 +5041,20 @@
     {
       "path": "sing-box/domainset/reject.json",
       "producer": "writer",
-      "size": 5195071,
-      "sha256": "b4fff2bd08615f858ab9e1a6ee27f2643c1c93ea4d215cd87716556b5b2e9b37"
+      "size": 5195551,
+      "sha256": "91485179a049bb1f460681945b7fcb4ae45959757e26bc4693791292c5db055d"
     },
     {
       "path": "sing-box/domainset/reject_extra.json",
       "producer": "writer",
-      "size": 3033296,
-      "sha256": "4a39b37716bcf65f332b09d127a704ee9e6d3e865ec6858f7a7d402102224374"
+      "size": 3033754,
+      "sha256": "453c0eb6adba24329517c58b57f910182c13ecb7145cefe00ead8b83738fd47d"
     },
     {
       "path": "sing-box/domainset/reject_phishing.json",
       "producer": "writer",
-      "size": 4667950,
-      "sha256": "9297cfb720db013ffa0f12a0436e5a27e1abe776cb3c560db564fed1f4636324"
+      "size": 4671316,
+      "sha256": "e8c1b3fc1d5f589b0d12b4fa10005edfda405e11f465609fe681853aba394190"
     },
     {
       "path": "sing-box/domainset/speedtest.json",

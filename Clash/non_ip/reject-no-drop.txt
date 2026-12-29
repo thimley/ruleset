@@ -1,15 +1,15 @@
 #########################################
 # Sukka's Ruleset - Reject No Drop
-# Last Updated: 2026-10-12T19:17:20.648Z
+# Last Updated: 2026-12-29T14:15:10.937Z
 # Size: 45
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # This file This file contains rules for domain should be used with REJECT-NO-DROP policy.
 #
-# $content-hash-v1$:gAwrjM3yUtl1cOEYXmJxPPQ653hJj02w8fH5t9OZoZw$
+# $content-hash-v1$:ZBBHCX9q7HyFRvLo06rZM8cFwA4gBD0bYadtbLEIEdQ$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN-SUFFIX,bvmlt.top

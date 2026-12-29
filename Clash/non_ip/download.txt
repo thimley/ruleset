@@ -1,15 +1,15 @@
 #########################################
 # Sukka's Ruleset - Large Files Hosting IPs
-# Last Updated: 2026-10-12T19:17:20.642Z
+# Last Updated: 2026-12-29T14:15:10.922Z
 # Size: 10
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # This file contains ruleset for software updating & large file hosting.
 #
-# $content-hash-v1$:eIJkTWOZoLfJ80GwnzYwru0mXYHZKST4A5Npq1wOVOE$
+# $content-hash-v1$:pxuT7bxLZpJuqJm7saqLyHsqjJ2sZac8YFT7sRT3s9M$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN-WILDCARD,download*.mediafire.com

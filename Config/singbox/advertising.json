@@ -290,7 +290,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-advertising",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/advertising.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/advertising.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -298,7 +298,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-reject",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/reject.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/reject.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -306,7 +306,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-reject",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/reject.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/reject.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -314,7 +314,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-reject_extra",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/reject_extra.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/reject_extra.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -322,7 +322,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-reject_phishing",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/reject_phishing.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/reject_phishing.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -330,7 +330,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-reject-drop",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/reject-drop.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/reject-drop.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -338,7 +338,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-reject-no-drop",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/reject-no-drop.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/reject-no-drop.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -346,7 +346,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-reject-url-regex",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/reject-url-regex.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/reject-url-regex.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -354,7 +354,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-lan",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/lan.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/lan.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -362,7 +362,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-private",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/private.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/private.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -370,7 +370,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-direct",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/direct.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/direct.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -378,7 +378,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-anthropic",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/anthropic.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/anthropic.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -386,7 +386,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-openai",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/openai.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/openai.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -394,7 +394,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-gemini",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/gemini.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/gemini.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -402,7 +402,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-copilot",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/copilot.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/copilot.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -410,7 +410,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-xai",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/xai.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/xai.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -418,7 +418,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-perplexity",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/perplexity.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/perplexity.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -426,7 +426,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-apple-intelligence",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/apple-intelligence.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/apple-intelligence.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -434,7 +434,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-apple_intelligence",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/apple_intelligence.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/apple_intelligence.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -442,7 +442,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-cursor",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/cursor.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/cursor.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -450,7 +450,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-openrouter",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/openrouter.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/openrouter.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -458,7 +458,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-twitter",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/twitter.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/twitter.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -466,7 +466,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-meta",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/meta.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/meta.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -474,7 +474,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-ai-other",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/ai-other.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/ai-other.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -482,7 +482,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-ai",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/ai.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/ai.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -490,7 +490,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-telegram",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/telegram.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/telegram.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -498,7 +498,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-telegram",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/telegram.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/telegram.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -506,7 +506,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-discord",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/discord.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/discord.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -514,7 +514,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-whatsapp",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/whatsapp.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/whatsapp.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -522,7 +522,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-instagram",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/instagram.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/instagram.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -530,7 +530,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-facebook",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/facebook.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/facebook.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -538,7 +538,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-reddit",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/reddit.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/reddit.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -546,7 +546,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-youtube",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/youtube.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/youtube.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -554,7 +554,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-netflix",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/netflix.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/netflix.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -562,7 +562,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-disney",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/disney.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/disney.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -570,7 +570,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-hbo",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/hbo.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/hbo.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -578,7 +578,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-primevideo",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/primevideo.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/primevideo.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -586,7 +586,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-twitch",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/twitch.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/twitch.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -594,7 +594,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-tiktok",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/tiktok.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/tiktok.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -602,7 +602,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-spotify",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/spotify.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/spotify.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -610,7 +610,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-bilibili-intl",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/bilibili-intl.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/bilibili-intl.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -618,7 +618,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-bilibili",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/bilibili.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/bilibili.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -626,7 +626,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-apple-cn",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/apple-cn.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/apple-cn.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -634,7 +634,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-apple_cn",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/apple_cn.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/apple_cn.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -642,7 +642,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-icloud",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/icloud.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/icloud.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -650,7 +650,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-apple-music",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/apple-music.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/apple-music.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -658,7 +658,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-apple-tv",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/apple-tv.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/apple-tv.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -666,7 +666,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-google-fcm",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/google-fcm.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/google-fcm.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -674,7 +674,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-onedrive",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/onedrive.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/onedrive.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -682,7 +682,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-microsoft_cdn",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/microsoft_cdn.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/microsoft_cdn.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -690,7 +690,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-npm",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/npm.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/npm.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -698,7 +698,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-python",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/python.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/python.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -706,7 +706,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-docker",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/docker.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/docker.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -714,7 +714,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-github",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/github.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/github.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -722,7 +722,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-gitlab",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/gitlab.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/gitlab.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -730,7 +730,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-jetbrains",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/jetbrains.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/jetbrains.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -738,7 +738,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-developer",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/developer.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/developer.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -746,7 +746,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-game-download",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/game-download.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/game-download.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -754,7 +754,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-game-downloads",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/game-downloads.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/game-downloads.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -762,7 +762,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-steam-cn",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/steam-cn.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/steam-cn.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -770,7 +770,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-steam",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/steam.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/steam.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -778,7 +778,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-epic-games",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/epic-games.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/epic-games.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -786,7 +786,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-playstation",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/playstation.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/playstation.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -794,7 +794,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-xbox",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/xbox.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/xbox.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -802,7 +802,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-nintendo",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/nintendo.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/nintendo.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -810,7 +810,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-stream",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/stream.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -818,7 +818,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-stream_us",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_us.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/stream_us.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -826,7 +826,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-stream_eu",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_eu.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/stream_eu.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -834,7 +834,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-stream_hk",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_hk.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/stream_hk.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -842,7 +842,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-stream_tw",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_tw.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/stream_tw.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -850,7 +850,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-stream_jp",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_jp.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/stream_jp.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -858,7 +858,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-stream_kr",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_kr.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/stream_kr.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -866,7 +866,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-downloads",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/downloads.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/downloads.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -874,7 +874,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-apple",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/apple.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/apple.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -882,7 +882,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-google",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/google.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/google.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -890,7 +890,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-microsoft",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/microsoft.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/microsoft.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -898,7 +898,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-microsoft",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/microsoft.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/microsoft.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -906,7 +906,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-aws",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/aws.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/aws.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -914,7 +914,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-digitalocean",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/digitalocean.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/digitalocean.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -922,7 +922,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-cloudflare",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/cloudflare.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/cloudflare.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -930,7 +930,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-games",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/games.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/games.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -938,7 +938,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-download",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/download.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/download.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -946,7 +946,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-download",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/download.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/download.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -954,7 +954,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-cdn",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/cdn.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/cdn.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -962,7 +962,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-cdn",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/cdn.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/cdn.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -970,7 +970,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-speedtest",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/speedtest.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/speedtest.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -978,7 +978,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-cloudmounter",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/cloudmounter.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/cloudmounter.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -986,7 +986,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-china",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/china.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/china.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -994,7 +994,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-china",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/china.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/china.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1002,7 +1002,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-cdn-cn",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/cdn-cn.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/cdn-cn.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1010,7 +1010,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-domestic",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/domestic.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/domestic.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1018,7 +1018,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-domestic_cdn",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/domestic_cdn.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/domestic_cdn.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1026,7 +1026,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-neteasemusic",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/neteasemusic.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/neteasemusic.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1034,7 +1034,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-sogouinput",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/sogouinput.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/sogouinput.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1042,7 +1042,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-apple_cdn",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/apple_cdn.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/apple_cdn.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1050,7 +1050,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-apple_services",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/apple_services.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/apple_services.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1058,7 +1058,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-icloud_private_relay",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/icloud_private_relay.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/icloud_private_relay.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1066,7 +1066,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-cdn-global",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/cdn-global.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/cdn-global.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1074,7 +1074,7 @@
         "type": "remote",
         "tag": "rulemesh-domainset-global",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/global.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/global.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1082,7 +1082,7 @@
         "type": "remote",
         "tag": "rulemesh-non_ip-global",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/global.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/global.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1090,7 +1090,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-reject",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/reject.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/reject.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1098,7 +1098,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-lan",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/lan.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/lan.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1106,7 +1106,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-private-resolve",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/private.resolve.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/private.resolve.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1114,7 +1114,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-openai-api-no-resolve",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/openai-api.no-resolve.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/openai-api.no-resolve.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1122,7 +1122,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-openai-no-resolve",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/openai.no-resolve.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/openai.no-resolve.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1130,7 +1130,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-ai",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/ai.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/ai.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1138,7 +1138,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-telegram-no-resolve",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/telegram.no-resolve.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/telegram.no-resolve.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1146,7 +1146,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-stream",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/stream.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1154,7 +1154,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-stream_us",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_us.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/stream_us.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1162,7 +1162,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-stream_eu",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_eu.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/stream_eu.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1170,7 +1170,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-stream_hk",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_hk.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/stream_hk.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1178,7 +1178,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-stream_tw",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_tw.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/stream_tw.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1186,7 +1186,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-stream_jp",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_jp.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/stream_jp.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1194,7 +1194,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-stream_kr",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_kr.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/stream_kr.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1202,7 +1202,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-download",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/download.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/download.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1210,7 +1210,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-cdn",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/cdn.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/cdn.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1218,7 +1218,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-china",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/china.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/china.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1226,7 +1226,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-domestic",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/domestic.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/domestic.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1234,7 +1234,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-neteasemusic",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/neteasemusic.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/neteasemusic.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1242,7 +1242,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-apple_services",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/apple_services.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/apple_services.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1250,7 +1250,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-telegram_asn",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/telegram_asn.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/telegram_asn.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1258,7 +1258,7 @@
         "type": "remote",
         "tag": "rulemesh-ip-teleproto",
         "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/teleproto.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/teleproto.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       }

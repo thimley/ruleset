@@ -1,15 +1,15 @@
 #########################################
 # Sukka's Ruleset - Apple Domains
-# Last Updated: 2026-10-12T19:17:20.634Z
+# Last Updated: 2026-12-29T14:15:10.916Z
 # Size: 26
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # This file contains domains of Apple, Inc.
 #
-# $content-hash-v1$:aabCPWhiNA6fSJ2g4fRqtboPnOIJyWTmS-OUvmJAbE0$
+# $content-hash-v1$:0u98SnqR0X8JSmipMQobNaibXjVx8twlVe5MsJMkk-g$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN-SUFFIX,me.com

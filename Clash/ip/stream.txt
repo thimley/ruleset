@@ -1,10 +1,10 @@
 #########################################
 # Sukka's Ruleset - Stream Services IPs: All
-# Last Updated: 2026-10-12T19:17:20.208Z
+# Last Updated: 2026-12-29T14:15:10.365Z
 # Size: 20
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # - 4gtv
@@ -68,7 +68,7 @@
 # - YouTube
 # - YouTube Music
 #
-# $content-hash-v1$:KBZBOF2tRm9K5aTcJ5isc3-SnWhlwRpjD_g4xkCS_f0$
+# $content-hash-v1$:35Fbk5AsifzSa0kgVG-TI07PNKeCke0e90Li64wxY4M$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 IP-CIDR,23.246.18.0/23,no-resolve

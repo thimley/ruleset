@@ -1,16 +1,16 @@
 #########################################
 # RuleMesh Ruleset - global
-# Last Updated: 2026-10-12T19:17:20.542Z
+# Last Updated: 2026-12-29T14:15:10.804Z
 # Size: 1265
 # License: AGPL 3.0
-# Homepage: https://codingmesh.github.io/ruleset/
-# GitHub: https://github.com/codingmesh/rulemesh
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
 # Derived from SukkaLab/ruleset.skk.moe@fb2480119a3dd21e5f95f7eabf1ff98988e32289:List/non_ip/global.conf.
-# Exact provenance and transformation: https://github.com/codingmesh/rulemesh/blob/main/sources/maintained.json
+# Exact provenance and transformation: https://github.com/thimley/rulemesh/blob/main/sources/maintained.json
 #
-# $content-hash-v1$:CdCMspoD55mqMYbZ36FV3nNV1W4jxxgpsFvR7VKcWvE$
+# $content-hash-v1$:L1DzhZN2ImGrr5SuHyMRNLUjWbbLNvpz0rZKd64n_TA$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.ac
