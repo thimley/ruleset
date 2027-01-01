@@ -1,16 +1,16 @@
 #########################################
 # RuleMesh Ruleset - steam
-# Last Updated: 2026-12-29T14:15:10.869Z
-# Size: 60
+# Last Updated: 2027-01-01T07:41:59.283Z
+# Size: 61
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
-# Synced from MetaCubeX/meta-rules-dat@83c8208bdfae92b1caaa29745f51f233b6f1847e.
+# Synced from MetaCubeX/meta-rules-dat@f7d4039bdf0e2f62242dbf6822330e3c05f77df5.
 # Provenance and license details: https://github.com/thimley/rulemesh/blob/main/THIRD_PARTY_NOTICES.md
 #
-# $content-hash-v1$:6bHFgXgp49HCq6aHbqQeSNDf-Lvn4ubCQtK3_zc7sgA$
+# $content-hash-v1$:E54ET44ffBY02ExTRRshbqpDZd62nLg-X4zY0dB39b8$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.s.team
@@ -23,6 +23,7 @@ ruleset.marker.rulemesh.invalid
 +.dota2.wmsj.cn
 +.steam-api.com
 +.steamdeck.com
++.steamos.cloud
 +.wmsjsteam.com
 lv.queniujq.cn
 +.steam-chat.com

@@ -3,6 +3,26 @@ proxies:
     type: http
     server: replace.invalid
     port: 1
+dns:
+  enable: true
+  nameserver: &a1
+    - system
+  nameserver-policy:
+    rule-set:rulemesh-non_ip-lan,rulemesh-domainset-private,rulemesh-non_ip-direct,rulemesh-domainset-anthropic,rulemesh-non_ip-anthropic,rulemesh-domainset-openai,rulemesh-non_ip-openai,rulemesh-domainset-gemini,rulemesh-domainset-copilot,rulemesh-non_ip-copilot,rulemesh-domainset-xai,rulemesh-domainset-perplexity,rulemesh-domainset-apple-intelligence,rulemesh-non_ip-apple_intelligence,rulemesh-domainset-cursor,rulemesh-domainset-openrouter,rulemesh-domainset-twitter,rulemesh-domainset-meta,rulemesh-domainset-ai-other,rulemesh-non_ip-ai,rulemesh-domainset-telegram,rulemesh-non_ip-telegram,rulemesh-domainset-discord,rulemesh-domainset-whatsapp,rulemesh-domainset-instagram,rulemesh-domainset-facebook,rulemesh-domainset-reddit,rulemesh-domainset-youtube,rulemesh-domainset-netflix,rulemesh-non_ip-netflix,rulemesh-domainset-disney,rulemesh-domainset-hbo,rulemesh-domainset-primevideo,rulemesh-domainset-twitch,rulemesh-domainset-tiktok,rulemesh-domainset-spotify,rulemesh-domainset-bilibili-intl: *a1
+    rule-set:rulemesh-domainset-bilibili,rulemesh-domainset-apple-cn,rulemesh-non_ip-apple_cn: system
+    rule-set:rulemesh-domainset-icloud,rulemesh-domainset-apple-music,rulemesh-domainset-apple-tv,rulemesh-domainset-google-fcm,rulemesh-domainset-onedrive,rulemesh-non_ip-microsoft_cdn,rulemesh-domainset-npm,rulemesh-domainset-python,rulemesh-domainset-docker,rulemesh-domainset-github,rulemesh-non_ip-github,rulemesh-domainset-gitlab,rulemesh-domainset-jetbrains,rulemesh-domainset-developer,rulemesh-non_ip-developer,rulemesh-domainset-game-download,rulemesh-domainset-game-downloads: *a1
+    rule-set:rulemesh-domainset-steam-cn: system
+    rule-set:rulemesh-domainset-steam,rulemesh-domainset-epic-games,rulemesh-domainset-playstation,rulemesh-domainset-xbox,rulemesh-domainset-nintendo,rulemesh-non_ip-stream,rulemesh-non_ip-stream_us,rulemesh-non_ip-stream_eu,rulemesh-non_ip-stream_hk,rulemesh-non_ip-stream_tw,rulemesh-non_ip-stream_jp,rulemesh-non_ip-stream_kr,rulemesh-domainset-downloads,rulemesh-domainset-apple,rulemesh-domainset-google,rulemesh-domainset-microsoft,rulemesh-non_ip-microsoft: *a1
+    rule-set:rulemesh-domainset-aws-cn: system
+    rule-set:rulemesh-domainset-aws,rulemesh-domainset-digitalocean: *a1
+    rule-set:rulemesh-domainset-cdn-cn: system
+    rule-set:rulemesh-domainset-cloudflare: *a1
+    rule-set:rulemesh-domainset-games-cn: system
+    rule-set:rulemesh-domainset-games,rulemesh-domainset-download,rulemesh-non_ip-download,rulemesh-domainset-cdn,rulemesh-non_ip-cdn,rulemesh-domainset-speedtest,rulemesh-non_ip-cloudmounter: *a1
+    rule-set:rulemesh-non_ip-neteasemusic,rulemesh-non_ip-sogouinput: system
+    rule-set:rulemesh-domainset-apple_cdn,rulemesh-non_ip-apple_services,rulemesh-domainset-icloud_private_relay,rulemesh-domainset-cdn-global,rulemesh-domainset-global-services,rulemesh-non_ip-global: *a1
+    rule-set:rulemesh-domainset-china-full,rulemesh-non_ip-china: system
+    rule-set:rulemesh-domainset-global-tld: *a1
 mode: rule
 proxy-groups:
   - name: RuleMesh-Nodes
@@ -214,12 +234,26 @@ rule-providers:
     url: https://thimley.github.io/ruleset/Clash/domainset/anthropic.txt
     path: ./rulemesh/rulemesh-domainset-anthropic.txt
     interval: 86400
+  rulemesh-non_ip-anthropic:
+    type: http
+    behavior: classical
+    format: text
+    url: https://thimley.github.io/ruleset/Clash/non_ip/anthropic.txt
+    path: ./rulemesh/rulemesh-non_ip-anthropic.txt
+    interval: 86400
   rulemesh-domainset-openai:
     type: http
     behavior: domain
     format: text
     url: https://thimley.github.io/ruleset/Clash/domainset/openai.txt
     path: ./rulemesh/rulemesh-domainset-openai.txt
+    interval: 86400
+  rulemesh-non_ip-openai:
+    type: http
+    behavior: classical
+    format: text
+    url: https://thimley.github.io/ruleset/Clash/non_ip/openai.txt
+    path: ./rulemesh/rulemesh-non_ip-openai.txt
     interval: 86400
   rulemesh-domainset-gemini:
     type: http
@@ -234,6 +268,13 @@ rule-providers:
     format: text
     url: https://thimley.github.io/ruleset/Clash/domainset/copilot.txt
     path: ./rulemesh/rulemesh-domainset-copilot.txt
+    interval: 86400
+  rulemesh-non_ip-copilot:
+    type: http
+    behavior: classical
+    format: text
+    url: https://thimley.github.io/ruleset/Clash/non_ip/copilot.txt
+    path: ./rulemesh/rulemesh-non_ip-copilot.txt
     interval: 86400
   rulemesh-domainset-xai:
     type: http
@@ -367,6 +408,13 @@ rule-providers:
     format: text
     url: https://thimley.github.io/ruleset/Clash/domainset/netflix.txt
     path: ./rulemesh/rulemesh-domainset-netflix.txt
+    interval: 86400
+  rulemesh-non_ip-netflix:
+    type: http
+    behavior: classical
+    format: text
+    url: https://thimley.github.io/ruleset/Clash/non_ip/netflix.txt
+    path: ./rulemesh/rulemesh-non_ip-netflix.txt
     interval: 86400
   rulemesh-domainset-disney:
     type: http
@@ -508,6 +556,13 @@ rule-providers:
     url: https://thimley.github.io/ruleset/Clash/domainset/github.txt
     path: ./rulemesh/rulemesh-domainset-github.txt
     interval: 86400
+  rulemesh-non_ip-github:
+    type: http
+    behavior: classical
+    format: text
+    url: https://thimley.github.io/ruleset/Clash/non_ip/github.txt
+    path: ./rulemesh/rulemesh-non_ip-github.txt
+    interval: 86400
   rulemesh-domainset-gitlab:
     type: http
     behavior: domain
@@ -528,6 +583,13 @@ rule-providers:
     format: text
     url: https://thimley.github.io/ruleset/Clash/domainset/developer.txt
     path: ./rulemesh/rulemesh-domainset-developer.txt
+    interval: 86400
+  rulemesh-non_ip-developer:
+    type: http
+    behavior: classical
+    format: text
+    url: https://thimley.github.io/ruleset/Clash/non_ip/developer.txt
+    path: ./rulemesh/rulemesh-non_ip-developer.txt
     interval: 86400
   rulemesh-domainset-game-download:
     type: http
@@ -669,6 +731,13 @@ rule-providers:
     url: https://thimley.github.io/ruleset/Clash/non_ip/microsoft.txt
     path: ./rulemesh/rulemesh-non_ip-microsoft.txt
     interval: 86400
+  rulemesh-domainset-aws-cn:
+    type: http
+    behavior: domain
+    format: text
+    url: https://thimley.github.io/ruleset/Clash/domainset/aws-cn.txt
+    path: ./rulemesh/rulemesh-domainset-aws-cn.txt
+    interval: 86400
   rulemesh-domainset-aws:
     type: http
     behavior: domain
@@ -683,12 +752,26 @@ rule-providers:
     url: https://thimley.github.io/ruleset/Clash/domainset/digitalocean.txt
     path: ./rulemesh/rulemesh-domainset-digitalocean.txt
     interval: 86400
+  rulemesh-domainset-cdn-cn:
+    type: http
+    behavior: domain
+    format: text
+    url: https://thimley.github.io/ruleset/Clash/domainset/cdn-cn.txt
+    path: ./rulemesh/rulemesh-domainset-cdn-cn.txt
+    interval: 86400
   rulemesh-domainset-cloudflare:
     type: http
     behavior: domain
     format: text
     url: https://thimley.github.io/ruleset/Clash/domainset/cloudflare.txt
     path: ./rulemesh/rulemesh-domainset-cloudflare.txt
+    interval: 86400
+  rulemesh-domainset-games-cn:
+    type: http
+    behavior: domain
+    format: text
+    url: https://thimley.github.io/ruleset/Clash/domainset/games-cn.txt
+    path: ./rulemesh/rulemesh-domainset-games-cn.txt
     interval: 86400
   rulemesh-domainset-games:
     type: http
@@ -739,41 +822,6 @@ rule-providers:
     url: https://thimley.github.io/ruleset/Clash/non_ip/cloudmounter.txt
     path: ./rulemesh/rulemesh-non_ip-cloudmounter.txt
     interval: 86400
-  rulemesh-domainset-china:
-    type: http
-    behavior: domain
-    format: text
-    url: https://thimley.github.io/ruleset/Clash/domainset/china.txt
-    path: ./rulemesh/rulemesh-domainset-china.txt
-    interval: 86400
-  rulemesh-non_ip-china:
-    type: http
-    behavior: classical
-    format: text
-    url: https://thimley.github.io/ruleset/Clash/non_ip/china.txt
-    path: ./rulemesh/rulemesh-non_ip-china.txt
-    interval: 86400
-  rulemesh-domainset-cdn-cn:
-    type: http
-    behavior: domain
-    format: text
-    url: https://thimley.github.io/ruleset/Clash/domainset/cdn-cn.txt
-    path: ./rulemesh/rulemesh-domainset-cdn-cn.txt
-    interval: 86400
-  rulemesh-non_ip-domestic:
-    type: http
-    behavior: classical
-    format: text
-    url: https://thimley.github.io/ruleset/Clash/non_ip/domestic.txt
-    path: ./rulemesh/rulemesh-non_ip-domestic.txt
-    interval: 86400
-  rulemesh-non_ip-domestic_cdn:
-    type: http
-    behavior: classical
-    format: text
-    url: https://thimley.github.io/ruleset/Clash/non_ip/domestic_cdn.txt
-    path: ./rulemesh/rulemesh-non_ip-domestic_cdn.txt
-    interval: 86400
   rulemesh-non_ip-neteasemusic:
     type: http
     behavior: classical
@@ -816,12 +864,12 @@ rule-providers:
     url: https://thimley.github.io/ruleset/Clash/domainset/cdn-global.txt
     path: ./rulemesh/rulemesh-domainset-cdn-global.txt
     interval: 86400
-  rulemesh-domainset-global:
+  rulemesh-domainset-global-services:
     type: http
     behavior: domain
     format: text
-    url: https://thimley.github.io/ruleset/Clash/domainset/global.txt
-    path: ./rulemesh/rulemesh-domainset-global.txt
+    url: https://thimley.github.io/ruleset/Clash/domainset/global-services.txt
+    path: ./rulemesh/rulemesh-domainset-global-services.txt
     interval: 86400
   rulemesh-non_ip-global:
     type: http
@@ -829,6 +877,27 @@ rule-providers:
     format: text
     url: https://thimley.github.io/ruleset/Clash/non_ip/global.txt
     path: ./rulemesh/rulemesh-non_ip-global.txt
+    interval: 86400
+  rulemesh-domainset-china-full:
+    type: http
+    behavior: domain
+    format: text
+    url: https://thimley.github.io/ruleset/Clash/domainset/china-full.txt
+    path: ./rulemesh/rulemesh-domainset-china-full.txt
+    interval: 86400
+  rulemesh-non_ip-china:
+    type: http
+    behavior: classical
+    format: text
+    url: https://thimley.github.io/ruleset/Clash/non_ip/china.txt
+    path: ./rulemesh/rulemesh-non_ip-china.txt
+    interval: 86400
+  rulemesh-domainset-global-tld:
+    type: http
+    behavior: domain
+    format: text
+    url: https://thimley.github.io/ruleset/Clash/domainset/global-tld.txt
+    path: ./rulemesh/rulemesh-domainset-global-tld.txt
     interval: 86400
   rulemesh-ip-lan:
     type: http
@@ -843,6 +912,13 @@ rule-providers:
     format: text
     url: https://thimley.github.io/ruleset/Clash/ip/private.resolve.txt
     path: ./rulemesh/rulemesh-ip-private-resolve.txt
+    interval: 86400
+  rulemesh-ip-anthropic-no-resolve:
+    type: http
+    behavior: classical
+    format: text
+    url: https://thimley.github.io/ruleset/Clash/ip/anthropic.no-resolve.txt
+    path: ./rulemesh/rulemesh-ip-anthropic-no-resolve.txt
     interval: 86400
   rulemesh-ip-openai-api-no-resolve:
     type: http
@@ -982,9 +1058,12 @@ rules:
   - RULE-SET,rulemesh-domainset-private,RuleMesh-private
   - RULE-SET,rulemesh-non_ip-direct,RuleMesh-direct
   - RULE-SET,rulemesh-domainset-anthropic,RuleMesh-anthropic
+  - RULE-SET,rulemesh-non_ip-anthropic,RuleMesh-anthropic
   - RULE-SET,rulemesh-domainset-openai,RuleMesh-openai
+  - RULE-SET,rulemesh-non_ip-openai,RuleMesh-openai
   - RULE-SET,rulemesh-domainset-gemini,RuleMesh-gemini
   - RULE-SET,rulemesh-domainset-copilot,RuleMesh-copilot
+  - RULE-SET,rulemesh-non_ip-copilot,RuleMesh-copilot
   - RULE-SET,rulemesh-domainset-xai,RuleMesh-grok
   - RULE-SET,rulemesh-domainset-perplexity,RuleMesh-perplexity
   - RULE-SET,rulemesh-domainset-apple-intelligence,RuleMesh-ai-other
@@ -1004,6 +1083,7 @@ rules:
   - RULE-SET,rulemesh-domainset-reddit,RuleMesh-social
   - RULE-SET,rulemesh-domainset-youtube,RuleMesh-youtube
   - RULE-SET,rulemesh-domainset-netflix,RuleMesh-netflix
+  - RULE-SET,rulemesh-non_ip-netflix,RuleMesh-netflix
   - RULE-SET,rulemesh-domainset-disney,RuleMesh-streaming
   - RULE-SET,rulemesh-domainset-hbo,RuleMesh-streaming
   - RULE-SET,rulemesh-domainset-primevideo,RuleMesh-streaming
@@ -1024,9 +1104,11 @@ rules:
   - RULE-SET,rulemesh-domainset-python,RuleMesh-developer
   - RULE-SET,rulemesh-domainset-docker,RuleMesh-developer
   - RULE-SET,rulemesh-domainset-github,RuleMesh-developer
+  - RULE-SET,rulemesh-non_ip-github,RuleMesh-developer
   - RULE-SET,rulemesh-domainset-gitlab,RuleMesh-developer
   - RULE-SET,rulemesh-domainset-jetbrains,RuleMesh-developer
   - RULE-SET,rulemesh-domainset-developer,RuleMesh-developer
+  - RULE-SET,rulemesh-non_ip-developer,RuleMesh-developer
   - RULE-SET,rulemesh-domainset-game-download,RuleMesh-downloads
   - RULE-SET,rulemesh-domainset-game-downloads,RuleMesh-downloads
   - RULE-SET,rulemesh-domainset-steam-cn,RuleMesh-china
@@ -1047,9 +1129,12 @@ rules:
   - RULE-SET,rulemesh-domainset-google,RuleMesh-google
   - RULE-SET,rulemesh-domainset-microsoft,RuleMesh-microsoft
   - RULE-SET,rulemesh-non_ip-microsoft,RuleMesh-microsoft
+  - RULE-SET,rulemesh-domainset-aws-cn,RuleMesh-china
   - RULE-SET,rulemesh-domainset-aws,RuleMesh-downloads
   - RULE-SET,rulemesh-domainset-digitalocean,RuleMesh-downloads
+  - RULE-SET,rulemesh-domainset-cdn-cn,RuleMesh-china
   - RULE-SET,rulemesh-domainset-cloudflare,RuleMesh-downloads
+  - RULE-SET,rulemesh-domainset-games-cn,RuleMesh-china
   - RULE-SET,rulemesh-domainset-games,RuleMesh-games
   - RULE-SET,rulemesh-domainset-download,RuleMesh-downloads
   - RULE-SET,rulemesh-non_ip-download,RuleMesh-downloads
@@ -1057,21 +1142,20 @@ rules:
   - RULE-SET,rulemesh-non_ip-cdn,RuleMesh-downloads
   - RULE-SET,rulemesh-domainset-speedtest,RuleMesh-downloads
   - RULE-SET,rulemesh-non_ip-cloudmounter,RuleMesh-downloads
-  - RULE-SET,rulemesh-domainset-china,RuleMesh-china
-  - RULE-SET,rulemesh-non_ip-china,RuleMesh-china
-  - RULE-SET,rulemesh-domainset-cdn-cn,RuleMesh-china
-  - RULE-SET,rulemesh-non_ip-domestic,RuleMesh-china
-  - RULE-SET,rulemesh-non_ip-domestic_cdn,RuleMesh-china
   - RULE-SET,rulemesh-non_ip-neteasemusic,RuleMesh-china
   - RULE-SET,rulemesh-non_ip-sogouinput,RuleMesh-china
   - RULE-SET,rulemesh-domainset-apple_cdn,RuleMesh-apple
   - RULE-SET,rulemesh-non_ip-apple_services,RuleMesh-apple
   - RULE-SET,rulemesh-domainset-icloud_private_relay,RuleMesh-apple
   - RULE-SET,rulemesh-domainset-cdn-global,RuleMesh-downloads
-  - RULE-SET,rulemesh-domainset-global,RuleMesh-fallback
+  - RULE-SET,rulemesh-domainset-global-services,RuleMesh-fallback
   - RULE-SET,rulemesh-non_ip-global,RuleMesh-fallback
+  - RULE-SET,rulemesh-domainset-china-full,RuleMesh-china
+  - RULE-SET,rulemesh-non_ip-china,RuleMesh-china
+  - RULE-SET,rulemesh-domainset-global-tld,RuleMesh-fallback
   - RULE-SET,rulemesh-ip-lan,RuleMesh-private
   - RULE-SET,rulemesh-ip-private-resolve,RuleMesh-private
+  - RULE-SET,rulemesh-ip-anthropic-no-resolve,RuleMesh-anthropic
   - RULE-SET,rulemesh-ip-openai-api-no-resolve,RuleMesh-openai
   - RULE-SET,rulemesh-ip-openai-no-resolve,RuleMesh-openai
   - RULE-SET,rulemesh-ip-ai,RuleMesh-ai-other

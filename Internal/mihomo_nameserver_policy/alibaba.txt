@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Local DNS Mapping for Mihomo NameServer Policy (ALIBABA)
-# Last Updated: 2026-12-29T14:15:11.621Z
-# Size: 86
+# Last Updated: 2027-01-01T07:42:00.096Z
+# Size: 85
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
@@ -11,7 +11,7 @@
 # is similar to the RULE-SET referenced by sukka_local_dns_mapping.sgmodule.
 # Do not use this file in your Rule section, all entries are included in non_ip/domestic.conf already.
 #
-# $content-hash-v1$:YmxdzlYi6g4jrXjO4XKU_-Z1B72joJhhDmJsI548Igc$
+# $content-hash-v1$:9D00zch3d6reqRyt363Qtt9on9SP8ySo8dLHhchmdL4$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN-SUFFIX,sm.cn
@@ -82,7 +82,6 @@ DOMAIN-SUFFIX,freshhema.com
 DOMAIN-SUFFIX,freshippo.com
 DOMAIN-SUFFIX,hellobike.com
 DOMAIN-SUFFIX,mxhichina.com
-DOMAIN-SUFFIX,npmmirror.com
 DOMAIN-SUFFIX,taobaocdn.com
 DOMAIN-SUFFIX,wandoujia.com
 DOMAIN-SUFFIX,alibabadns.com

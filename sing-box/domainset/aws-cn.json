@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": ["ruleset.marker.rulemesh.invalid"],
+      "domain_suffix": [
+        "ruleset.marker.rulemesh.invalid",
+        "a2z.org.cn",
+        "awsapps.cn",
+        "nwcddns.cn",
+        "route53.cn",
+        "amazonaws.cn",
+        "awsstatic.cn",
+        "nwcdcloud.cn",
+        "amzndns-cn.cn",
+        "aws-border.cn",
+        "cloudfront.cn",
+        "amzndns-cn.biz",
+        "amzndns-cn.com",
+        "amzndns-cn.net",
+        "awsapps.com.cn",
+        "nwcdinfosec.cn",
+        "amazonaws.com.cn",
+        "nwcdcloud.com.cn",
+        "sagemaker.com.cn",
+        "amazonworkdocs.cn",
+        "cloudfront-cn.net",
+        "cloudfront-test.cn",
+        "amazonwebservices.cn",
+        "amazonworkdocs.com.cn",
+        "asfiovnxocqpcry.com.cn",
+        "amazonwebservices.com.cn",
+        "aws-icp-domain-manager.cn"
+      ]
+    }
+  ]
+}

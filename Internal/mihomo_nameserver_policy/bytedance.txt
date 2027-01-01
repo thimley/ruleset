@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Local DNS Mapping for Mihomo NameServer Policy (BYTEDANCE)
-# Last Updated: 2026-12-29T14:15:11.623Z
-# Size: 70
+# Last Updated: 2027-01-01T07:42:00.098Z
+# Size: 71
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
@@ -11,12 +11,13 @@
 # is similar to the RULE-SET referenced by sukka_local_dns_mapping.sgmodule.
 # Do not use this file in your Rule section, all entries are included in non_ip/domestic.conf already.
 #
-# $content-hash-v1$:jnpOkf22BLeB1yYBmpA8evweVjZzqJdHaHZL2ZLt0ZM$
+# $content-hash-v1$:vTgSkblncT7fnb-AGKt4tLgLemw6nK3fh20kJBpk2e0$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN-SUFFIX,coze.cn
 DOMAIN-SUFFIX,okr.com
 DOMAIN-SUFFIX,zjurl.cn
+DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,baike.com
 DOMAIN-SUFFIX,bdurl.net
 DOMAIN-SUFFIX,feishu.cn

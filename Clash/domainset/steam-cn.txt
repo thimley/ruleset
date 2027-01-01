@@ -1,16 +1,16 @@
 #########################################
 # RuleMesh Ruleset - steam-cn
-# Last Updated: 2026-12-29T14:15:10.866Z
-# Size: 20
+# Last Updated: 2027-01-01T07:41:59.281Z
+# Size: 18
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
-# Synced from MetaCubeX/meta-rules-dat@83c8208bdfae92b1caaa29745f51f233b6f1847e.
+# Synced from MetaCubeX/meta-rules-dat@f7d4039bdf0e2f62242dbf6822330e3c05f77df5.
 # Provenance and license details: https://github.com/thimley/rulemesh/blob/main/THIRD_PARTY_NOTICES.md
 #
-# $content-hash-v1$:veRAWe28iarSDvibBAkqUf4kYAgzvJacItW1t5eEDOQ$
+# $content-hash-v1$:0ZYgFQ0PZzbVy27SmD0yHmxYZs6RJIYABhU-5NZMhvI$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.csgo.com.cn
@@ -20,11 +20,9 @@ ruleset.marker.rulemesh.invalid
 +.wmsjsteam.com
 lv.queniujq.cn
 +.steamchina.com
-+.steamserver.net
 +.st.dl.eccdnx.com
 +.dl.steam.clngaa.com
 +.st.dl.bscstorage.net
-+.steamusercontent.com
 xz.pphimalayanrt.com
 +.st.dl.pinyuncloud.com
 +.gstore.val.manlaxy.com

@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": ["ruleset.marker.rulemesh.invalid"],
+      "domain_suffix": ["ruleset.marker.rulemesh.invalid"],
+      "domain_regex": [
+        "^apiproxy-device-prod-nlb-.*\\.amazonaws\\.com$",
+        "^.*\\.apiproxy-device-prod-nlb-.*\\.amazonaws\\.com$",
+        "^apiproxy-website-nlb-prod-.*\\.amazonaws\\.com$",
+        "^.*\\.apiproxy-website-nlb-prod-.*\\.amazonaws\\.com$",
+        "^dualstack\\.apiproxy-.*\\.amazonaws\\.com$",
+        "^.*\\.dualstack\\.apiproxy-.*\\.amazonaws\\.com$",
+        "^dualstack\\.ichnaea-web-.*\\.amazonaws\\.com$",
+        "^.*\\.dualstack\\.ichnaea-web-.*\\.amazonaws\\.com$"
+      ]
+    }
+  ]
+}

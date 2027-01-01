@@ -4,9 +4,204 @@
       {
         "type": "local",
         "tag": "local"
+      },
+      {
+        "type": "local",
+        "tag": "RuleMesh-Local"
       }
     ],
-    "final": "local"
+    "final": "local",
+    "rules": [
+      {
+        "rule_set": [
+          "rulemesh-non_ip-lan",
+          "rulemesh-domainset-private",
+          "rulemesh-non_ip-direct",
+          "rulemesh-domainset-anthropic",
+          "rulemesh-non_ip-anthropic",
+          "rulemesh-domainset-openai",
+          "rulemesh-non_ip-openai",
+          "rulemesh-domainset-gemini",
+          "rulemesh-domainset-copilot",
+          "rulemesh-non_ip-copilot",
+          "rulemesh-domainset-xai",
+          "rulemesh-domainset-perplexity",
+          "rulemesh-domainset-apple-intelligence",
+          "rulemesh-non_ip-apple_intelligence",
+          "rulemesh-domainset-cursor",
+          "rulemesh-domainset-openrouter",
+          "rulemesh-domainset-twitter",
+          "rulemesh-domainset-meta",
+          "rulemesh-domainset-ai-other",
+          "rulemesh-non_ip-ai",
+          "rulemesh-domainset-telegram",
+          "rulemesh-non_ip-telegram",
+          "rulemesh-domainset-discord",
+          "rulemesh-domainset-whatsapp",
+          "rulemesh-domainset-instagram",
+          "rulemesh-domainset-facebook",
+          "rulemesh-domainset-reddit",
+          "rulemesh-domainset-youtube",
+          "rulemesh-domainset-netflix",
+          "rulemesh-non_ip-netflix",
+          "rulemesh-domainset-disney",
+          "rulemesh-domainset-hbo",
+          "rulemesh-domainset-primevideo",
+          "rulemesh-domainset-twitch",
+          "rulemesh-domainset-tiktok",
+          "rulemesh-domainset-spotify",
+          "rulemesh-domainset-bilibili-intl"
+        ],
+        "action": "route",
+        "server": "local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-bilibili",
+          "rulemesh-domainset-apple-cn",
+          "rulemesh-non_ip-apple_cn"
+        ],
+        "action": "route",
+        "server": "RuleMesh-Local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-icloud",
+          "rulemesh-domainset-apple-music",
+          "rulemesh-domainset-apple-tv",
+          "rulemesh-domainset-google-fcm",
+          "rulemesh-domainset-onedrive",
+          "rulemesh-non_ip-microsoft_cdn",
+          "rulemesh-domainset-npm",
+          "rulemesh-domainset-python",
+          "rulemesh-domainset-docker",
+          "rulemesh-domainset-github",
+          "rulemesh-non_ip-github",
+          "rulemesh-domainset-gitlab",
+          "rulemesh-domainset-jetbrains",
+          "rulemesh-domainset-developer",
+          "rulemesh-non_ip-developer",
+          "rulemesh-domainset-game-download",
+          "rulemesh-domainset-game-downloads"
+        ],
+        "action": "route",
+        "server": "local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-steam-cn"
+        ],
+        "action": "route",
+        "server": "RuleMesh-Local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-steam",
+          "rulemesh-domainset-epic-games",
+          "rulemesh-domainset-playstation",
+          "rulemesh-domainset-xbox",
+          "rulemesh-domainset-nintendo",
+          "rulemesh-non_ip-stream",
+          "rulemesh-non_ip-stream_us",
+          "rulemesh-non_ip-stream_eu",
+          "rulemesh-non_ip-stream_hk",
+          "rulemesh-non_ip-stream_tw",
+          "rulemesh-non_ip-stream_jp",
+          "rulemesh-non_ip-stream_kr",
+          "rulemesh-domainset-downloads",
+          "rulemesh-domainset-apple",
+          "rulemesh-domainset-google",
+          "rulemesh-domainset-microsoft",
+          "rulemesh-non_ip-microsoft"
+        ],
+        "action": "route",
+        "server": "local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-aws-cn"
+        ],
+        "action": "route",
+        "server": "RuleMesh-Local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-aws",
+          "rulemesh-domainset-digitalocean"
+        ],
+        "action": "route",
+        "server": "local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-cdn-cn"
+        ],
+        "action": "route",
+        "server": "RuleMesh-Local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-cloudflare"
+        ],
+        "action": "route",
+        "server": "local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-games-cn"
+        ],
+        "action": "route",
+        "server": "RuleMesh-Local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-games",
+          "rulemesh-domainset-download",
+          "rulemesh-non_ip-download",
+          "rulemesh-domainset-cdn",
+          "rulemesh-non_ip-cdn",
+          "rulemesh-domainset-speedtest",
+          "rulemesh-non_ip-cloudmounter"
+        ],
+        "action": "route",
+        "server": "local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-non_ip-neteasemusic",
+          "rulemesh-non_ip-sogouinput"
+        ],
+        "action": "route",
+        "server": "RuleMesh-Local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-apple_cdn",
+          "rulemesh-non_ip-apple_services",
+          "rulemesh-domainset-icloud_private_relay",
+          "rulemesh-domainset-cdn-global",
+          "rulemesh-domainset-global-services",
+          "rulemesh-non_ip-global"
+        ],
+        "action": "route",
+        "server": "local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-china-full",
+          "rulemesh-non_ip-china"
+        ],
+        "action": "route",
+        "server": "RuleMesh-Local"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-global-tld"
+        ],
+        "action": "route",
+        "server": "local"
+      }
+    ]
   },
   "outbounds": [
     {
@@ -18,6 +213,11 @@
     {
       "type": "direct",
       "tag": "RuleMesh-Direct"
+    },
+    {
+      "type": "direct",
+      "tag": "RuleMesh-ChinaDirect",
+      "domain_resolver": "RuleMesh-Local"
     },
     {
       "type": "selector",
@@ -260,7 +460,7 @@
       "type": "selector",
       "tag": "RuleMesh-china",
       "outbounds": [
-        "RuleMesh-Direct",
+        "RuleMesh-ChinaDirect",
         "RuleMesh-Nodes",
         "REPLACE-ME"
       ]
@@ -285,6 +485,7 @@
     }
   ],
   "route": {
+    "default_domain_resolver": "local",
     "rule_set": [
       {
         "type": "remote",
@@ -320,9 +521,25 @@
       },
       {
         "type": "remote",
+        "tag": "rulemesh-non_ip-anthropic",
+        "format": "source",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/anthropic.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
         "tag": "rulemesh-domainset-openai",
         "format": "source",
         "url": "https://thimley.github.io/ruleset/sing-box/domainset/openai.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-non_ip-openai",
+        "format": "source",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/openai.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -339,6 +556,14 @@
         "tag": "rulemesh-domainset-copilot",
         "format": "source",
         "url": "https://thimley.github.io/ruleset/sing-box/domainset/copilot.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-non_ip-copilot",
+        "format": "source",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/copilot.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -491,6 +716,14 @@
         "tag": "rulemesh-domainset-netflix",
         "format": "source",
         "url": "https://thimley.github.io/ruleset/sing-box/domainset/netflix.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-non_ip-netflix",
+        "format": "source",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/netflix.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -656,6 +889,14 @@
       },
       {
         "type": "remote",
+        "tag": "rulemesh-non_ip-github",
+        "format": "source",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/github.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
         "tag": "rulemesh-domainset-gitlab",
         "format": "source",
         "url": "https://thimley.github.io/ruleset/sing-box/domainset/gitlab.json",
@@ -675,6 +916,14 @@
         "tag": "rulemesh-domainset-developer",
         "format": "source",
         "url": "https://thimley.github.io/ruleset/sing-box/domainset/developer.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-non_ip-developer",
+        "format": "source",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/developer.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -840,6 +1089,14 @@
       },
       {
         "type": "remote",
+        "tag": "rulemesh-domainset-aws-cn",
+        "format": "source",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/aws-cn.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
         "tag": "rulemesh-domainset-aws",
         "format": "source",
         "url": "https://thimley.github.io/ruleset/sing-box/domainset/aws.json",
@@ -856,9 +1113,25 @@
       },
       {
         "type": "remote",
+        "tag": "rulemesh-domainset-cdn-cn",
+        "format": "source",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/cdn-cn.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
         "tag": "rulemesh-domainset-cloudflare",
         "format": "source",
         "url": "https://thimley.github.io/ruleset/sing-box/domainset/cloudflare.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-domainset-games-cn",
+        "format": "source",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/games-cn.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -920,46 +1193,6 @@
       },
       {
         "type": "remote",
-        "tag": "rulemesh-domainset-china",
-        "format": "source",
-        "url": "https://thimley.github.io/ruleset/sing-box/domainset/china.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-non_ip-china",
-        "format": "source",
-        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/china.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-domainset-cdn-cn",
-        "format": "source",
-        "url": "https://thimley.github.io/ruleset/sing-box/domainset/cdn-cn.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-non_ip-domestic",
-        "format": "source",
-        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/domestic.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-non_ip-domestic_cdn",
-        "format": "source",
-        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/domestic_cdn.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
         "tag": "rulemesh-non_ip-neteasemusic",
         "format": "source",
         "url": "https://thimley.github.io/ruleset/sing-box/non_ip/neteasemusic.json",
@@ -1008,9 +1241,9 @@
       },
       {
         "type": "remote",
-        "tag": "rulemesh-domainset-global",
+        "tag": "rulemesh-domainset-global-services",
         "format": "source",
-        "url": "https://thimley.github.io/ruleset/sing-box/domainset/global.json",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/global-services.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1019,6 +1252,30 @@
         "tag": "rulemesh-non_ip-global",
         "format": "source",
         "url": "https://thimley.github.io/ruleset/sing-box/non_ip/global.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-domainset-china-full",
+        "format": "source",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/china-full.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-non_ip-china",
+        "format": "source",
+        "url": "https://thimley.github.io/ruleset/sing-box/non_ip/china.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-domainset-global-tld",
+        "format": "source",
+        "url": "https://thimley.github.io/ruleset/sing-box/domainset/global-tld.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1035,6 +1292,14 @@
         "tag": "rulemesh-ip-private-resolve",
         "format": "source",
         "url": "https://thimley.github.io/ruleset/sing-box/ip/private.resolve.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-ip-anthropic-no-resolve",
+        "format": "source",
+        "url": "https://thimley.github.io/ruleset/sing-box/ip/anthropic.no-resolve.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1222,7 +1487,21 @@
       },
       {
         "rule_set": [
+          "rulemesh-non_ip-anthropic"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-anthropic"
+      },
+      {
+        "rule_set": [
           "rulemesh-domainset-openai"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-openai"
+      },
+      {
+        "rule_set": [
+          "rulemesh-non_ip-openai"
         ],
         "action": "route",
         "outbound": "RuleMesh-openai"
@@ -1237,6 +1516,13 @@
       {
         "rule_set": [
           "rulemesh-domainset-copilot"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-copilot"
+      },
+      {
+        "rule_set": [
+          "rulemesh-non_ip-copilot"
         ],
         "action": "route",
         "outbound": "RuleMesh-copilot"
@@ -1370,6 +1656,13 @@
       {
         "rule_set": [
           "rulemesh-domainset-netflix"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-netflix"
+      },
+      {
+        "rule_set": [
+          "rulemesh-non_ip-netflix"
         ],
         "action": "route",
         "outbound": "RuleMesh-netflix"
@@ -1516,6 +1809,13 @@
       },
       {
         "rule_set": [
+          "rulemesh-non_ip-github"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-developer"
+      },
+      {
+        "rule_set": [
           "rulemesh-domainset-gitlab"
         ],
         "action": "route",
@@ -1531,6 +1831,13 @@
       {
         "rule_set": [
           "rulemesh-domainset-developer"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-developer"
+      },
+      {
+        "rule_set": [
+          "rulemesh-non_ip-developer"
         ],
         "action": "route",
         "outbound": "RuleMesh-developer"
@@ -1677,6 +1984,13 @@
       },
       {
         "rule_set": [
+          "rulemesh-domainset-aws-cn"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-china"
+      },
+      {
+        "rule_set": [
           "rulemesh-domainset-aws"
         ],
         "action": "route",
@@ -1691,10 +2005,24 @@
       },
       {
         "rule_set": [
+          "rulemesh-domainset-cdn-cn"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-china"
+      },
+      {
+        "rule_set": [
           "rulemesh-domainset-cloudflare"
         ],
         "action": "route",
         "outbound": "RuleMesh-downloads"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-games-cn"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-china"
       },
       {
         "rule_set": [
@@ -1747,41 +2075,6 @@
       },
       {
         "rule_set": [
-          "rulemesh-domainset-china"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-china"
-      },
-      {
-        "rule_set": [
-          "rulemesh-non_ip-china"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-china"
-      },
-      {
-        "rule_set": [
-          "rulemesh-domainset-cdn-cn"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-china"
-      },
-      {
-        "rule_set": [
-          "rulemesh-non_ip-domestic"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-china"
-      },
-      {
-        "rule_set": [
-          "rulemesh-non_ip-domestic_cdn"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-china"
-      },
-      {
-        "rule_set": [
           "rulemesh-non_ip-neteasemusic"
         ],
         "action": "route",
@@ -1824,7 +2117,7 @@
       },
       {
         "rule_set": [
-          "rulemesh-domainset-global"
+          "rulemesh-domainset-global-services"
         ],
         "action": "route",
         "outbound": "RuleMesh-fallback"
@@ -1835,6 +2128,34 @@
         ],
         "action": "route",
         "outbound": "RuleMesh-fallback"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-china-full"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-china"
+      },
+      {
+        "rule_set": [
+          "rulemesh-non_ip-china"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-china"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-global-tld"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-fallback"
+      },
+      {
+        "rule_set": [
+          "rulemesh-ip-anthropic-no-resolve"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-anthropic"
       },
       {
         "rule_set": [

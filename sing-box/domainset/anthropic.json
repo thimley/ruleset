@@ -4,8 +4,11 @@
     {
       "domain": [
         "ruleset.marker.rulemesh.invalid",
+        "anthropic.auth0.com",
+        "claude.googleapis.com",
         "anthropic.statuspage.io",
         "o1158394.ingest.us.sentry.io",
+        "anthropic.com.cdn.cloudflare.net",
         "browser-intake-us5-datadoghq.com",
         "servd-anthropic-website.b-cdn.net",
         "http-intake.logs.us5.datadoghq.com"

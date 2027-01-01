@@ -4,6 +4,8 @@
     {
       "domain": [
         "ruleset.marker.rulemesh.invalid",
+        "api.segment.io",
+        "aepxlg.adobe.com",
         "data.bilibili.com",
         "stats.grafana.org",
         "stat.youpin.mi.com",
@@ -28,6 +30,7 @@
         "tracking.miui.com",
         "data.grammarly.com",
         "data.microsoft.com",
+        "gnar.grammarly.com",
         "telemetry.mozilla.org",
         "femetrics.grammarly.io",
         "tracking.intl.miui.com",

@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - CDN Domains
-# Last Updated: 2026-12-29T14:15:10.918Z
-# Size: 85
+# Last Updated: 2027-01-01T07:41:59.330Z
+# Size: 86
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
@@ -9,7 +9,7 @@
 #
 # This file contains object storage and static assets CDN domains.
 #
-# $content-hash-v1$:NAH9oPSjXzhIOYRUfSzvhZvqTs_3zeY4KWnLJZ74Utc$
+# $content-hash-v1$:UkdcN1A9sQVKtWCZXs1abjBgoajFBx4c1Tc5kLIfUgA$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN,cdn-msp.jmcomic.me
@@ -96,4 +96,5 @@ DOMAIN-WILDCARD,cdn*.porn87.com
 DOMAIN-WILDCARD,cdn*.pornhost.com
 DOMAIN-WILDCARD,cdn*.boysfood.com
 DOMAIN-WILDCARD,rum-ingest.*.signalfx.com
+DOMAIN-WILDCARD,cf-images.*.prod.boltdns.net
 ################## EOF ##################

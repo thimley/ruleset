@@ -6,7 +6,6 @@
         "ruleset.marker.rulemesh.invalid",
         "spotify.map.fastly.net",
         "spotify.map.fastlylb.net",
-        "spotify.com.edgesuite.net",
         "audio-ak-spotify-com.akamaized.net",
         "heads-ak-spotify-com.akamaized.net",
         "audio4-ak-spotify-com.akamaized.net",
@@ -31,7 +30,8 @@
         "spotifycharts.com",
         "spotifyforbrands.com",
         "spotifyforvendors.com",
-        "spotify-everywhere.com"
+        "spotify-everywhere.com",
+        "spotify.com.edgesuite.net"
       ]
     }
   ]

@@ -6,6 +6,7 @@
         "ruleset.marker.rulemesh.invalid",
         "mtalk.google.com",
         "mtalk4.google.com",
+        "fcm.googleapis.com",
         "mtalk-dev.google.com",
         "alt1-mtalk.google.com",
         "alt2-mtalk.google.com",
@@ -15,7 +16,8 @@
         "alt6-mtalk.google.com",
         "alt7-mtalk.google.com",
         "alt8-mtalk.google.com",
-        "mtalk-staging.google.com"
+        "mtalk-staging.google.com",
+        "firebaseinstallations.googleapis.com"
       ],
       "domain_suffix": ["ruleset.marker.rulemesh.invalid"]
     }

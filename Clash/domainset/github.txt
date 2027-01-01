@@ -1,16 +1,16 @@
 #########################################
 # RuleMesh Ruleset - github
-# Last Updated: 2026-12-29T14:15:10.801Z
-# Size: 60
+# Last Updated: 2027-01-01T07:41:59.234Z
+# Size: 41
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
-# Synced from MetaCubeX/meta-rules-dat@83c8208bdfae92b1caaa29745f51f233b6f1847e.
+# Synced from MetaCubeX/meta-rules-dat@f7d4039bdf0e2f62242dbf6822330e3c05f77df5.
 # Provenance and license details: https://github.com/thimley/rulemesh/blob/main/THIRD_PARTY_NOTICES.md
 #
-# $content-hash-v1$:nbLe2qtt0MfZC-8DNhrQ-Tzu80WItoqJ-rygHOxmT1c$
+# $content-hash-v1$:FKwL59A9czlby1sQhJZDmLikjYTSAMDcZF01D4Hdcww$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.gh.io
@@ -46,27 +46,8 @@ ruleset.marker.rulemesh.invalid
 +.githubusercontent.com
 github-api.arkoselabs.com
 github-cloud.s3.amazonaws.com
-productionresultssa0.blob.core.windows.net
-productionresultssa1.blob.core.windows.net
-productionresultssa2.blob.core.windows.net
-productionresultssa3.blob.core.windows.net
-productionresultssa4.blob.core.windows.net
-productionresultssa5.blob.core.windows.net
-productionresultssa6.blob.core.windows.net
-productionresultssa7.blob.core.windows.net
-productionresultssa8.blob.core.windows.net
-productionresultssa9.blob.core.windows.net
-productionresultssa10.blob.core.windows.net
-productionresultssa11.blob.core.windows.net
-productionresultssa12.blob.core.windows.net
-productionresultssa13.blob.core.windows.net
-productionresultssa14.blob.core.windows.net
-productionresultssa15.blob.core.windows.net
-productionresultssa16.blob.core.windows.net
-productionresultssa17.blob.core.windows.net
-productionresultssa18.blob.core.windows.net
-productionresultssa19.blob.core.windows.net
 copilotprodattachments.blob.core.windows.net
+production-copilot-host-westus.webpubsub.azure.com
 github-production-user-asset-6210df.s3.amazonaws.com
 github-production-release-asset-2e65be.s3.amazonaws.com
 github-production-repository-file-5c1aeb.s3.amazonaws.com

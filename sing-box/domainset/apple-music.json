@@ -2,7 +2,7 @@
   "version": 2,
   "rules": [
     {
-      "domain": ["ruleset.marker.rulemesh.invalid"],
+      "domain": ["ruleset.marker.rulemesh.invalid", "amp-api-edge.media.apple.com"],
       "domain_suffix": [
         "ruleset.marker.rulemesh.invalid",
         "musickit.net",

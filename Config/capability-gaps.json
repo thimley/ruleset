@@ -26,7 +26,7 @@
           },
           {
             "file": "generated:reject",
-            "line": 338,
+            "line": 336,
             "text": "URL-REGEX,/\\d+/sign_d"
           }
         ]
@@ -42,7 +42,7 @@
         "origins": [
           {
             "file": "Source/non_ip/reject-no-drop.conf",
-            "line": 61,
+            "line": 67,
             "text": "AND,((PROTOCOL,UDP), (DOMAIN-SUFFIX,googlevideo.com))"
           }
         ]
@@ -315,7 +315,7 @@
         "category": "cloudmounter",
         "partition": "non_ip",
         "type": "AND",
-        "count": 40,
+        "count": 44,
         "examples": [
           "AND,((DOMAIN-SUFFIX,sharepoint.com),(PROCESS-NAME,*CloudMounter))",
           "AND,((DOMAIN-SUFFIX,sharepoint.com),(SRC-IP,10.0.0.0/8))",
@@ -336,62 +336,6 @@
             "file": "generated:cloudmounter",
             "line": 3,
             "text": "AND,((DOMAIN-SUFFIX,sharepoint.com),(SRC-IP,172.16.0.0/12))"
-          }
-        ]
-      },
-      {
-        "category": "china",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 3,
-        "examples": [
-          "%E4%BC%98%E9%85%B7*",
-          "%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*",
-          "TeslaMap"
-        ],
-        "origins": [
-          {
-            "file": "Source/non_ip/china.conf",
-            "line": 6,
-            "text": "USER-AGENT,%E4%BC%98%E9%85%B7*"
-          },
-          {
-            "file": "Source/non_ip/china.conf",
-            "line": 7,
-            "text": "USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*"
-          },
-          {
-            "file": "Source/non_ip/china.conf",
-            "line": 8,
-            "text": "USER-AGENT,TeslaMap"
-          }
-        ]
-      },
-      {
-        "category": "domestic",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 3,
-        "examples": [
-          "%E4%BC%98%E9%85%B7*",
-          "%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*",
-          "TeslaMap"
-        ],
-        "origins": [
-          {
-            "file": "generated:domestic",
-            "line": 1,
-            "text": "USER-AGENT,%E4%BC%98%E9%85%B7*"
-          },
-          {
-            "file": "generated:domestic",
-            "line": 2,
-            "text": "USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*"
-          },
-          {
-            "file": "generated:domestic",
-            "line": 179,
-            "text": "USER-AGENT,TeslaMap"
           }
         ]
       },
@@ -454,6 +398,34 @@
             "text": "USER-AGENT,Roam*"
           }
         ]
+      },
+      {
+        "category": "china",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 3,
+        "examples": [
+          "%E4%BC%98%E9%85%B7*",
+          "%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*",
+          "TeslaMap"
+        ],
+        "origins": [
+          {
+            "file": "Source/non_ip/domestic.conf",
+            "line": 4,
+            "text": "USER-AGENT,%E4%BC%98%E9%85%B7*"
+          },
+          {
+            "file": "Source/non_ip/domestic.conf",
+            "line": 5,
+            "text": "USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*"
+          },
+          {
+            "file": "Source/non_ip/domestic.conf",
+            "line": 234,
+            "text": "USER-AGENT,TeslaMap"
+          }
+        ]
       }
     ],
     "singbox": [
@@ -480,7 +452,7 @@
           },
           {
             "file": "generated:reject",
-            "line": 338,
+            "line": 336,
             "text": "URL-REGEX,/\\d+/sign_d"
           }
         ]
@@ -496,7 +468,7 @@
         "origins": [
           {
             "file": "Source/non_ip/reject-no-drop.conf",
-            "line": 61,
+            "line": 67,
             "text": "AND,((PROTOCOL,UDP), (DOMAIN-SUFFIX,googlevideo.com))"
           }
         ]
@@ -795,7 +767,7 @@
         "category": "cloudmounter",
         "partition": "non_ip",
         "type": "AND",
-        "count": 40,
+        "count": 44,
         "examples": [
           "AND,((DOMAIN-SUFFIX,sharepoint.com),(PROCESS-NAME,*CloudMounter))",
           "AND,((DOMAIN-SUFFIX,sharepoint.com),(SRC-IP,10.0.0.0/8))",
@@ -816,62 +788,6 @@
             "file": "generated:cloudmounter",
             "line": 3,
             "text": "AND,((DOMAIN-SUFFIX,sharepoint.com),(SRC-IP,172.16.0.0/12))"
-          }
-        ]
-      },
-      {
-        "category": "china",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 3,
-        "examples": [
-          "%E4%BC%98%E9%85%B7*",
-          "%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*",
-          "TeslaMap"
-        ],
-        "origins": [
-          {
-            "file": "Source/non_ip/china.conf",
-            "line": 6,
-            "text": "USER-AGENT,%E4%BC%98%E9%85%B7*"
-          },
-          {
-            "file": "Source/non_ip/china.conf",
-            "line": 7,
-            "text": "USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*"
-          },
-          {
-            "file": "Source/non_ip/china.conf",
-            "line": 8,
-            "text": "USER-AGENT,TeslaMap"
-          }
-        ]
-      },
-      {
-        "category": "domestic",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 3,
-        "examples": [
-          "%E4%BC%98%E9%85%B7*",
-          "%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*",
-          "TeslaMap"
-        ],
-        "origins": [
-          {
-            "file": "generated:domestic",
-            "line": 1,
-            "text": "USER-AGENT,%E4%BC%98%E9%85%B7*"
-          },
-          {
-            "file": "generated:domestic",
-            "line": 2,
-            "text": "USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*"
-          },
-          {
-            "file": "generated:domestic",
-            "line": 179,
-            "text": "USER-AGENT,TeslaMap"
           }
         ]
       },
@@ -932,6 +848,34 @@
             "file": "generated:global",
             "line": 10,
             "text": "USER-AGENT,Roam*"
+          }
+        ]
+      },
+      {
+        "category": "china",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 3,
+        "examples": [
+          "%E4%BC%98%E9%85%B7*",
+          "%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*",
+          "TeslaMap"
+        ],
+        "origins": [
+          {
+            "file": "Source/non_ip/domestic.conf",
+            "line": 4,
+            "text": "USER-AGENT,%E4%BC%98%E9%85%B7*"
+          },
+          {
+            "file": "Source/non_ip/domestic.conf",
+            "line": 5,
+            "text": "USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*"
+          },
+          {
+            "file": "Source/non_ip/domestic.conf",
+            "line": 234,
+            "text": "USER-AGENT,TeslaMap"
           }
         ]
       },

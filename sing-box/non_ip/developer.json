@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": ["ruleset.marker.rulemesh.invalid"],
+      "domain_suffix": ["ruleset.marker.rulemesh.invalid"],
+      "domain_regex": ["^.*\\.dkr\\.ecr\\..*\\.amazonaws\\.com$"]
+    }
+  ]
+}

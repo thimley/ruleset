@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Reject And Drop
-# Last Updated: 2026-12-29T14:15:10.932Z
-# Size: 29
+# Last Updated: 2027-01-01T07:41:59.355Z
+# Size: 32
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
@@ -9,7 +9,7 @@
 #
 # This file This file contains rules for domain should be used with REJECT-DROP policy.
 #
-# $content-hash-v1$:zdv0vmAGXYBZRJGkFTENE2jBcop9wyhBD40jyTNrxoY$
+# $content-hash-v1$:l3CdKEixT_1kW6y_-3j4Dd_TtiwSlSz2NYQYA6BcEJo$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN-SUFFIX,null
@@ -22,7 +22,9 @@ DOMAIN-SUFFIX,gepush.com
 DOMAIN-SUFFIX,slackb.com
 DOMAIN-SUFFIX,trace.qq.com
 DOMAIN-SUFFIX,beacon.qq.com
+DOMAIN,api.segment.io
 DOMAIN-SUFFIX,geo2.adobe.com
+DOMAIN,aepxlg.adobe.com
 DOMAIN,data.bilibili.com
 DOMAIN-SUFFIX,easytomessage.com
 DOMAIN-SUFFIX,femetrics.qagr.io
@@ -30,6 +32,7 @@ DOMAIN,stats.grafana.org
 DOMAIN-SUFFIX,tracking.miui.com
 DOMAIN-SUFFIX,data.grammarly.com
 DOMAIN-SUFFIX,data.microsoft.com
+DOMAIN-SUFFIX,gnar.grammarly.com
 DOMAIN,stat.youpin.mi.com
 DOMAIN,dataflow.biliapi.com
 DOMAIN,nom.telemetrydeck.com

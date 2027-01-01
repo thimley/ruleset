@@ -1,16 +1,15 @@
 #########################################
-# RuleMesh Ruleset - china
-# Last Updated: 2026-12-29T14:15:10.921Z
+# RuleMesh Ruleset - China (additional conditions)
+# Last Updated: 2027-01-01T07:42:00.094Z
 # Size: 2
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
-# Derived from SukkaLab/ruleset.skk.moe@fb2480119a3dd21e5f95f7eabf1ff98988e32289:List/non_ip/domestic.conf.
-# Exact provenance and transformation: https://github.com/thimley/rulemesh/blob/main/sources/maintained.json
+# Non-domainset conditions from the Sukka domestic rules.
 #
-# $content-hash-v1$:uhk3FX4oIedQECaCdFf2x79epiRnI8rLEFqLtKJriE0$
+# $content-hash-v1$:6BZPxqD_nsc5zGfPw0ZCm8XycHMpxrp0OV8L5RXMe0Q$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN-WILDCARD,qhimgs?.com

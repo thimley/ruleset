@@ -2,7 +2,7 @@
   "version": 2,
   "rules": [
     {
-      "domain": ["ruleset.marker.rulemesh.invalid"],
+      "domain": ["ruleset.marker.rulemesh.invalid", "o30969.ingest.us.sentry.io"],
       "domain_suffix": [
         "ruleset.marker.rulemesh.invalid",
         "t.co",

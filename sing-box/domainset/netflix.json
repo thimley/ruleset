@@ -2,7 +2,7 @@
   "version": 2,
   "rules": [
     {
-      "domain": ["ruleset.marker.rulemesh.invalid", "netflix.com.edgesuite.net"],
+      "domain": ["ruleset.marker.rulemesh.invalid"],
       "domain_suffix": [
         "ruleset.marker.rulemesh.invalid",
         "fast.com",
@@ -27,7 +27,8 @@
         "netflixdnstest9.com",
         "netflixinvestor.com",
         "netflixtechblog.com",
-        "netflixdnstest10.com"
+        "netflixdnstest10.com",
+        "netflix.com.edgesuite.net"
       ]
     }
   ]

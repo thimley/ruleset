@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Large Files Hosting Domains
-# Last Updated: 2026-12-29T14:15:11.228Z
-# Size: 1972
+# Last Updated: 2027-01-01T07:41:59.732Z
+# Size: 1971
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
@@ -9,7 +9,7 @@
 #
 # This file contains domains for software updating & large file hosting.
 #
-# $content-hash-v1$:MR7U4NQTOV1lDaHfs0wlICzuvfmV8fHGFmkY6iMHdGA$
+# $content-hash-v1$:T2LH9d6uFgEO34-UJXYPqFqo1wTmGHn0AzvlJDf5ips$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.gcr.io
@@ -129,7 +129,6 @@ ftp.daum.net
 ftp.eq.uc.pt
 ftp.funet.fi
 ftp.is.co.za
-ftp.ktug.org
 ftp.lanet.kr
 ftp.linux.cz
 ftp.linux.it
@@ -143,7 +142,6 @@ ftp5.gwdg.de
 gotest.tools
 lib.ugent.be
 mir.linux.kg
-mirror.0x.sg
 mirror.5i.fi
 mirror.a1.mk
 +.mirror.ac.ke
@@ -233,6 +231,7 @@ mirrors.up.pt
 repo.xtom.com
 repository.su
 +.s3.yandex.net
++.sbcmirror.org
 sft.if.usp.br
 ubuntu.dts.mg
 ubuntu.nic.cz
@@ -269,7 +268,7 @@ file.chobit.cc
 +.files.1drv.com
 free.hands.com
 +.freemirror.org
-ftp.acc.umu.se
++.ftp.acc.umu.se
 ftp.agh.edu.pl
 +.ftp.debian.org
 ftp.eutelia.it
@@ -356,8 +355,10 @@ apache.hippo.nl
 apache.is.co.za
 apache.saix.net
 apache.uvigo.es
+apt.armbian.com
 apt.izzysoft.de
 c.1password.com
+cdn.altstore.io
 cpan.stu.edu.tw
 cpan.webdesk.ru
 ctan.ebinger.cc
@@ -374,10 +375,12 @@ dl.circleci.com
 dl.l.google.com
 dl.snipaste.com
 dl.vanadium.app
+download.cue.im
 dw.uptodown.net
 +.dyn.riotcdn.net
 +.edge.kernel.org
 fdisk.5play.app
+files.vmpal.com
 +.finkmirrors.net
 fr2.rpmfind.net
 ftp.corbina.net
@@ -477,6 +480,7 @@ archlinux.nic.cz
 +.artifacts.ui.com
 aus5.mozilla.org
 b2.mcarchive.net
+beta.armbian.com
 boot.netboot.xyz
 cdimage.kali.org
 +.cdn.blizzard.com
@@ -775,7 +779,6 @@ cdimage.ubuntu.com
 cisco.yuntu.com.tw
 cpan-mirror.rbc.ru
 cpan.dcc.uchile.cl
-cpan.mines-albi.fr
 ctan.dcc.uchile.cl
 ctan.math.utah.edu
 ctan.mines-albi.fr
@@ -810,6 +813,7 @@ ftp.tu-chemnitz.de
 +.ftp2.de.debian.org
 ftpmirror.your.org
 ftpserv.tudelft.nl
+github.armbian.com
 index.rubygems.org
 maven.fabricmc.net
 maven.is-quite.gay
@@ -840,7 +844,6 @@ mirror.isoc.org.il
 mirror.karneval.cz
 mirror.katapult.io
 mirror.liquidrp.de
-mirror.marcusn.net
 mirror.papua.go.id
 mirror.previder.nl
 mirror.reverse.net
@@ -860,7 +863,6 @@ mirror.wonchan.net
 mirror.xtom.com.hk
 mirror.yuki.net.uk
 mirror2.krfoss.org
-mirrors.aliyun.com
 mirrors.bloomu.edu
 mirrors.coreix.net
 +.mirrors.dotsrc.org
@@ -881,6 +883,7 @@ pkg.cloudflare.com
 pkgs.tailscale.com
 registry.npmjs.com
 registry.npmjs.org
+releases.astral.sh
 repo.ialab.dsu.edu
 repo.sleeping.town
 repo2.shinjiru.com
@@ -1026,6 +1029,7 @@ mirrors.xtom.com.hk
 opensource.xtdv.net
 packages.termux.dev
 pubmirror.plutex.de
+registry.gitlab.com
 release.runcloud.io
 releases.claude.com
 replicate.npmjs.com
@@ -1288,7 +1292,6 @@ downloads.majestic.com
 downloads.portainer.io
 enterprise.proxmox.com
 fdroid.tetaneutral.net
-ftp.tsukuba.wide.ad.jp
 ftpmirror1.infania.net
 gog-cdn-fastly.gog.com
 i18n.prismlauncher.org
@@ -1358,7 +1361,6 @@ vfat.classicreload.com
 vn-mirrors.techhost.vn
 +.wup.eshop.nintendo.net
 www.gutscheinrausch.de
-www2.aomeisoftware.com
 apache.ip-connect.vn.ua
 apache.miloslavbrada.cz
 archive.raspberrypi.com
@@ -1466,10 +1468,8 @@ mirror.debian.ikoula.com
 mirror.digitaloceans.dev
 mirror.dimensiondata.com
 mirror.grid.uchicago.edu
-mirror.library.ucy.ac.cy
 +.mirror.liquidtelecom.com
 mirror.mythic-beasts.com
-mirror.netcologne.de.org
 mirror.ubuntu.ikoula.com
 mirror.unix-solutions.be
 mirror.us.mirhosting.net
@@ -1608,7 +1608,6 @@ mirror.bharatdatacenter.com
 mirror.domainhizmetleri.com
 mirror.improve.nordlo.cloud
 mirror.retentionrange.co.bw
-mirror.thunderhosting.cloud
 mirror.united-gameserver.de
 mirrors.advancedhosters.com
 +.oss-ap-south-1.aliyuncs.com

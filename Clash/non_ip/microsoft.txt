@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Microsoft Domains
-# Last Updated: 2026-12-29T14:15:10.924Z
-# Size: 26
+# Last Updated: 2027-01-01T07:41:59.345Z
+# Size: 24
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
@@ -9,7 +9,7 @@
 #
 # This file contains domains of Microsoft.
 #
-# $content-hash-v1$:MkX87RAeiQX2LoBTZT9ZVv1yLSANnxck5ZnlqqLTWfA$
+# $content-hash-v1$:m4BISYXjEwEnnr5my8fEebAwKgTxLP6Lc4wpbCKRriE$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN-SUFFIX,lync.com
@@ -19,9 +19,7 @@ DOMAIN-SUFFIX,acompli.net
 DOMAIN-SUFFIX,azurerms.com
 DOMAIN-SUFFIX,oaspapps.com
 DOMAIN-SUFFIX,omniroot.com
-DOMAIN-SUFFIX,edgesuite.net
 DOMAIN-SUFFIX,officeppe.net
-DOMAIN-SUFFIX,uservoice.com
 DOMAIN-SUFFIX,msappproxy.net
 DOMAIN-SUFFIX,wunderlist.com
 DOMAIN-SUFFIX,phonefactor.net

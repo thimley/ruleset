@@ -1,16 +1,16 @@
 #########################################
 # RuleMesh Ruleset - microsoft
-# Last Updated: 2026-12-29T14:15:10.839Z
-# Size: 638
+# Last Updated: 2027-01-01T07:41:59.262Z
+# Size: 650
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
-# Synced from MetaCubeX/meta-rules-dat@83c8208bdfae92b1caaa29745f51f233b6f1847e.
+# Synced from MetaCubeX/meta-rules-dat@f7d4039bdf0e2f62242dbf6822330e3c05f77df5.
 # Provenance and license details: https://github.com/thimley/rulemesh/blob/main/THIRD_PARTY_NOTICES.md
 #
-# $content-hash-v1$:BUcvv6KvnV_OzoeQ1hlE-KYXCBtEqDxGFgEpIKG5bz4$
+# $content-hash-v1$:6iwbnV2eN3FnENBAXpcFNDuvNmoabW3GMx6mfeo-8hM$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.bing
@@ -32,6 +32,7 @@ ruleset.marker.rulemesh.invalid
 +.svc.ms
 +.wbd.ms
 +.xbx.lv
++.1drv.ms
 +.aria.ms
 +.asp.net
 +.atom.io
@@ -66,7 +67,6 @@ ruleset.marker.rulemesh.invalid
 +.msft.net
 +.mspil.cn
 +.nxta.org
-+.onedrive
 +.repo.new
 +.sway.com
 +.xbox.com
@@ -95,11 +95,13 @@ ruleset.marker.rulemesh.invalid
 +.start.com
 +.apisof.net
 +.azurecr.cn
++.azurecr.io
 +.b3itech.cn
 +.beth.games
 +.binads.com
 +.blazor.net
 +.clarity.ms
++.cortana.ai
 +.dictate.ms
 +.engkoo.com
 +.gears5.com
@@ -157,6 +159,8 @@ ruleset.marker.rulemesh.invalid
 +.msftauth.cn
 +.msftnet.org
 +.msnkids.com
++.onedrive.co
++.onedrive.eu
 +.onenote.com
 +.onenote.net
 +.onestore.ms
@@ -257,6 +261,8 @@ ruleset.marker.rulemesh.invalid
 +.o365weve.com
 +.office365.cn
 +.onedrive.com
++.onedrive.net
++.onedrive.org
 +.onmschina.cn
 +.passport.net
 +.powerapps.cn
@@ -294,6 +300,7 @@ ruleset.marker.rulemesh.invalid
 +.nugettest.org
 +.office365.com
 +.officeplus.cn
++.powerapps.com
 +.sfbassets.com
 +.sfbassets.net
 +.sharepoint.cn
@@ -315,6 +322,7 @@ ruleset.marker.rulemesh.invalid
 +.azure-dns-9.cn
 +.azure-dns.info
 +.azure-test.net
++.bingstatic.com
 +.cegid-cloud.cn
 +.dependabot.com
 +.gamesstack.com
@@ -325,6 +333,7 @@ ruleset.marker.rulemesh.invalid
 +.mncmsidlab1.cn
 +.momentumms.com
 +.msftcloudes.cn
++.msftstatic.com
 +.msidentity.com
 +.msidlabpbmc.cn
 +.msnewskids.com
@@ -333,6 +342,7 @@ ruleset.marker.rulemesh.invalid
 +.mspairlift.com
 +.msudalosti.com
 +.nelreports.net
++.onedrive.co.uk
 +.orithegame.com
 +.outingsapp.com
 +.playfabapi.com
@@ -342,7 +352,6 @@ ruleset.marker.rulemesh.invalid
 +.spo-msedge.net
 +.trustcenter.cn
 +.vscode-cdn.net
-+.asobostudio.com
 +.azure-apihub.cn
 +.azure-dns-10.cn
 +.azure-mobile.cn
@@ -359,7 +368,7 @@ ruleset.marker.rulemesh.invalid
 +.mymicrosoft.com
 +.octocaptcha.com
 +.office365tw.com
-+.onedriveupdater
++.onmicrosoft.com
 +.s-dc-msedge.net
 +.s-microsoft.com
 +.skypeassets.com
@@ -368,6 +377,7 @@ ruleset.marker.rulemesh.invalid
 +.visualstudio.co
 +.visualstudio.eu
 +.windows-int.net
++.windows-ppe.net
 +.windowsazure.cn
 +.xboxstudios.com
 +.21vbluecloud.com
@@ -439,6 +449,7 @@ ruleset.marker.rulemesh.invalid
 +.githubcopilot.com
 +.githubpreview.dev
 +.githubsupport.com
++.int-azure-api.net
 +.livefilestore.com
 +.meetfasttrack.com
 +.mgmt-azure-api.cn
@@ -491,7 +502,6 @@ rink.hockeyapp.net
 +.azureiotcentral.com
 +.azurestaticapps.net
 +.codethemicrobit.com
-+.flightsimulator.com
 +.flipwithsurface.com
 +.forzamotorsport.net
 +.githubhackathon.com
@@ -571,7 +581,6 @@ rink.hockeyapp.net
 +.microsoftsqlserver.com
 +.minecraft-services.net
 +.renovacionxboxlive.com
-+.spoprod-a.akamaihd.net
 +.windowsmarketplace.com
 +.applicationinsights.net
 +.bethesdagamestudios.com
@@ -603,6 +612,7 @@ rink.hockeyapp.net
 +.microsoftsilverlight.com
 +.microsoftsilverlight.net
 +.microsoftsilverlight.org
++.microsoftusercontent.com
 +.visualstudio-staging.com
 +.fasttrackreadysupport.com
 github-api.arkoselabs.com
@@ -638,6 +648,8 @@ github-cloud.s3.amazonaws.com
 +.microsoftcommunitytraining.com
 +.azure-connectedvehicles-stage.cn
 +.management-azure-devices-int.net
+clientconfig.microsoftonline-p.net
+aurora-customization-usw2.lithium.com
 officecdn-microsoft-com.akamaized.net
 +.microsoftadvertisingregionalawards.com
 +.management-azure-devices-provisioning.cn

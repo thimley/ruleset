@@ -2,8 +2,21 @@
   "version": 2,
   "rules": [
     {
-      "domain": ["ruleset.marker.rulemesh.invalid"],
-      "domain_suffix": ["ruleset.marker.rulemesh.invalid", "cursor.sh", "cursor.com", "cursorapi.com", "cursor-cdn.com"]
+      "domain": [
+        "ruleset.marker.rulemesh.invalid",
+        "cursor.blob.core.windows.net",
+        "agent-stores.s3.amazonaws.com",
+        "agent-stores.s3.us-east-1.amazonaws.com",
+        "anysphere-binaries.s3.us-east-1.amazonaws.com"
+      ],
+      "domain_suffix": [
+        "ruleset.marker.rulemesh.invalid",
+        "cursor.sh",
+        "cursor.com",
+        "cursorvm.com",
+        "cursorapi.com",
+        "cursor-cdn.com"
+      ]
     }
   ]
 }

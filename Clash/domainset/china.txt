@@ -1,16 +1,15 @@
 #########################################
-# RuleMesh Ruleset - china
-# Last Updated: 2026-12-29T14:15:10.698Z
-# Size: 868
+# RuleMesh Ruleset - China (legacy)
+# Last Updated: 2027-01-01T07:42:00.095Z
+# Size: 885
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
-# Derived from SukkaLab/ruleset.skk.moe@fb2480119a3dd21e5f95f7eabf1ff98988e32289:List/non_ip/domestic.conf.
-# Exact provenance and transformation: https://github.com/thimley/rulemesh/blob/main/sources/maintained.json
+# Domestic domain view for legacy profiles. Use china-full after international service exceptions.
 #
-# $content-hash-v1$:TUUUYQLvxzkwqXPGt5gzZcSl78MRC7HZOYM0Vj4-SGg$
+# $content-hash-v1$:tasJwJvljwa8riIpOaxAxXTqXRU1wv_bkElYf-EyQ4M$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.3.cn
@@ -211,6 +210,7 @@ dot.pub
 +.95588.com
 +.aicdn.com
 +.alipay.cn
++.amemv.com
 +.awtmt.com
 +.baidu.com
 +.baike.com
@@ -336,6 +336,8 @@ dot.pub
 +.123pan.com
 +.163yun.com
 +.360doc.com
++.71edge.com
++.71edge.net
 +.addlink.cn
 +.ali213.net
 +.aliapp.org
@@ -378,6 +380,7 @@ dot.pub
 +.fliggy.com
 +.futunn.com
 +.gdtimg.com
++.goproxy.cn
 +.guancha.cn
 +.hao123.com
 +.haosou.com
@@ -386,8 +389,10 @@ dot.pub
 +.hemaos.com
 +.heytap.com
 +.huawei.com
++.huazhu.com
 +.huolala.cn
 +.hwccpc.com
++.hworld.com
 +.hwtrip.com
 i.dell.com
 +.ipanda.com
@@ -449,6 +454,7 @@ i.dell.com
 +.snssdk.com
 +.sohucs.com
 +.soulapp.cn
++.ssrcdn.com
 +.suning.com
 +.szbdyd.com
 +.taobao.com
@@ -555,6 +561,7 @@ dl.ubnt.com
 +.keepcdn.com
 kms.03k.org
 +.ksosoft.com
++.kuaishou.cn
 +.kwaicdn.com
 +.landian.vip
 +.leetcode.cn
@@ -626,6 +633,7 @@ kms.03k.org
 +.dcarlive.com
 +.dianping.com
 +.dingtalk.com
++.dittocdn.com
 +.dizzylab.net
 +.doubanio.com
 +.douyucdn2.cn
@@ -751,6 +759,7 @@ www.intel.cn
 +.wandoujia.com
 +.weathercn.com
 +.wmsjsteam.com
++.wxlivecdn.com
 +.xinhuanet.com
 +.yangkeduo.com
 +.youzanyun.com
@@ -777,6 +786,7 @@ app.viayoo.com
 +.guoguo-app.com
 +.heytapmobi.com
 +.hihonorcdn.com
++.hypergryph.com
 +.icourse163.org
 +.kuaishouzt.com
 +.leleketang.com
@@ -788,6 +798,7 @@ lv.queniujq.cn
 +.qyerstatic.com
 +.rednotecdn.com
 res.viayoo.com
++.shangri-la.com
 +.steamchina.com
 +.tianyancha.com
 +.toutiaoimg.com
@@ -825,6 +836,7 @@ config.ubnt.com
 +.xiaoaisound.com
 +.xiaohongshu.com
 +.aicoinstorge.com
+api.deepseek.com
 +.baiducontent.com
 +.byted-static.com
 +.cailianpress.com
@@ -857,9 +869,11 @@ www.layuicdn.com
 +.fengkongcloud.com
 +.huoshanstatic.com
 +.pphimalayanrt.com
++.servicewechat.com
 +.tencent-cloud.com
 +.tencent-cloud.net
 +.toutiaostatic.com
+app.jianguoyun.com
 +.chinanetcenter.com
 +.dl.pinyuncloud.com
 +.heytapdownload.com
@@ -872,6 +886,7 @@ assets2.xboxlive.cn
 +.cm.steampowered.com
 +.luckincoffeecdn.com
 ocsp.globalsign.com
+comet.jianguoyun.com
 ocsp2.globalsign.com
 +.alibabausercontent.com
 cn.download.nvidia.com
@@ -879,5 +894,6 @@ gstore.val.manlaxy.com
 media.cdn.queniuqe.com
 cdnstatic.tencentcs.com
 +.kingsoft-office-service.com
+challenges.cloudflare-cn.com
 +.dl.delivery.mp.microsoft.com
 ################## EOF ##################

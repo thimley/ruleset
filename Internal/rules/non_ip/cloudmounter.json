@@ -9,7 +9,7 @@
         "category": "cloudmounter",
         "partition": "non_ip",
         "type": "AND",
-        "count": 40,
+        "count": 44,
         "examples": [
           "AND,((DOMAIN-SUFFIX,sharepoint.com),(PROCESS-NAME,*CloudMounter))",
           "AND,((DOMAIN-SUFFIX,sharepoint.com),(SRC-IP,10.0.0.0/8))",
@@ -39,7 +39,7 @@
         "category": "cloudmounter",
         "partition": "non_ip",
         "type": "AND",
-        "count": 40,
+        "count": 44,
         "examples": [
           "AND,((DOMAIN-SUFFIX,sharepoint.com),(PROCESS-NAME,*CloudMounter))",
           "AND,((DOMAIN-SUFFIX,sharepoint.com),(SRC-IP,10.0.0.0/8))",

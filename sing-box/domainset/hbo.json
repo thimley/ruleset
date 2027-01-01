@@ -2,7 +2,7 @@
   "version": 2,
   "rules": [
     {
-      "domain": ["ruleset.marker.rulemesh.invalid"],
+      "domain": ["ruleset.marker.rulemesh.invalid", "d1mgq2hv32qvw2.cloudfront.net"],
       "domain_suffix": [
         "ruleset.marker.rulemesh.invalid",
         "hbo",

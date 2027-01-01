@@ -1,0 +1,18 @@
+#########################################
+# Sukka's Ruleset - Local DNS Mapping for Mihomo NameServer Policy (DOMESTIC_CDN_ALIBABA)
+# Last Updated: 2027-01-01T07:42:00.098Z
+# Size: 2
+# License: AGPL 3.0
+# Homepage: https://thimley.github.io/ruleset/
+# GitHub: https://github.com/thimley/rulemesh
+# Based on: https://github.com/SukkaW/Surge
+#
+# This ruleset is only used for mihomo's nameserver-policy feature, which
+# is similar to the RULE-SET referenced by sukka_local_dns_mapping.sgmodule.
+# Do not use this file in your Rule section, all entries are included in non_ip/domestic.conf already.
+#
+# $content-hash-v1$:MVCZ3U0DjdLltQINZvP76kYYS-XitVdkO8xK6fHP1U4$
+#########################################
+DOMAIN,ruleset.marker.rulemesh.invalid
+DOMAIN-SUFFIX,npmmirror.com
+################## EOF ##################

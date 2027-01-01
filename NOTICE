@@ -2,12 +2,18 @@ RuleMesh
 
 RuleMesh is based on SukkaW/Surge:
 https://github.com/SukkaW/Surge
+Adopted commit: 6172daf80ac3f9a1d2dbdb9ad6b559554aa8ac62
 
 Copyright (C) Sukka and SukkaW/Surge contributors.
 Modifications Copyright (C) 2026 codingmesh.
 
 The combined work is distributed under the GNU Affero General Public License,
 version 3. See LICENSE. RuleMesh changes include additional rules and client
-formats, configuration composition, publication verification, and project
-branding. Upstream attribution must be retained when redistributing modified
-versions.
+formats, configuration composition, publication verification, project
+branding, and the integration of MetaCubeX CN data with Sukka domestic
+rules, DNS policies, and overlap reporting. Upstream attribution must be
+retained when redistributing modified versions.
+
+Selected data updates from SukkaW/Surge a4a5e43b54e804273ed3747055bef11e12bcaef2
+were reviewed and adapted on 2027-01-01. RuleMesh also adds service-specific
+cloud endpoints and generates OpenAI Voice rules from the official feed.

@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Local DNS Mapping for Mihomo NameServer Policy (BILIBILI)
-# Last Updated: 2026-12-29T14:15:11.623Z
-# Size: 17
+# Last Updated: 2027-01-01T07:42:00.098Z
+# Size: 16
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
@@ -11,7 +11,7 @@
 # is similar to the RULE-SET referenced by sukka_local_dns_mapping.sgmodule.
 # Do not use this file in your Rule section, all entries are included in non_ip/domestic.conf already.
 #
-# $content-hash-v1$:FVpkBkFF9Yfmz13LBX1I_nxC2SBNABMXe81THkUOf0Y$
+# $content-hash-v1$:SMMyfoaVSB3SOJXCU_DpsSDfGuH5pHbUfqdob30LsoA$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN,acg.tv
@@ -27,7 +27,6 @@ DOMAIN-SUFFIX,biligame.net
 DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,bulicdn2.com
 DOMAIN-SUFFIX,bilicomic.com
-DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bilivideo.net
 DOMAIN-SUFFIX,bilicomics.com
 ################## EOF ##################

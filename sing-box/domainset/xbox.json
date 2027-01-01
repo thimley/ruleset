@@ -2,7 +2,7 @@
   "version": 2,
   "rules": [
     {
-      "domain": ["ruleset.marker.rulemesh.invalid", "flightsimulator.azureedge.net", "prodforza.blob.core.windows.net"],
+      "domain": ["ruleset.marker.rulemesh.invalid", "prodforza.blob.core.windows.net"],
       "domain_suffix": [
         "ruleset.marker.rulemesh.invalid",
         "xbox",
@@ -31,7 +31,6 @@
         "xboxlive.com",
         "minecraft.net",
         "orithegame.com",
-        "asobostudio.com",
         "callersbane.com",
         "xboxstudios.com",
         "elderscrolls.com",
@@ -39,7 +38,6 @@
         "xboxservices.com",
         "minecraftshop.com",
         "tellmewhygame.com",
-        "flightsimulator.com",
         "forzamotorsport.net",
         "xboxgamestudios.com",
         "xboxplayanywhere.com",

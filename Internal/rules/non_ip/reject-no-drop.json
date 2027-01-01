@@ -16,7 +16,7 @@
         "origins": [
           {
             "file": "Source/non_ip/reject-no-drop.conf",
-            "line": 61,
+            "line": 67,
             "text": "AND,((PROTOCOL,UDP), (DOMAIN-SUFFIX,googlevideo.com))"
           }
         ]
@@ -34,7 +34,7 @@
         "origins": [
           {
             "file": "Source/non_ip/reject-no-drop.conf",
-            "line": 61,
+            "line": 67,
             "text": "AND,((PROTOCOL,UDP), (DOMAIN-SUFFIX,googlevideo.com))"
           }
         ]

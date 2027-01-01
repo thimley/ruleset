@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-31T13:10:16.011Z
-# Size: 3626
+# Last Updated: 2027-01-01T07:42:00.747Z
+# Size: 3629
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
@@ -9,7 +9,7 @@
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:nPjPP8Ru6-9tQzsSaHy46psL7GQ3wwsikZDklTPXtTA$
+# $content-hash-v1$:HUBbxSobsGM2jq9l6weXZYNsIFmM0ZSChkM_qg38WJg$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.fast.com
@@ -469,6 +469,7 @@ ookla-mi01.nexim.it
 ookla-mil.seeweb.it
 ookla.dl.as4755.net
 +.ookla.ham1.x-ion.de
+ookla.kalafunga.net
 ookla.mu.as6453.net
 ookla.surnet.com.tr
 ookla01.citynet.net
@@ -2751,6 +2752,7 @@ speedtestlscr.vexusfiber.com
 speedtestmadrid2.vodafone.es
 speedtestmia.gethotwired.com
 speedtestmm01.interplanet.it
+speedtestserver.nntitalia.it
 speedtestsirsa.tripleplay.in
 speedtestvr01.interplanet.it
 spetstfla04.timbrasil.com.br
@@ -3034,6 +3036,7 @@ speedtest.bigventuresmedia.com
 +.speedtest.bluespanwireless.com
 speedtest.bri01.launtel.net.au
 speedtest.ceanettelecom.com.br
+speedtest.clickinformatica.net
 speedtest.colera.jctecnics.net
 speedtest.csg1.jmfnetworks.net
 speedtest.fiberlinknetwork.net

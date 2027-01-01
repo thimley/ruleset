@@ -1,22 +1,20 @@
 #########################################
 # RuleMesh Ruleset - advertising
-# Last Updated: 2026-12-29T14:15:10.632Z
-# Size: 900
+# Last Updated: 2027-01-01T07:41:59.093Z
+# Size: 906
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
-# Synced from MetaCubeX/meta-rules-dat@83c8208bdfae92b1caaa29745f51f233b6f1847e.
+# Synced from MetaCubeX/meta-rules-dat@f7d4039bdf0e2f62242dbf6822330e3c05f77df5.
 # Provenance and license details: https://github.com/thimley/rulemesh/blob/main/THIRD_PARTY_NOTICES.md
 #
-# $content-hash-v1$:qrkFl42tdPmAwUAsiILAcT2Ygl6l_jC8uxh6WusSh88$
+# $content-hash-v1$:tLg4_W8-RlkqQeigTWtlBKkr1bUkvS2UCIRKotS8sf8$
 #########################################
 ruleset.marker.rulemesh.invalid
-+.51.la
 +.1rx.io
 +.fout.jp
-+.gio.ren
 +.jads.co
 +.2mdn.net
 +.51y5.net
@@ -44,11 +42,9 @@ ads.x5.ru
 adv.vk.ru
 +.adview.cn
 +.beizi.biz
-+.datayi.cn
 +.emogi.com
 +.fenxi.com
 +.g.163.com
-+.growin.cn
 +.gzads.com
 +.kuyun.com
 +.ladsp.com
@@ -64,7 +60,6 @@ adv.vk.ru
 +.qwapi.com
 +.r.mail.ru
 +.reyun.com
-+.sentry.io
 +.sigmob.cn
 +.socdm.com
 t.mail.ru
@@ -73,6 +68,7 @@ t.mail.ru
 +.aaxads.com
 +.ad-srv.net
 +.ad.mail.ru
++.ad.qtfm.cn
 +.adivery.ir
 +.adjust.com
 +.adkwai.com
@@ -90,8 +86,8 @@ bs.mail.ru
 +.demdex.net
 +.exosrv.com
 +.gdt.qq.com
++.gdtimg.com
 +.gia.jd.com
-+.giocdn.com
 +.go2.global
 +.jzt.jd.com
 +.lqc006.com
@@ -107,8 +103,6 @@ r0.mail.ru
 r1.mail.ru
 rs.mail.ru
 +.sa.sina.cn
-+.segment.io
-+.sentry.dev
 +.shuzilm.cn
 +.sigmob.com
 +.ssacdn.com
@@ -160,7 +154,6 @@ adv.ozon.ru
 +.reachmax.cn
 +.realsrv.com
 +.s.so.360.cn
-+.segment.com
 +.snapads.com
 +.taboola.com
 +.tajs.qq.com
@@ -211,7 +204,6 @@ alt-r.my.com
 +.g.mindbox.ru
 +.g1.tagtic.cn
 +.gmossp-sp.jp
-+.growingio.cn
 +.hm.baidu.com
 +.i.snssdk.com
 +.img-x.jd.com
@@ -279,10 +271,8 @@ amc.yandex.ru
 +.e.kuaishou.cn
 +.eiv.baidu.com
 +.ems.youku.com
-+.getsentry.com
 +.googleads.com
 +.gozendata.com
-+.growingio.com
 +.iad.apple.com
 +.jl3.yjaxa.top
 +.logs.amap.com
@@ -312,7 +302,9 @@ xapi.ozon.com
 +.ysm.yahoo.com
 1l-hit.mail.ru
 +.aaid.umeng.com
++.ad-cdn.qtfm.cn
 +.ad.m.iqiyi.com
++.ad.qingting.fm
 +.ad.sina.com.cn
 +.ad.toutiao.com
 +.ad.wang502.com
@@ -320,6 +312,7 @@ xapi.ozon.com
 +.addthiscdn.com
 +.adnet.sohu.com
 ads.rustore.ru
++.ads.tiktok.com
 ads.x5media.ru
 ads.yandex.com
 +.adsfile.qq.com
@@ -370,9 +363,6 @@ clck.yango.com
 +.s4yxaqyq95.com
 +.sabavision.com
 +.samsungads.com
-+.segmenthub.com
-+.segmentify.com
-+.sentry-cdn.com
 sentry.ozon.ru
 +.shoppingads.cn
 +.stat.youku.com
@@ -380,6 +370,7 @@ stats.avito.ru
 +.supersonic.com
 +.syh.zybang.com
 +.tce.alicdn.com
++.tencentads.com
 +.tmead.y.qq.com
 +.track.sohu.com
 +.tracker.my.com
@@ -398,6 +389,7 @@ adblogger.vk.ru
 +.ads-twitter.com
 ads.mozilla.org
 +.ads.youtube.com
++.adsbygoogle.com
 +.adsclick.qq.com
 adsdk.yandex.ru
 +.adshmmsg.qq.com
@@ -415,7 +407,6 @@ clck.yandex.com
 clck.yandex.net
 +.csjplatform.com
 +.cupid.iqiyi.com
-+.data.flurry.com
 +.doubleclick.com
 +.doubleclick.net
 +.eduad.baidu.com
@@ -453,6 +444,7 @@ sentry.viqeo.tv
 +.ad.weixin.qq.com
 +.adashx.ut.ele.me
 adblogger.vk.com
++.adlaunch.qtfm.cn
 +.admob.xiaomi.com
 +.ads-union.jd.com
 +.ads.api.my7v.com
@@ -468,7 +460,6 @@ advert-api.wb.ru
 +.alitui.weibo.com
 +.alogus.umeng.com
 +.analytics.vk.com
-+.appsflyersdk.com
 +.atanx.alicdn.com
 +.beaconcdn.qq.com
 +.click.ali213.net
@@ -520,6 +511,7 @@ xapi.ozon.com.kz
 +.ad.browser.qq.com
 +.adbox.sina.com.cn
 adfstat.yandex.ru
++.ads-sg.tiktok.com
 +.ads.music.126.net
 +.ads.unitychina.cn
 +.adse.ximalaya.com
@@ -537,6 +529,7 @@ api.mindbox.cloud
 +.cdn.amplitude.com
 +.click.hunantv.com
 +.counter.yandex.ru
++.doubleclick.ne.jp
 +.extlog.snssdk.com
 +.googlevads-cn.com
 +.h2tcbox.baidu.com
@@ -557,7 +550,6 @@ sentry.iptv.rt.ru
 sentry.mindbox.ru
 sentry.rustore.ru
 +.ssp.api.tappx.com
-+.static.hotjar.com
 stats.telega.info
 +.supersonicads.com
 +.track.lc.quark.cn
@@ -569,9 +561,12 @@ wlog.kuaishou.com
 +.wmbd.gamersky.com
 +.yandex-metrica.ru
 +.yandexmetrica.com
++.ad-cdn.qingting.fm
 +.ad.intl.xiaomi.com
 +.adash.m.taobao.com
 +.adashx.ut.amap.com
++.ads-api-t.my7v.com
++.ads-api.tiktok.com
 ads.wildberries.ru
 adsapp.telega.info
 +.adstestview.qq.com
@@ -614,6 +609,7 @@ sentry.kontur.host
 +.adashx.m.taobao.com
 +.adashx.ut.youku.com
 +.adimg.uve.weibo.com
+ads-api.twitter.com
 ads-img.mozilla.org
 +.advapikj.joyplus.tv
 +.alog.umengcloud.com
@@ -628,6 +624,7 @@ apilog-web.acfun.cn
 +.cloudpush.iqiyi.com
 +.crashlytics.163.com
 +.decide.mixpanel.com
+disney.my.sentry.io
 +.dup.baidustatic.com
 +.ero-advertising.com
 +.googleadsserving.cn
@@ -635,6 +632,7 @@ apilog-web.acfun.cn
 +.graph.instagram.com
 +.gs.eu.amplitude.com
 +.htrace.wetvinfo.com
++.isms-o.api.my7v.com
 log-sdk.gifshow.com
 +.log.mix.sina.com.cn
 logs.ads.vungle.com
@@ -659,13 +657,13 @@ top-staging.mail.ru
 +.adashbc.m.taobao.com
 +.adfilter.imtt.qq.com
 +.adimg.mobile.sina.cn
++.adlaunch.qingting.fm
 +.ads-api.duolingo.com
 +.ads.trafficjunky.net
 +.adservice.google.com
 +.adv-sv-show.focus.cn
 +.adv-sv-stat.focus.cn
 analytics.google.com
-+.analytics.tiktok.com
 api-ru.mindbox.cloud
 +.api-sr.amplitude.com
 +.api.eu.amplitude.com
@@ -701,6 +699,7 @@ stacks.vk-portal.net
 +.unityads.unity3d.com
 +.adash-c.ut.taobao.com
 +.adashbc.ut.taobao.com
++.ads-o.res.leiniao.com
 ads.dahlmessenger.com
 +.ads.service.kugou.com
 +.adse.wsa.ximalaya.com
@@ -796,6 +795,7 @@ adstudio-assets.scdn.co
 +.iadmatapk.nosdn.127.net
 log3-applog.fqnovel.com
 log5-applog.fqnovel.com
+o33249.ingest.sentry.io
 +.panplayable-toutiao.com
 report.ap.yandex-net.ru
 +.report.tencentmusic.com
@@ -827,6 +827,7 @@ analytics.wildberries.ru
 +.googlesyndication-cn.com
 +.googletagservices-cn.com
 marketplace-sentry.wb.ru
+o207216.ingest.sentry.io
 +.pangolin-dsp-toutiao.com
 +.pangolin-sdk-toutiao.com
 +.pglstatp-sdk-toutiao.com
@@ -837,6 +838,7 @@ prodvizhenie-adv.ozon.ru
 +.tracker.xiaomixiaoai.com
 +.trackserver.shuxinyc.com
 +.v6-adashx.ut.cainiao.com
++.ads-api-o.api.leiniao.com
 advert-api.wildberries.ru
 +.googleadapis.l.google.com
 +.h-adashx4yt.ut.taobao.com
@@ -865,6 +867,8 @@ api-secure.carrottrack.app
 +.insights-collector.gog.com
 log3-applog-hl.fqnovel.com
 log5-applog-hl.fqnovel.com
+o30969.ingest.us.sentry.io
+o33249.ingest.us.sentry.io
 +.pangolin-dsp-toutiao-b.com
 +.pangolin-sdk-toutiao-b.com
 +.regionconfig.amplitude.com
@@ -878,6 +882,7 @@ analytics.mobile.yandex.net
 +.browser.events.data.msn.com
 +.data.mistat.intl.xiaomi.com
 +.log-upload-os.hoyoverse.com
+o207216.ingest.us.sentry.io
 +.pglstatp-snssdk-toutiao.com
 +.sr-client-cfg.amplitude.com
 browser-intake-datadoghq.com
@@ -909,6 +914,7 @@ advert-media-api.wildberries.ru
 +.mobads-pre-config.cdn.bcebos.com
 advert-api-sandbox.wildberries.ru
 +.engagement-static.eu.amplitude.com
+o4504926511693824.ingest.sentry.io
 +.adash-emas.cn-hangzhou.aliyuncs.com
 +.prd-lender.cdp.internal.unity3d.com
 +.new-aaid.umeng.com.gds.alibabadns.com

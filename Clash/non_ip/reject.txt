@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Reject Non-IP
-# Last Updated: 2026-12-29T14:15:10.344Z
-# Size: 355
+# Last Updated: 2027-01-01T07:41:58.769Z
+# Size: 353
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
@@ -35,7 +35,7 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 #
-# $content-hash-v1$:yVrLRSyaDCyt7bvPfvjELC_LR-Zp9rw8x2OYjqadZh8$
+# $content-hash-v1$:ic8rvJYnt0C0ljKJvptTbPdkxciGAMNJzHnW36NXB5o$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 DOMAIN-SUFFIX,data
@@ -95,7 +95,6 @@ DOMAIN,doh.iqiyi.com
 DOMAIN-SUFFIX,lambda-ix.net
 DOMAIN-SUFFIX,net.mydays.de
 DOMAIN-SUFFIX,newzgames.com
-DOMAIN-SUFFIX,p2ptun.qq.com
 DOMAIN-SUFFIX,thecodeil.com
 DOMAIN-SUFFIX,bright-sdk.com
 DOMAIN-SUFFIX,brightdata.com
@@ -104,7 +103,6 @@ DOMAIN,dns2.q2cdn.com
 DOMAIN,hdns.ksyun.com
 DOMAIN,log.mmstat.com
 DOMAIN-SUFFIX,mynextphone.io
-DOMAIN,tp2p.kg.qq.com
 DOMAIN-SUFFIX,wakuwaku.ne.jp
 DOMAIN-SUFFIX,cnzz.mmstat.com
 DOMAIN,js.iterable.com

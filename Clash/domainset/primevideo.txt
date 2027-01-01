@@ -1,18 +1,19 @@
 #########################################
 # RuleMesh Ruleset - primevideo
-# Last Updated: 2026-12-29T14:15:10.861Z
-# Size: 24
+# Last Updated: 2027-01-01T07:41:59.275Z
+# Size: 25
 # License: AGPL 3.0
 # Homepage: https://thimley.github.io/ruleset/
 # GitHub: https://github.com/thimley/rulemesh
 # Based on: https://github.com/SukkaW/Surge
 #
-# Synced from MetaCubeX/meta-rules-dat@83c8208bdfae92b1caaa29745f51f233b6f1847e.
+# Synced from MetaCubeX/meta-rules-dat@f7d4039bdf0e2f62242dbf6822330e3c05f77df5.
 # Provenance and license details: https://github.com/thimley/rulemesh/blob/main/THIRD_PARTY_NOTICES.md
 #
-# $content-hash-v1$:s4cye26NNuqtKixC1u9QJC0wxxRXAU3PbSAhXIz_LSE$
+# $content-hash-v1$:U3HrZjxGSwZocl4cC0iX6Orgdn5X96SQsRO4RbtYquM$
 #########################################
 ruleset.marker.rulemesh.invalid
++.pv-cdn.net
 +.aiv-cdn.net
 +.primevideo.cc
 +.primevideo.tv

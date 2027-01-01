@@ -2,12 +2,11 @@
   "version": 2,
   "rules": [
     {
-      "domain": ["ruleset.marker.rulemesh.invalid", "www-cdn.icloud.com.akadns.net"],
+      "domain": ["ruleset.marker.rulemesh.invalid"],
       "domain_suffix": [
         "ruleset.marker.rulemesh.invalid",
         "me.com",
         "icloud.ch",
-        "icloud.cn",
         "icloud.de",
         "icloud.ee",
         "icloud.fi",
@@ -56,7 +55,9 @@
         "icloud-content.com",
         "icloud-sandbox.com",
         "icloud-isupport.com",
-        "icloud-content.com.cn"
+        "icloud-content.com.cn",
+        "icloud.com.akadns.net",
+        "icloud.com.edgekey.net"
       ]
     }
   ]
